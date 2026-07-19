@@ -31,3 +31,9 @@ Buttons+LEDs sheet so all indicators live in one place?
   Paul draws only the network-activity LED for now.
 - **Structural impact**: low — moving the charge LED later is a
   cut/paste between two sheets, not a redesign.
+
+## 4. Onboard sensors vs plug-in only — DECIDED 2026-07-19
+Plug-in only, confirmed by Paul. No sensors soldered to the board: the two
+Grove I2C ports + the SEN5x connector are the complete sensing interface.
+(SEN5x keeps its dedicated connector because it needs 5V + the JST GH
+pinout cloned from SCK 2.3; everything else arrives as Grove modules.)
