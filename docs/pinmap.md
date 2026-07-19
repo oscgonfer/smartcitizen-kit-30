@@ -139,3 +139,18 @@ Cross-checked against the contest submission (Seeed-Projects/meshtastic-build-of
 - **MPPT solar**: NOT implemented (simple Schottky OR-ing) — documented v0.2 item.
 
 I2C address additions: RTC 0x68, display 0x3C — no collisions with sensor table.
+
+## Update 2026-07-19 (final): e-ink FPC interface + assembly-constraint change
+
+**Constraint change**: hand-solderability requirement DROPPED (Paul: boards will
+be PCBA-assembled). This unlocked fine-pitch parts.
+
+**E-ink**: full 2.13" panel FPC interface (`J508`, Hirose FH12-24 0.5mm, GDEY0213B74
+pin map) with the complete bias supply cloned verbatim from the Tracker L1 Pro
+reference: panel-driven NMOS boost (Q501 CJ2324, gate=pin23/GDR, RESE sense
+R530 0.47R=pin22), L501 10uH, +VGH via D511, -VGL charge pump (C543/D512/D513,
+B0540W), bypass caps on every rail pin. Panel is optional plug-in - board runs
+headless, Meshtastic detects the display when attached (same model as Tracker
+L1 vs L1 Pro variants). The 1x8 module header (`J507`) shares the same EINK_*
+signals as a dev/breakout alternative. Netlist-verified node-for-node against
+the reference; ERC 0/0.
