@@ -18563,4 +18563,300 @@
 		)
 		(uuid "e75cbadc-36a2-48ce-a475-9b3a1bc66860")
 	)
+	(junction
+		(at 401.32 204.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "15822a2d-f6f2-466a-8e37-1378cb7adb80")
+	)
+	(wire
+		(pts
+			(xy 401.32 204.47) (xy 401.32 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13cb486b-7283-4847-accc-1293a15e4da7")
+	)
+	(symbol
+		(lib_id "SCK30:C")
+		(at 401.32 212.09 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5bc6e597-f336-443b-8d73-9df4f73bc4ac")
+		(property "Reference" "C544"
+			(at 405.77 210.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10uF"
+			(at 405.77 213.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "SCK30:C_0805_2012Metric"
+			(at 401.32 212.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 401.32 212.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			(hide yes)
+			)
+		)
+		(property "Description" "LoRa module decoupling"
+			(at 401.32 212.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "cada5c9a-feb9-477e-ada4-d1ae3f2e9692")
+		)
+		(pin "2"
+			(uuid "0af916ad-e18f-460d-8d88-b0ee1cf5598d")
+		)
+		(instances
+			(project "SCK30"
+				(path "/6ca1fce0-eff6-4b4b-845c-ff3bc565a79e/fbef7c57-89ce-4dbb-b594-6b708ad26f9d"
+					(reference "C544")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SCK30:GND")
+		(at 401.32 215.9 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a04e27f9-7234-464b-a3e7-74cc2ce98418")
+		(property "Reference" "#PWR550"
+			(at 402.59 214.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 401.32 212.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 401.32 215.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 401.32 215.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\""
+			(at 401.32 215.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "dc84ae00-04f6-452a-96ac-2c8866dca47f")
+		)
+		(instances
+			(project "SCK30"
+				(path "/6ca1fce0-eff6-4b4b-845c-ff3bc565a79e/fbef7c57-89ce-4dbb-b594-6b708ad26f9d"
+					(reference "#PWR550")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(junction
+		(at 403.86 204.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0b63f472-48db-4489-9cd7-f26650daabfa")
+	)
+	(wire
+		(pts
+			(xy 403.86 204.47) (xy 403.86 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20d0c846-1c6f-4bd5-832c-5c447dfde0fa")
+	)
+	(symbol
+		(lib_id "SCK30:C")
+		(at 403.86 212.09 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c2cdf6d0-e5c9-4603-a1f0-78b81b6eb6c0")
+		(property "Reference" "C545"
+			(at 408.31 210.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 408.31 213.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "SCK30:C_0805_2012Metric"
+			(at 403.86 212.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 403.86 212.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			(hide yes)
+			)
+		)
+		(property "Description" "LoRa module decoupling"
+			(at 403.86 212.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "02987ccb-806d-4e53-b3f1-7d6ca7a2d390")
+		)
+		(pin "2"
+			(uuid "1cc0d0bc-8da8-46b5-bd3f-31ded9e9dcd3")
+		)
+		(instances
+			(project "SCK30"
+				(path "/6ca1fce0-eff6-4b4b-845c-ff3bc565a79e/fbef7c57-89ce-4dbb-b594-6b708ad26f9d"
+					(reference "C545")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SCK30:GND")
+		(at 403.86 215.9 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "af1624d3-9c28-4416-83af-4db352d82218")
+		(property "Reference" "#PWR551"
+			(at 405.13 214.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 403.86 212.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 403.86 215.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 403.86 215.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\""
+			(at 403.86 215.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2a7cd955-30af-4676-a476-a1864244f53c")
+		)
+		(instances
+			(project "SCK30"
+				(path "/6ca1fce0-eff6-4b4b-845c-ff3bc565a79e/fbef7c57-89ce-4dbb-b594-6b708ad26f9d"
+					(reference "#PWR551")
+					(unit 1)
+				)
+			)
+		)
+	)
 )
