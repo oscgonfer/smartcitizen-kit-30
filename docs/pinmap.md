@@ -118,3 +118,24 @@ frozen.** See in-sheet text annotations for the specific deviations.
   the JST-PH battery pigtail. Verify NPTH peg stagger against a physical
   part before fab. Solar input remains JST-PH.
 - ERC 0/0 maintained; no empty footprints remain anywhere in the project.
+
+## Update 2026-07-19 (late): submission gap-closure additions
+
+Cross-checked against the contest submission (Seeed-Projects/meshtastic-build-off-2026 #19):
+
+- **RTC (submission differentiator)**: DS3231MZ (`U505`, I2C 0x68, SOIC-8) with
+  CR2032 backup (`BT501`, Keystone 103). `RTC_INT` -> MCU P1.15. Meshtastic-supported.
+- **Analog/aux interface**: `J506` 1x6 header — 3V3, GND, `AUX_ADC0..3`
+  (nRF52840 AIN4-7 / P0.28-P0.31) for electrochemical/PID sensors or spare UART/GPIO.
+- **Display**: `J3` 1x4 I2C header (GND/3V3/SCL/SDA) for SSD1306-class OLED
+  (0x3C, auto-detected by Meshtastic). SPI e-ink stays out (bus occupied).
+- **Battery range**: `J403` JST-PH external battery input in parallel with the
+  21700 holder (covers 18650 holders / LiPo packs per submission). One battery
+  at a time.
+- **"QSPI PSRAM"**: kept as QSPI NOR flash (Meshtastic nRF52 has no PSRAM
+  support) but upsized to W25Q128 for telemetry buffering. PSRAM belongs to the
+  future ESP32-S3 variant. Note: SPI PSRAM (APS6404-class) is SOP-8
+  pin-compatible if firmware support ever lands.
+- **MPPT solar**: NOT implemented (simple Schottky OR-ing) — documented v0.2 item.
+
+I2C address additions: RTC 0x68, display 0x3C — no collisions with sensor table.

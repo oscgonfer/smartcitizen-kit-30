@@ -5807,4 +5807,176 @@
 		)
 		(uuid "17be6f56-4379-4d1c-a243-62fe807fe567")
 	)
+	(symbol
+		(lib_id "SCK30:Battery_2pin")
+		(at 55.88 127 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ca7bd23a-bffc-4b2f-bbd8-850931283860")
+		(property "Reference" "J403"
+			(at 55.88 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "JST-PH ext battery (18650 holder / LiPo)"
+			(at 63.5 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "SCK30:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical"
+			(at 55.88 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			(hide yes)
+			)
+		)
+		(property "Description" "Parallel external battery input (covers 18650 holders / LiPo packs per submission's 18650-21700 range). Do NOT populate two batteries at once."
+			(at 55.88 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "584d2ec2-7fd8-4091-a0b8-aa767a5bc163")
+		)
+		(pin "2"
+			(uuid "67e2fe5e-225b-4436-bff2-74b27091a2be")
+		)
+		(instances
+			(project "SCK30"
+				(path "/6ca1fce0-eff6-4b4b-845c-ff3bc565a79e/67055802-2ff6-4342-865e-50b31bb1f290"
+					(reference "J403")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 50.8 125.73) (xy 43.18 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5afd20b-2642-4d2f-94d9-a4435395f925")
+	)
+	(global_label "BAT+"
+		(shape output)
+		(at 43.18 125.73 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8e57b973-222f-409a-8655-f7e0a1b7226c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 43.18 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 50.8 128.27) (xy 43.18 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a849534-4b18-4205-8f18-7832ea19df68")
+	)
+	(symbol
+		(lib_id "SCK30:GND")
+		(at 43.18 128.27 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d0663682-35cb-4066-809f-974f4aa161fa")
+		(property "Reference" "#PWR414"
+			(at 44.45 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 43.18 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 43.18 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 43.18 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\""
+			(at 43.18 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c594b299-ea50-4ec8-afc3-cca15029ef13")
+		)
+		(instances
+			(project "SCK30"
+				(path "/6ca1fce0-eff6-4b4b-845c-ff3bc565a79e/67055802-2ff6-4342-865e-50b31bb1f290"
+					(reference "#PWR414")
+					(unit 1)
+				)
+			)
+		)
+	)
 )
