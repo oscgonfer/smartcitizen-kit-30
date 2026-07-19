@@ -1,0 +1,86 @@
+# SCK 3.0 Pin / Net Map
+
+Nets as actually defined in the KiCad schematic (`hardware/SCK30/`), as of the
+2026-07-19 schematic freeze. This is the source of truth for what Paul's
+sheets emit as global labels — Oscar's RadioCore/Power sheets need to use
+**exactly these net names** for the hierarchy to connect automatically
+(KiCad ties same-named global labels together project-wide, regardless of
+which sheet they're on).
+
+## Nets Paul's sheets expose (need a match on Oscar's side)
+
+| Net name | Type | Defined on | Meaning / notes |
+|---|---|---|---|
+| `SCL` | I2C clock, 3.3V | GroveI2C (x2 ports), SEN5x | Shared bus. **Deviation from reference**: Tracker L1 Pro's Grove port was 5V-domain/level-shifted GPIO, not a fixed 3.3V I2C bus — this is a new, simpler bus per the brief. |
+| `SDA` | I2C data, 3.3V | GroveI2C (x2 ports), SEN5x | Same bus as `SCL`. |
+| `5V` | Power, regulated 5V | SEN5x | New net name I chose for the PM sensor's power rail. **Needs Oscar to confirm** this matches whatever his Power sheet's 5V regulator output is actually named — if it's called something else there, rename one side. |
+| `nRF_RESET` | GPIO out (active-low, MCU reset) | ButtonsLEDs | Kept the **exact reference name** on purpose so it's a drop-in match if Oscar keeps the same name on his MCU sheet. Circuit is simplified from the reference's 2-transistor conditioning to a plain debounced switch — see `docs/open_decisions.md` history / commit log. |
+| `USER_BTN` | GPIO in | ButtonsLEDs | **New net, no reference equivalent** — replaces both the Joystick and Menu_Key blocks per the team's decision to consolidate to 2 buttons. Needs a GPIO pin assignment from Oscar and a corresponding Meshtastic `variant.h` mapping. |
+| `Mesh_LED` | GPIO out | ButtonsLEDs | Kept the **exact reference name**. Reference schematic drove this from `Gpio1.01` on the nRF52840 — suggest keeping that assignment unless Oscar has a reason to change it. |
+| `LoRa_SCK` / `LoRa_MOSI` / `LoRa_MISO` | SPI bus, 3.3V | microSD, RadioCore | Shared with the Wio-SX1262. Originally drafted as `SPI_SCK/MOSI/MISO` on the microSD sheet; renamed 2026-07-19 to match the reference's `LoRa_*` convention once RadioCore existed to confirm against. |
+| `SD_CS` | GPIO out (SPI chip select) | microSD | Dedicated CS line, intentionally separate from the LoRa module's CS per the bus map ("shared bus, separate CS lines"). |
+| `+3V3` | Power, 3.3V rail | GroveI2C, ButtonsLEDs, microSD (via power symbol, not a plain net label — see note) | Standard KiCad power-symbol convention; connects project-wide to any other `+3V3` power symbol automatically. |
+| `GND` | Power, ground | All sheets | Same power-symbol convention as `+3V3`. |
+
+**Important implementation note for whoever edits these sheets further:**
+`+3V3` and `GND` are wired via KiCad **power symbols**, not plain global
+labels — do not introduce a plain global label named `3V3` (no `+`) anywhere,
+since that would silently create a second, disconnected net rather than
+joining the existing rail (this exact mistake happened once during microSD
+sheet construction and was caught via ERC + netlist inspection before commit).
+
+## Address map for I2C sensors on the shared `SCL`/`SDA` bus
+
+Per the system architecture bus map — formalized here since it directly
+affects which sensors can coexist on `SCL`/`SDA` without an address
+collision:
+
+| Sensor | I2C address | Notes |
+|---|---|---|
+| SCD30 | `0x61` | |
+| SCD4x | `0x62` | |
+| SEN5x / SEN6x | `0x69` | Connected via the dedicated SEN5x connector, same bus as the two Grove ports. |
+| SFA30 | `0x5D` | |
+| ADS1115 | `0x48`–`0x4B` (addr-pin selectable) | |
+
+**Two Grove ports sharing one bus means two identical sensor modules WILL
+collide** (same fixed address on both). Fine for two *different* sensor
+types; not fine for e.g. two SCD4x modules plugged in simultaneously.
+
+## Buttons/LEDs circuit deviations from the reference
+
+- **Reset button**: reference used a 2-transistor (PMOS+NMOS) conditioning
+  circuit between the physical button and the MCU reset line. Simplified to
+  a standard debounced switch (10kΩ pull-up + 100nF debounce cap + TVS diode)
+  per team decision 2026-07-17 — see `docs/open_decisions.md`.
+- **User button**: consolidates the reference's separate Joystick and
+  Menu_Key blocks into one simple button, per the team's own bus-map table
+  listing only "user button, reset button."
+
+## Status update, 2026-07-19: Power and RadioCore drafted by Paul
+
+Since Óscar hadn't started on `Power.kicad_sch` / `RadioCore.kicad_sch` and the
+freeze was same-day, Paul drafted both using values captured from the
+reference PDF earlier in the session, substituting a few ICs for
+well-documented equivalents where exact reference component pinouts weren't
+confidently recalled (safety/RF-critical circuits — battery charging, boost
+conversion — are exactly where a wrong guess is worse than a flagged
+placeholder). **Both sheets need Óscar's review before the design is truly
+frozen.** See in-sheet text annotations for the specific deviations.
+
+- Power: TP4056 (Li-ion charger) / AMS1117-3.3 (LDO) / MT3608 (boost, ~5V)
+  substituted for the reference's CN3165 / ME6230 / SGM66099. Single shared
+  `+3V3` rail instead of the reference's per-subsystem isolated LDOs. No
+  power-switch latch circuit (on/off via battery connection instead).
+- RadioCore: official KiCad `nRF52840` symbol (Nordic-verified pinout) +
+  hand-built Wio-SX1262 module symbol (pinout captured from reference).
+  Decoupling values and boost feedback resistors are common/published
+  defaults, not transcribed from the reference — flagged in-sheet for
+  datasheet verification before fab.
+
+## Open items requiring Oscar's confirmation before layout
+
+1. Review Power.kicad_sch and RadioCore.kicad_sch end to end — Paul drafted these outside his normal scope; treat as an unreviewed first pass, not a final design.
+2. GPIO pin assignments for `USER_BTN` and confirmation of `Mesh_LED` = `Gpio1.01` (RadioCore/MCU sheet + Meshtastic `variant.h`).
+3. GPS ownership and net names — still undecided, see `docs/open_decisions.md`.
+4. Boost regulator feedback network (Power sheet) and any decoupling values on RadioCore — verify against datasheets before fab.

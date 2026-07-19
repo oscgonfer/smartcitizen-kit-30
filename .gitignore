@@ -1,0 +1,9 @@
+# KiCad transient files
+*.lck
+*-backups/
+_autosave-*
+fp-info-cache
+*.bak
+*~
+# KiCad local file-history (its own embedded git repo)
+.history/

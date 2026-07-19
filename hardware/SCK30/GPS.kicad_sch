@@ -1,0 +1,15 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "916ca21c-22cd-4b6d-b457-159792f6cde9")
+	(paper "A4")
+	(title_block
+		(title "SCK 3.0 - L76K GNSS module (UART)")
+		(date "2026-07-15")
+		(rev "v0.1")
+		(company "Smart Citizen / Seeed Meshtastic Build-Off 2026")
+		(comment 1 "Owner: TBD - see docs/open_decisions.md")
+	)
+	(lib_symbols)
+)

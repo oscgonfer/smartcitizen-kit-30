@@ -1,0 +1,337 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "6ca1fce0-eff6-4b4b-845c-ff3bc565a79e")
+	(paper "A4")
+	(title_block
+		(title "Smart Citizen Kit 3.0 - Top Level")
+		(date "2026-07-15")
+		(rev "v0.1")
+		(company "Smart Citizen / Seeed Meshtastic Build-Off 2026")
+		(comment 1 "Paul: GroveI2C, ButtonsLEDs, SEN5x, microSD. Oscar: Power, RadioCore.")
+		(comment 2 "GPS ownership TBD - see docs/open_decisions.md")
+	)
+	(lib_symbols)
+	(sheet
+		(at 80 120)
+		(size 50 35)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "0b36ccb5-0359-4b58-b781-46117bbf2968")
+		(property "Sheetname" "ButtonsLEDs"
+			(at 80 119.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ButtonsLEDs.kicad_sch"
+			(at 80 155.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SCK30"
+				(path "/6ca1fce0-eff6-4b4b-845c-ff3bc565a79e"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 15 25)
+		(size 50 35)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "67055802-2ff6-4342-865e-50b31bb1f290")
+		(property "Sheetname" "Power"
+			(at 15 24.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Power.kicad_sch"
+			(at 15 60.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SCK30"
+				(path "/6ca1fce0-eff6-4b4b-845c-ff3bc565a79e"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 145 120)
+		(size 50 35)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7fee2434-da1d-4158-8b79-0857f9c15759")
+		(property "Sheetname" "SEN5x"
+			(at 145 119.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "SEN5x.kicad_sch"
+			(at 145 155.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SCK30"
+				(path "/6ca1fce0-eff6-4b4b-845c-ff3bc565a79e"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 145 25)
+		(size 50 35)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "916ca21c-22cd-4b6d-b457-159792f6cde9")
+		(property "Sheetname" "GPS"
+			(at 145 24.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "GPS.kicad_sch"
+			(at 145 60.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SCK30"
+				(path "/6ca1fce0-eff6-4b4b-845c-ff3bc565a79e"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 15 120)
+		(size 50 35)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "92435d48-4d7c-4bb1-8f9e-d3ae94ade734")
+		(property "Sheetname" "GroveI2C"
+			(at 15 119.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "GroveI2C.kicad_sch"
+			(at 15 155.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SCK30"
+				(path "/6ca1fce0-eff6-4b4b-845c-ff3bc565a79e"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 210 120)
+		(size 50 35)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "aaa6f3ee-b08c-4824-a72a-ea185fcd2fbe")
+		(property "Sheetname" "microSD"
+			(at 210 119.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "microSD.kicad_sch"
+			(at 210 155.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SCK30"
+				(path "/6ca1fce0-eff6-4b4b-845c-ff3bc565a79e"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 80 25)
+		(size 50 35)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "fbef7c57-89ce-4dbb-b594-6b708ad26f9d")
+		(property "Sheetname" "RadioCore"
+			(at 80 24.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "RadioCore.kicad_sch"
+			(at 80 60.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SCK30"
+				(path "/6ca1fce0-eff6-4b4b-845c-ff3bc565a79e"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

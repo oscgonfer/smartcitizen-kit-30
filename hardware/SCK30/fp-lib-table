@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "SCK30")(type "KiCad")(uri "${KIPRJMOD}/libraries/SCK30.pretty")(options "")(descr "SCK 3.0 project-local vendored footprints (no system-lib dependency)"))
+)
