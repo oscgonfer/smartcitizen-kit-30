@@ -4015,7 +4015,7 @@
 		)
 		(uuid "2cf7feac-849c-4b46-895c-e886ac4622f0")
 	)
-	(text "RF_SW1 left unconnected - reference shows it wired but exact function\n(RF switch enable?) wasn't confidently captured. Verify against Seeed docs."
+	(text "RF_SW = MCU IO controlling module's internal RF switch gate\n(official datasheet pin 1). Mapped to P0.26 as LoRa_SW; add to variant.h."
 		(exclude_from_sim no)
 		(at 330.64 219.06 0)
 		(effects
@@ -4026,7 +4026,7 @@
 		)
 		(uuid "f8871446-931a-46f2-97fb-5f4076281d5e")
 	)
-	(text "LoRa_ANT: needs antenna + matching network per Seeed's Wio-SX1262\napplication note - NOT included here, RF-critical, needs Oscar/RF review."
+	(text "LoRa antenna connects to the module's ONBOARD IPEX connector.\nANT pad NC by default per official datasheet (Fig 2 note 2)."
 		(exclude_from_sim no)
 		(at 405.88 194.06 0)
 		(effects
@@ -4074,10 +4074,6 @@
 		(uuid "6b6d9b3f-ad06-4170-9c71-bfeab55d2978")
 	)
 	(no_connect
-		(at 383.54 184.15)
-		(uuid "714935ee-36f3-4583-95b6-c90e9e45200a")
-	)
-	(no_connect
 		(at 273.05 259.08)
 		(uuid "7d42bf88-ebd3-412c-8c98-2afaf3e8eee3")
 	)
@@ -4120,10 +4116,6 @@
 	(no_connect
 		(at 273.05 205.74)
 		(uuid "c1fe23ea-cc6a-4725-9732-e65fdcbd0f32")
-	)
-	(no_connect
-		(at 273.05 248.92)
-		(uuid "caba6fe5-1c19-4cea-a341-f8ce56051788")
 	)
 	(no_connect
 		(at 273.05 254)
@@ -4388,16 +4380,6 @@
 			(type default)
 		)
 		(uuid "58a452da-c579-4604-9163-a69169193c95")
-	)
-	(wire
-		(pts
-			(xy 398.78 199.39) (xy 406.4 199.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5ac66496-9460-4780-9a01-c0a49fe0ac6e")
 	)
 	(wire
 		(pts
@@ -5503,28 +5485,6 @@
 		(uuid "71afa442-e880-4f0c-97e8-8a8f45cba0ed")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 281.28 282.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "LoRa_ANT"
-		(shape output)
-		(at 406.4 199.39 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "7396d64f-8523-4f48-83a2-d67ee600c8d6")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 406.4 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10707,7 +10667,7 @@
 				)
 			)
 		)
-		(property "Value" "BLE 2.4GHz chip ant"
+		(property "Value" "Johanson 2450AT18B100E"
 			(at 193.04 335.28 0)
 			(effects
 				(font
@@ -10715,7 +10675,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "SCK30:Johanson_2450AT18x100"
 			(at 177.8 335.28 0)
 			(effects
 				(font
@@ -10784,95 +10744,28 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "SCK30:Conn_Coaxial")
-		(at 215.9 335.28 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "e621285a-73bb-480a-a36b-476334c729e3")
-		(property "Reference" "J505"
-			(at 217.83 330.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "U.FL LoRa ant"
-			(at 228.6 335.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "SCK30:U.FL_Hirose_U.FL-R-SMT-1_Vertical"
-			(at 215.29 335.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 215.29 335.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			(hide yes)
-			)
-		)
-		(property "Description" "LoRa antenna U.FL - matching network per Seeed Wio-SX1262 app note TBD before fab"
-			(at 215.29 335.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "6a16b4a4-2ec4-4711-b341-c13439ab7050")
-		)
-		(pin "2"
-			(uuid "f4eff1c6-dc90-4a98-8b91-9661d620241a")
-		)
-		(instances
-			(project "SCK30"
-				(path "/6ca1fce0-eff6-4b4b-845c-ff3bc565a79e/fbef7c57-89ce-4dbb-b594-6b708ad26f9d"
-					(reference "J505")
-					(unit 1)
-				)
-			)
-		)
-	)
 	(wire
 		(pts
-			(xy 210.82 335.28) (xy 203.2 335.28)
+			(xy 383.54 184.15) (xy 375.92 184.15)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "058b7ef3-a9b1-4eff-b626-63facb60cc31")
+		(uuid "331a1ed2-0902-44c8-b718-3bb4e97ce6b0")
 	)
-	(global_label "LoRa_ANT"
+	(global_label "LoRa_SW"
 		(shape input)
-		(at 203.2 335.28 180)
+		(at 375.92 184.15 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "e6247e47-9cab-45b3-84b7-9e3845b6c1a6")
+		(uuid "96e37792-60e6-44c9-afa5-1ac7844ec2bb")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 203.2 335.28 0)
+			(at 375.92 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10881,78 +10774,37 @@
 			)
 		)
 	)
+	(no_connect
+		(at 398.78 199.39)
+		(uuid "35ce17e4-7bef-4afa-9432-676c4d2215a7")
+	)
 	(wire
 		(pts
-			(xy 215.9 340.36) (xy 215.9 345.44)
+			(xy 273.05 248.92) (xy 280.67 248.92)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3bf3f14b-cf72-4179-aca6-15fbafa23155")
+		(uuid "ec699a3a-e1d8-4038-a469-424c97c35595")
 	)
-	(symbol
-		(lib_id "SCK30:GND")
-		(at 215.9 345.44 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "a3698865-87e8-48c6-bbaa-f41d6103294f")
-		(property "Reference" "#PWR522"
-			(at 216.56 344.03 0)
+	(global_label "LoRa_SW"
+		(shape output)
+		(at 280.67 248.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e514d245-feb1-41ef-9d86-bfc67fb8c7bd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 280.67 248.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-			(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 215.29 341.49 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 215.9 345.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 215.9 345.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\""
-			(at 215.9 345.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "d6ac1477-0bbe-4e49-bcb5-8afdba96609e")
-		)
-		(instances
-			(project "SCK30"
-				(path "/6ca1fce0-eff6-4b4b-845c-ff3bc565a79e/fbef7c57-89ce-4dbb-b594-6b708ad26f9d"
-					(reference "#PWR522")
-					(unit 1)
-				)
+				(hide yes)
 			)
 		)
 	)

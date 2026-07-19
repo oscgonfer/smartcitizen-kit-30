@@ -100,3 +100,21 @@ frozen.** See in-sheet text annotations for the specific deviations.
 - **ERC: 0 errors, 0 warnings. Netlist-verified**: no shorted 2-pin components,
   TEMP/PROG properly separated (they had been accidentally merged), I2C/SPI
   bus membership exactly per the bus map.
+
+## Update 2026-07-19 (night): all footprints real, sourced, and assigned
+
+- **Wio-SX1262**: built from the official Seeed datasheet Figure 9 land pattern
+  (12 pads 0.6x2.2 @ 1.27mm; vendored PDF in docs/datasheets/). Datasheet also
+  confirmed our symbol pinout is exactly right, that the ANT pad is NC by
+  default (antenna plugs into the module's onboard IPEX — board-level LoRa
+  U.FL removed), and that RF_SW is an MCU-driven RF-switch control (now wired
+  to P0.26 as `LoRa_SW`; add to Meshtastic variant.h).
+- **L76K**: footprint per Quectel L76K Hardware Design V1.0 Figure 13
+  (18 pads 1.8x0.8 @ 1.1mm; keep 3mm clearance per Quectel note).
+- **BLE antenna**: Johanson 2450AT18B100E chip antenna (official KiCad
+  footprint) replaces the placeholder.
+- **Battery**: board-mounted single **21700** holder, Keystone **1121**
+  (through-hole; contacts 1.3mm @ 76.3mm span per catalog K75p30). Replaces
+  the JST-PH battery pigtail. Verify NPTH peg stagger against a physical
+  part before fab. Solar input remains JST-PH.
+- ERC 0/0 maintained; no empty footprints remain anywhere in the project.

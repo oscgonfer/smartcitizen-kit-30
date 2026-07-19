@@ -4396,7 +4396,7 @@
 				)
 			)
 		)
-		(property "Value" "Battery_2pin"
+		(property "Value" "Keystone 1121 (1x21700)"
 			(at 55.88 101.85 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4406,7 +4406,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SCK30:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical"
+		(property "Footprint" "SCK30:BatteryHolder_Keystone_1121_1x21700"
 			(at 55.88 106.68 0)
 			(hide yes)
 			(show_name no)

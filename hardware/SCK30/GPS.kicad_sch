@@ -1174,7 +1174,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "SCK30:Quectel_L76K"
 			(at 101.6 95.25 0)
 			(effects
 				(font
