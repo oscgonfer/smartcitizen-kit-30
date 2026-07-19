@@ -1581,7 +1581,7 @@
 		(dnp no)
 		(uuid "0f958a76-000a-48c6-8837-3de8108f81d7")
 		(property "Reference" "R103"
-			(at 223.012 38.1 0)
+			(at 225.43 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1591,7 +1591,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 220.98 38.1 0)
+			(at 225.43 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1891,7 +1891,7 @@
 		(dnp no)
 		(uuid "414b1d51-1c99-4622-94c8-b037ff409cba")
 		(property "Reference" "R102"
-			(at 129.032 25.4 0)
+			(at 131.45 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1901,7 +1901,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 127 25.4 0)
+			(at 131.45 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1970,7 +1970,7 @@
 		(dnp no)
 		(uuid "4be96604-f7ab-4fcf-ab92-a5b834dff4c7")
 		(property "Reference" "C102"
-			(at 144.272 52.07 0)
+			(at 146.69 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1980,7 +1980,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 142.24 52.07 0)
+			(at 146.69 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2280,7 +2280,7 @@
 		(dnp no)
 		(uuid "7c1a22d9-82fb-423d-8941-346279626a70")
 		(property "Reference" "R101"
-			(at 42.672 25.4 0)
+			(at 45.09 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2290,7 +2290,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 40.64 25.4 0)
+			(at 45.09 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2436,7 +2436,7 @@
 		(dnp no)
 		(uuid "910808f1-c29f-4816-b4c0-86c31f650364")
 		(property "Reference" "D102"
-			(at 161.29 55.372 0)
+			(at 161.29 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2446,7 +2446,7 @@
 			)
 		)
 		(property "Value" "ESD_TVS"
-			(at 161.29 61.468 0)
+			(at 161.29 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2671,7 +2671,7 @@
 		(dnp no)
 		(uuid "dbfa16dd-3ca8-4ef3-8e7b-1495c5ed3402")
 		(property "Reference" "D101"
-			(at 74.93 55.372 0)
+			(at 74.93 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2681,7 +2681,7 @@
 			)
 		)
 		(property "Value" "ESD_TVS"
-			(at 74.93 61.468 0)
+			(at 74.93 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2750,7 +2750,7 @@
 		(dnp no)
 		(uuid "eecff68c-05d6-45a8-b9ab-db863da79604")
 		(property "Reference" "C103"
-			(at 223.012 59.69 0)
+			(at 225.43 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2760,7 +2760,7 @@
 			)
 		)
 		(property "Value" "10nF"
-			(at 220.98 59.69 0)
+			(at 225.43 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2908,7 +2908,7 @@
 		(dnp no)
 		(uuid "f2ceb223-58cc-491f-af73-2291f6d0515e")
 		(property "Reference" "C101"
-			(at 57.912 52.07 0)
+			(at 60.33 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2918,7 +2918,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 55.88 52.07 0)
+			(at 60.33 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2987,7 +2987,7 @@
 		(dnp no)
 		(uuid "f89f6956-3a5e-4e56-af72-8ba3b60b5bfe")
 		(property "Reference" "D103"
-			(at 232.41 52.832 0)
+			(at 232.41 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2997,7 +2997,7 @@
 			)
 		)
 		(property "Value" "Yellow"
-			(at 232.41 58.928 0)
+			(at 232.41 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

@@ -1,0 +1,25 @@
+ERC report (2026-07-19T11:20:57, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+
+***** Sheet /Power/
+
+***** Sheet /RadioCore/
+
+***** Sheet /GPS/
+
+***** Sheet /GroveI2C/
+
+***** Sheet /ButtonsLEDs/
+
+***** Sheet /SEN5x/
+
+***** Sheet /microSD/
+
+ ** ERC messages: 0  Errors 0  Warnings 0
+
+ ** Ignored checks:
+    - Local and global labels have same name
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

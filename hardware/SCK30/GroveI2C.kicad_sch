@@ -851,7 +851,7 @@
 		(dnp no)
 		(uuid "2fac9f36-2840-4064-869f-1714ce40e343")
 		(property "Reference" "R2"
-			(at 96.012 25.4 0)
+			(at 98.43 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -861,7 +861,7 @@
 			)
 		)
 		(property "Value" "4.7k"
-			(at 93.98 25.4 0)
+			(at 98.43 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -930,7 +930,7 @@
 		(dnp no)
 		(uuid "3c87a584-d969-4ee9-976c-24c987015628")
 		(property "Reference" "R1"
-			(at 103.632 25.4 0)
+			(at 106.05 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -940,7 +940,7 @@
 			)
 		)
 		(property "Value" "4.7k"
-			(at 101.6 25.4 0)
+			(at 106.05 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

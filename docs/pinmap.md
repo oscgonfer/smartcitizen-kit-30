@@ -84,3 +84,19 @@ frozen.** See in-sheet text annotations for the specific deviations.
 2. GPIO pin assignments for `USER_BTN` and confirmation of `Mesh_LED` = `Gpio1.01` (RadioCore/MCU sheet + Meshtastic `variant.h`).
 3. GPS ownership and net names — still undecided, see `docs/open_decisions.md`.
 4. Boost regulator feedback network (Power sheet) and any decoupling values on RadioCore — verify against datasheets before fab.
+
+## Update 2026-07-19 (evening): zero-error/zero-warning state
+
+- **SWD header added** (RadioCore `J504`, 1x5 2.54mm: 3V3/SWDIO/SWDCLK/RESET/GND,
+  matching the reference's 1x5 approach) — clears the last ERC error.
+- **GPS sheet drafted** (L76K per reference pinout): `UART_GPS_TX` (MCU P1.13 →
+  GPS RXD), `UART_GPS_RX` (MCU P1.14 ← GPS TXD), +3V3 + decoupling, 10k reset
+  pull-up, U.FL antenna (`J601`). Simplified vs reference: no active-antenna
+  bias, no reset FET inverter, WAKE_UP/1PPS unconnected. L76K footprint +
+  RF matching TBD from Quectel hardware design guide before layout.
+- **Antenna terminations**: `AE501` BLE chip-antenna placeholder (footprint TBD
+  per Nordic ref design), `J505` U.FL for LoRa (matching network TBD per Seeed
+  app note).
+- **ERC: 0 errors, 0 warnings. Netlist-verified**: no shorted 2-pin components,
+  TEMP/PROG properly separated (they had been accidentally merged), I2C/SPI
+  bus membership exactly per the bus map.
