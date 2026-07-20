@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "/home/paul/workspace/smartcitizen-kit-30/hardware/SCK30/SCK30.kicad_sch")
-		(date "2026-07-20T08:20:44")
+		(date "2026-07-20T12:12:17")
 		(tool "Eeschema 10.0.4")
 		(sheet
 			(number "1")
@@ -1879,7 +1879,7 @@
 		)
 		(comp
 			(ref "C522")
-			(value "12pF*")
+			(value "18pF")
 			(footprint "SCK30:C_0805_2012Metric")
 			(description "Decoupling capacitor")
 			(fields
@@ -1933,7 +1933,7 @@
 		)
 		(comp
 			(ref "C523")
-			(value "12pF*")
+			(value "18pF")
 			(footprint "SCK30:C_0805_2012Metric")
 			(description "Decoupling capacitor")
 			(fields
@@ -8757,6 +8757,11 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "C401")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
 				(ref "C403")
 				(pin "1")
 				(pintype "passive")
@@ -8777,6 +8782,12 @@
 				(ref "R406")
 				(pin "1")
 				(pintype "passive")
+			)
+			(node
+				(ref "U402")
+				(pin "3")
+				(pinfunction "VI_3")
+				(pintype "power_in")
 			)
 		)
 		(net
@@ -8852,11 +8863,6 @@
 			(name "BAT+")
 			(class "Default")
 			(node
-				(ref "C401")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
 				(ref "J402")
 				(pin "1")
 				(pinfunction "BAT+_1")
@@ -8884,12 +8890,6 @@
 				(pin "5")
 				(pinfunction "BAT_5")
 				(pintype "power_out")
-			)
-			(node
-				(ref "U402")
-				(pin "3")
-				(pinfunction "VI_3")
-				(pintype "power_in")
 			)
 			(node
 				(ref "U403")
