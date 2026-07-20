@@ -13,6 +13,540 @@
 		(comment 2 "Parts substituted for well-documented equivalents vs. exact reference ICs - see in-sheet notes")
 	)
 	(lib_symbols
+		(symbol "SCK30:DW01A"
+				(exclude_from_sim no)
+				(in_bom yes)
+				(on_board yes)
+				(property "Reference" "U"
+					(at -6.604 6.35 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Value" "DW01A"
+					(at 4.318 6.604 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Footprint" "SCK30:SOT-23-6"
+					(at 0 0 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+						(hide yes)
+					)
+				)
+				(property "Datasheet" "https://hmsemi.com/downfile/DW01A.PDF"
+					(at 0 0 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+						(hide yes)
+					)
+				)
+				(property "Description" "Overcharge, overcurrent and overdischarge protection IC for single cell lithium-ion/polymer battery"
+					(at 0.254 1.524 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+						(hide yes)
+					)
+				)
+				(property "ki_keywords" "battery protection li-ion lipo overcurrent overdischarge overcharge"
+					(at 0 0 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+						(hide yes)
+					)
+				)
+				(property "ki_fp_filters" "SOT?23*"
+					(at 0 0 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+						(hide yes)
+					)
+				)
+				(symbol "DW01A_0_1"
+					(pin power_in line
+						(at -10.16 2.54 0)
+						(length 2.54)
+						(name "VCC"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "5"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin power_in line
+						(at -10.16 -2.54 0)
+						(length 2.54)
+						(name "GND"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "6"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin output line
+						(at -2.54 -7.62 90)
+						(length 2.54)
+						(name "OD"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin output line
+						(at 2.54 -7.62 90)
+						(length 2.54)
+						(name "OC"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "3"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin input line
+						(at 10.16 -2.54 180)
+						(length 2.54)
+						(name "CS"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(symbol "DW01A_1_1"
+					(rectangle
+						(start -7.62 5.08)
+						(end 7.62 -5.08)
+						(stroke
+							(width 0.254)
+							(type default)
+						)
+						(fill
+							(type background)
+						)
+					)
+					(pin no_connect line
+						(at 10.16 2.54 180)
+						(length 2.54)
+						(hide yes)
+						(name "TD"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "4"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(embedded_fonts no)
+			)
+		(symbol "SCK30:Q_Dual_NMOS_S1G1S2G2D2D1"
+				(pin_names
+					(offset 0)
+					(hide yes)
+				)
+				(exclude_from_sim no)
+				(in_bom yes)
+				(on_board yes)
+				(property "Reference" "Q"
+					(at 5.08 1.905 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+						(justify left)
+					)
+				)
+				(property "Value" "Q_Dual_NMOS_S1G1S2G2D2D1"
+					(at 5.08 0 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+						(justify left)
+					)
+				)
+				(property "Footprint" ""
+					(at 5.08 0 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+						(hide yes)
+					)
+				)
+				(property "Datasheet" "~"
+					(at 5.08 0 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+						(hide yes)
+					)
+				)
+				(property "Description" "Dual NMOS transistor, 6 pin package"
+					(at 2.286 -12.192 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+						(hide yes)
+					)
+				)
+				(property "ki_keywords" "transistor NMOS N-MOS N-MOSFET"
+					(at 0 0 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+						(hide yes)
+					)
+				)
+				(symbol "Q_Dual_NMOS_S1G1S2G2D2D1_0_1"
+					(polyline
+						(pts
+							(xy 0.254 1.905) (xy 0.254 -1.905)
+						)
+						(stroke
+							(width 0.254)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(polyline
+						(pts
+							(xy 0.254 0) (xy -2.54 0)
+						)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(polyline
+						(pts
+							(xy 0.762 2.286) (xy 0.762 1.27)
+						)
+						(stroke
+							(width 0.254)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(polyline
+						(pts
+							(xy 0.762 0.508) (xy 0.762 -0.508)
+						)
+						(stroke
+							(width 0.254)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(polyline
+						(pts
+							(xy 0.762 -1.27) (xy 0.762 -2.286)
+						)
+						(stroke
+							(width 0.254)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(polyline
+						(pts
+							(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
+						)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(polyline
+						(pts
+							(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
+						)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type outline)
+						)
+					)
+					(circle
+						(center 1.651 0)
+						(radius 2.794)
+						(stroke
+							(width 0.254)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(polyline
+						(pts
+							(xy 2.54 2.54) (xy 2.54 1.778)
+						)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(circle
+						(center 2.54 1.778)
+						(radius 0.254)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type outline)
+						)
+					)
+					(circle
+						(center 2.54 -1.778)
+						(radius 0.254)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type outline)
+						)
+					)
+					(polyline
+						(pts
+							(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+						)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(polyline
+						(pts
+							(xy 2.921 0.381) (xy 3.683 0.381)
+						)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(polyline
+						(pts
+							(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
+						)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+				)
+				(symbol "Q_Dual_NMOS_S1G1S2G2D2D1_1_1"
+					(pin input line
+						(at -5.08 0 0)
+						(length 2.54)
+						(name "G"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin passive line
+						(at 2.54 5.08 270)
+						(length 2.54)
+						(name "D"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "6"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin passive line
+						(at 2.54 -5.08 90)
+						(length 2.54)
+						(name "S"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(symbol "Q_Dual_NMOS_S1G1S2G2D2D1_2_1"
+					(pin input line
+						(at -5.08 0 0)
+						(length 2.54)
+						(name "G"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "4"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin passive line
+						(at 2.54 5.08 270)
+						(length 2.54)
+						(name "D"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "5"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin passive line
+						(at 2.54 -5.08 90)
+						(length 2.54)
+						(name "S"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "3"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(embedded_fonts no)
+			)
 		(symbol "SCK30:+3V3"
 			(power global)
 			(pin_numbers
@@ -3355,6 +3889,624 @@
 			)
 		)
 	)
+		(symbol
+		(lib_id "SCK30:DW01A")
+		(at 109.22 177.8 0)
+		(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)
+		(uuid "070f442c-ce57-4a8c-9ee2-269e0b4aee22")
+		(property "Reference" "U404" (at 122.22 173.8 0)(effects (font (size 1.27 1.27))(justify left)))
+		(property "Value" "DW01A" (at 122.22 176.3 0)(effects (font (size 1.27 1.27))(justify left)))
+		(property "Footprint" "SCK30:SOT-23-6" (at 109.22 177.8 0)(effects (font (size 1.27 1.27))(hide yes)))
+		(property "Datasheet" "" (at 109.22 177.8 0)(effects (font (size 1.27 1.27))(hide yes)))
+		(property "Description" "1-cell Li-ion protection IC" (at 109.22 177.8 0)(effects (font (size 1.27 1.27))(hide yes)))
+		(pin "1" (uuid "24edf0b7-0493-4b59-a5ec-ed24d8714565"))
+		(pin "2" (uuid "f21ccd2e-c9ef-453f-ba24-f65b64f28c77"))
+		(pin "3" (uuid "ade5a9c0-90f4-4ffd-b5dd-bbbaa0c55ad6"))
+		(pin "4" (uuid "a3dccb40-3fa6-4bf1-9965-0575db02e6a2"))
+		(pin "5" (uuid "577d3cb7-100c-4295-8dde-108d5eef4b5d"))
+		(pin "6" (uuid "6e5764e0-df12-4bb5-a1f1-9d5e37b97dd9"))
+		(instances (project "SCK30" (path "/6ca1fce0-eff6-4b4b-845c-ff3bc565a79e/67055802-2ff6-4342-865e-50b31bb1f290" (reference "U404") (unit 1))))
+	)
+		(global_label "V_PROT"
+		(shape input)
+		(at 99.06 175.26 0)
+		(effects (font (size 1.27 1.27))(justify left))
+		(uuid "f88a6246-6cc2-4498-bf25-b0b46d3a0988")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 99.06 175.26 0)(hide yes)(show_name no)(do_not_autoplace no)(effects (font (size 1.27 1.27))))
+	)
+		(global_label "CELL-"
+		(shape input)
+		(at 99.06 180.34 0)
+		(effects (font (size 1.27 1.27))(justify left))
+		(uuid "cb661284-fd14-497a-a378-0e3a23f07d91")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 99.06 180.34 0)(hide yes)(show_name no)(do_not_autoplace no)(effects (font (size 1.27 1.27))))
+	)
+		(global_label "G_OD"
+		(shape input)
+		(at 106.68 185.42 0)
+		(effects (font (size 1.27 1.27))(justify left))
+		(uuid "478dbfdb-4865-4f8a-a913-0586e235c978")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 106.68 185.42 0)(hide yes)(show_name no)(do_not_autoplace no)(effects (font (size 1.27 1.27))))
+	)
+		(global_label "G_OC"
+		(shape input)
+		(at 111.76 185.42 0)
+		(effects (font (size 1.27 1.27))(justify left))
+		(uuid "0cb20435-3d1f-421c-97b6-30dd06981a49")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 111.76 185.42 0)(hide yes)(show_name no)(do_not_autoplace no)(effects (font (size 1.27 1.27))))
+	)
+	(symbol
+		(lib_id "SCK30:GND")
+		(at 119.38 180.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0015d5ac-3992-471d-9488-0ba1cbd78e31")
+		(property "Reference" "#PWR415"
+			(at 44.45 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 43.18 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 43.18 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 43.18 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\""
+			(at 43.18 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0c67f710-fb16-4bd3-9013-77c289264882")
+		)
+		(instances
+			(project "SCK30"
+				(path "/6ca1fce0-eff6-4b4b-845c-ff3bc565a79e/67055802-2ff6-4342-865e-50b31bb1f290"
+					(reference "#PWR415")
+					(unit 1)
+				)
+			)
+		)
+	)
+		(no_connect (at 119.38 175.26) (uuid "8cc0d54c-063a-487e-88b7-f652dd89c462"))
+		(symbol
+		(lib_id "SCK30:Q_Dual_NMOS_S1G1S2G2D2D1")
+		(at 88.9 160.02 0)
+		(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)
+		(uuid "ae92e115-52a6-42df-89b1-2679797149b4")
+		(property "Reference" "Q401" (at 96.9 154.02 0)(effects (font (size 1.27 1.27))(justify left)))
+		(property "Value" "FS8205A" (at 96.9 156.52 0)(effects (font (size 1.27 1.27))(justify left)))
+		(property "Footprint" "SCK30:SOT-23-6" (at 88.9 160.02 0)(effects (font (size 1.27 1.27))(hide yes)))
+		(property "Datasheet" "" (at 88.9 160.02 0)(effects (font (size 1.27 1.27))(hide yes)))
+		(property "Description" "Dual N-MOSFET battery protection" (at 88.9 160.02 0)(effects (font (size 1.27 1.27))(hide yes)))
+		(pin "1" (uuid "c96b8bb6-34bc-4773-b4b5-bea05e18f4fc"))
+		(pin "2" (uuid "b43ecfd8-3225-4a6c-a111-19cd11651af4"))
+		(pin "3" (uuid "9d037c90-e7d7-4d89-85be-2b32965df97c"))
+		(pin "4" (uuid "b8a49a24-acc8-4cc6-9343-e8d22e36430d"))
+		(pin "5" (uuid "bb1b25f1-5fd3-461b-a279-800322524118"))
+		(pin "6" (uuid "b2827c60-6c91-4471-82c1-a10e6fed5a8b"))
+		(instances (project "SCK30" (path "/6ca1fce0-eff6-4b4b-845c-ff3bc565a79e/67055802-2ff6-4342-865e-50b31bb1f290" (reference "Q401") (unit 1)))) 
+	)
+		(global_label "CELL-"
+		(shape input)
+		(at 91.44 165.1 0)
+		(effects (font (size 1.27 1.27))(justify left))
+		(uuid "c1738131-9cc7-40a5-9c10-f9f1d8944ad6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 91.44 165.1 0)(hide yes)(show_name no)(do_not_autoplace no)(effects (font (size 1.27 1.27))))
+	)
+		(global_label "G_OD"
+		(shape input)
+		(at 83.82 160.02 0)
+		(effects (font (size 1.27 1.27))(justify left))
+		(uuid "228f3b4c-9ce5-4f01-b120-06d9b1cdcbdc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 83.82 160.02 0)(hide yes)(show_name no)(do_not_autoplace no)(effects (font (size 1.27 1.27))))
+	)
+		(global_label "PROT_MID"
+		(shape input)
+		(at 91.44 154.94 0)
+		(effects (font (size 1.27 1.27))(justify left))
+		(uuid "732b50cf-760a-4b79-963b-87a7a9fa194f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 91.44 154.94 0)(hide yes)(show_name no)(do_not_autoplace no)(effects (font (size 1.27 1.27))))
+	)
+		(symbol
+		(lib_id "SCK30:Q_Dual_NMOS_S1G1S2G2D2D1")
+		(at 134.62 160.02 0)
+		(unit 2)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)
+		(uuid "c68b0c56-bf8c-4224-b372-c4e25af11ab0")
+		(property "Reference" "Q401" (at 142.62 154.02 0)(effects (font (size 1.27 1.27))(justify left))(hide yes))
+		(property "Value" "FS8205A" (at 142.62 156.52 0)(effects (font (size 1.27 1.27))(justify left))(hide yes))
+		(property "Footprint" "SCK30:SOT-23-6" (at 134.62 160.02 0)(effects (font (size 1.27 1.27))(hide yes)))
+		(property "Datasheet" "" (at 134.62 160.02 0)(effects (font (size 1.27 1.27))(hide yes)))
+		(property "Description" "Dual N-MOSFET battery protection" (at 134.62 160.02 0)(effects (font (size 1.27 1.27))(hide yes)))
+		(pin "1" (uuid "370c50ef-0aaf-432a-a7f4-a7823c4da26c"))
+		(pin "2" (uuid "e2c07f81-4eeb-4007-a60c-618f36298b93"))
+		(pin "3" (uuid "80a2d992-e1b2-441e-a834-94c764bcf03c"))
+		(pin "4" (uuid "fc24f780-3161-40bb-bb2e-d6f783f11542"))
+		(pin "5" (uuid "3e84f7bd-e809-4ddf-9fcc-c067b3da551c"))
+		(pin "6" (uuid "a99ae02e-9cc3-40cd-9559-85e1570fd1aa"))
+		(instances (project "SCK30" (path "/6ca1fce0-eff6-4b4b-845c-ff3bc565a79e/67055802-2ff6-4342-865e-50b31bb1f290" (reference "Q401") (unit 2)))) 
+	)
+	(symbol
+		(lib_id "SCK30:GND")
+		(at 137.16 165.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d10cd958-62a6-4eb9-8627-872ab72ce21b")
+		(property "Reference" "#PWR416"
+			(at 44.45 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 43.18 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 43.18 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 43.18 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\""
+			(at 43.18 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c1af6ee4-6c51-4ca9-9b6b-350bacbf2464")
+		)
+		(instances
+			(project "SCK30"
+				(path "/6ca1fce0-eff6-4b4b-845c-ff3bc565a79e/67055802-2ff6-4342-865e-50b31bb1f290"
+					(reference "#PWR416")
+					(unit 1)
+				)
+			)
+		)
+	)
+		(global_label "G_OC"
+		(shape input)
+		(at 129.54 160.02 0)
+		(effects (font (size 1.27 1.27))(justify left))
+		(uuid "b45212fd-e769-4e28-955e-b79e3d97588f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 129.54 160.02 0)(hide yes)(show_name no)(do_not_autoplace no)(effects (font (size 1.27 1.27))))
+	)
+		(global_label "PROT_MID"
+		(shape input)
+		(at 137.16 154.94 0)
+		(effects (font (size 1.27 1.27))(justify left))
+		(uuid "3672d2c0-cd7e-4d44-90ad-dee38e86ede3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 137.16 154.94 0)(hide yes)(show_name no)(do_not_autoplace no)(effects (font (size 1.27 1.27))))
+	)
+	(symbol
+		(lib_id "SCK30:R")
+		(at 160.02 154.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "537b2d53-48cd-4007-bcc6-4a3f03072c92")
+		(property "Reference" "R408"
+			(at 170.82 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2.4k"
+			(at 170.82 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "SCK30:R_0805_2012Metric"
+			(at 159.51 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 166.37 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 166.37 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "75c4bdab-7281-4440-80a5-b8dc4c151a45")
+		)
+		(pin "2"
+			(uuid "f5561aa6-b2a1-4bc5-9ef1-c3cf1cdce685")
+		)
+		(instances
+			(project "SCK30"
+				(path "/6ca1fce0-eff6-4b4b-845c-ff3bc565a79e/67055802-2ff6-4342-865e-50b31bb1f290"
+					(reference "R408")
+					(unit 1)
+				)
+			)
+		)
+	)
+		(global_label "BAT+"
+		(shape input)
+		(at 160.02 151.13 0)
+		(effects (font (size 1.27 1.27))(justify left))
+		(uuid "8de8fba8-d1f2-4d1c-a680-62323fdee765")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 160.02 151.13 0)(hide yes)(show_name no)(do_not_autoplace no)(effects (font (size 1.27 1.27))))
+	)
+		(global_label "V_PROT"
+		(shape input)
+		(at 160.02 158.75 0)
+		(effects (font (size 1.27 1.27))(justify left))
+		(uuid "e2e96354-9755-47c9-8b05-aebd36f20e72")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 160.02 158.75 0)(hide yes)(show_name no)(do_not_autoplace no)(effects (font (size 1.27 1.27))))
+	)
+	(symbol
+		(lib_id "SCK30:C")
+		(at 175.26 170.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "af07bb54-fe57-48b2-9dc0-09f7b6a83b30")
+		(property "Reference" "C404"
+			(at 183.52 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 183.52 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "SCK30:C_0805_2012Metric"
+			(at 177.29 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 179.07 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 179.07 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f05a55a7-9b7a-4f14-91f1-995ef00d4c0d")
+		)
+		(pin "2"
+			(uuid "dea38b26-1430-4228-99c7-b4232d1fcc6d")
+		)
+		(instances
+			(project "SCK30"
+				(path "/6ca1fce0-eff6-4b4b-845c-ff3bc565a79e/67055802-2ff6-4342-865e-50b31bb1f290"
+					(reference "C404")
+					(unit 1)
+				)
+			)
+		)
+	)
+		(global_label "V_PROT"
+		(shape input)
+		(at 175.26 166.37 0)
+		(effects (font (size 1.27 1.27))(justify left))
+		(uuid "244ca96b-dd34-4ad1-8c3b-5988f8daffb9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 175.26 166.37 0)(hide yes)(show_name no)(do_not_autoplace no)(effects (font (size 1.27 1.27))))
+	)
+		(global_label "CELL-"
+		(shape input)
+		(at 175.26 173.99 0)
+		(effects (font (size 1.27 1.27))(justify left))
+		(uuid "7a11708c-fb41-494a-a88c-ed6d79f7ec60")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 175.26 173.99 0)(hide yes)(show_name no)(do_not_autoplace no)(effects (font (size 1.27 1.27))))
+	)
+	(symbol
+		(lib_id "SCK30:PWR_FLAG")
+		(at 149.86 149.86 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "74f207d6-40f2-4d39-88e9-ac10c469080b")
+		(property "Reference" "#FLG10"
+			(at 44.45 75.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 43.18 71.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 43.18 76.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 43.18 76.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			(hide yes)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC a power net is intentionally driven from a non-power-output source"
+			(at 43.18 76.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c9c9c1ab-3363-49d3-a3fa-0cce71f0e02b")
+		)
+		(instances
+			(project "SCK30"
+				(path "/6ca1fce0-eff6-4b4b-845c-ff3bc565a79e/67055802-2ff6-4342-865e-50b31bb1f290"
+					(reference "#FLG10")
+					(unit 1)
+				)
+			)
+		)
+	)
+		(wire (pts (xy 149.86 149.86) (xy 149.86 152.4)) (stroke (width 0)(type default)) (uuid "c3a81837-5afe-4536-8177-ce685ebd1662"))
+		(global_label "V_PROT"
+		(shape input)
+		(at 149.86 152.4 0)
+		(effects (font (size 1.27 1.27))(justify left))
+		(uuid "74116eaf-ffb5-4321-9ace-d345f311b695")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 149.86 152.4 0)(hide yes)(show_name no)(do_not_autoplace no)(effects (font (size 1.27 1.27))))
+	)
+	(symbol
+		(lib_id "SCK30:PWR_FLAG")
+		(at 33.02 142.24 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "98620a58-52fa-4c69-a8a5-c94270b63dc7")
+		(property "Reference" "#FLG11"
+			(at 44.45 75.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 43.18 71.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 43.18 76.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 43.18 76.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			(hide yes)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC a power net is intentionally driven from a non-power-output source"
+			(at 43.18 76.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "07ec350f-f8c5-4b77-8b04-d85c01c5cf27")
+		)
+		(instances
+			(project "SCK30"
+				(path "/6ca1fce0-eff6-4b4b-845c-ff3bc565a79e/67055802-2ff6-4342-865e-50b31bb1f290"
+					(reference "#FLG11")
+					(unit 1)
+				)
+			)
+		)
+	)
+		(wire (pts (xy 33.02 142.24) (xy 33.02 144.78)) (stroke (width 0)(type default)) (uuid "a8e65f59-172b-46a7-b707-01ff64e74beb"))
+		(global_label "CELL-"
+		(shape input)
+		(at 33.02 144.78 0)
+		(effects (font (size 1.27 1.27))(justify left))
+		(uuid "bb8a9ee1-5d99-462e-8eeb-9e723064a830")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 33.02 144.78 0)(hide yes)(show_name no)(do_not_autoplace no)(effects (font (size 1.27 1.27))))
+	)
+		(global_label "CELL-"
+		(shape input)
+		(at 43.18 107.95 180)
+		(effects (font (size 1.27 1.27))(justify right))
+		(uuid "cced3850-1a3a-416b-822c-c1bba2985109")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 43.18 107.95 0)(hide yes)(show_name no)(do_not_autoplace no)(effects (font (size 1.27 1.27))))
+	)
+		(global_label "CELL-"
+		(shape input)
+		(at 43.18 128.27 180)
+		(effects (font (size 1.27 1.27))(justify right))
+		(uuid "5ab86b61-c181-4975-9b2e-6d8a0f984556")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 43.18 128.27 0)(hide yes)(show_name no)(do_not_autoplace no)(effects (font (size 1.27 1.27))))
+	)
 	(symbol
 		(lib_id "SCK30:R")
 		(at 119.38 67.31 0)
@@ -4767,83 +5919,6 @@
 		)
 	)
 	(symbol
-		(lib_id "SCK30:GND")
-		(at 43.18 107.95 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9f101b4a-2719-432f-b9e4-53c261ef22eb")
-		(property "Reference" "#PWR402"
-			(at 44.45 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 43.18 104.14 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 43.18 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 43.18 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\""
-			(at 43.18 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a59e358a-2c57-43ae-8c11-bf0239247a4d")
-		)
-		(instances
-			(project "SCK30"
-				(path "/6ca1fce0-eff6-4b4b-845c-ff3bc565a79e/67055802-2ff6-4342-865e-50b31bb1f290"
-					(reference "#PWR402")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "SCK30:Solar_2pin")
 		(at 55.88 76.2 0)
 		(unit 1)
@@ -5914,69 +6989,4 @@
 		)
 		(uuid "3a849534-4b18-4205-8f18-7832ea19df68")
 	)
-	(symbol
-		(lib_id "SCK30:GND")
-		(at 43.18 128.27 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "d0663682-35cb-4066-809f-974f4aa161fa")
-		(property "Reference" "#PWR414"
-			(at 44.45 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 43.18 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 43.18 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 43.18 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\""
-			(at 43.18 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "c594b299-ea50-4ec8-afc3-cca15029ef13")
-		)
-		(instances
-			(project "SCK30"
-				(path "/6ca1fce0-eff6-4b4b-845c-ff3bc565a79e/67055802-2ff6-4342-865e-50b31bb1f290"
-					(reference "#PWR414")
-					(unit 1)
-				)
-			)
-		)
 	)
-)

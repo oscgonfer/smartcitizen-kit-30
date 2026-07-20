@@ -32,6 +32,31 @@ Buttons+LEDs sheet so all indicators live in one place?
 - **Structural impact**: low — moving the charge LED later is a
   cut/paste between two sheets, not a redesign.
 
+## 5. 21700 cell protection — ADDED 2026-07-20
+Dedicated single-cell protection added to the Power sheet: **DW01A** (U404,
+SOT-23-6) + **FS8205A** dual N-MOSFET (Q401, SOT-23-6) in the cell's negative
+path, with R408 (330Ω, VDD feed) and C404 (100nF, VDD–VSS decoupling). Gives
+over-discharge, over-current, and short-circuit protection that the TP4056
+(charge-side only) does not. Topology verified in netlist: cell− → FET1 →
+FET2 → system GND; DW01A senses full cell voltage + current across the FETs.
+- **ACTION (Paul):** at BOM time, confirm the exact JLCPCB DW01A part matches
+  KiCad's assumed SOT-23-6 pinout (pin1=OD, 2=CS, 3=OC, 5=VDD, 6=GND). DW01A
+  clones from different vendors vary; pick one that matches or adjust the symbol.
+
+## 6. 3.3V LDO power-tree — NEEDS DECISION (flagged 2026-07-20)
+U402 (3.3V LDO) currently takes **BAT+ (raw cell, 3.0–4.2V) directly** as its
+input. Any LDO dropping to 3.3V stops regulating once the cell sags near/below
+~3.5–3.6V — throwing away a big chunk of usable Li-ion capacity (and an
+AMS1117-class 1.1V-dropout part fails almost immediately). The board also has
+an MT3608 boost (U403, BAT+ → 5V). Options, Paul to pick:
+  (a) Feed the LDO from the 5V boost rail (BAT+ → boost 5V → LDO 3.3V) —
+      always regulates, slightly less efficient; small power-tree rewire.
+  (b) Replace with a buck-boost to 3.3V (e.g., TPS63020) — best efficiency,
+      more BOM/area.
+  (c) Keep LDO on BAT+ but accept early cutoff + use a true low-dropout part
+      (XC6220, ~300mV) — simplest, worst battery utilization.
+Not changed unilaterally since it reshapes the power tree.
+
 ## 4. Onboard sensors vs plug-in only — DECIDED 2026-07-19
 Plug-in only, confirmed by Paul. No sensors soldered to the board: the two
 Grove I2C ports + the SEN5x connector are the complete sensing interface.

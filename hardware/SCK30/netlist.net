@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "/home/paul/workspace/smartcitizen-kit-30/hardware/SCK30/SCK30.kicad_sch")
-		(date "2026-07-19T13:00:09")
+		(date "2026-07-20T08:13:42")
 		(tool "Eeschema 10.0.4")
 		(sheet
 			(number "1")
@@ -553,6 +553,60 @@
 			)
 		)
 		(comp
+			(ref "C404")
+			(value "100nF")
+			(footprint "SCK30:C_0805_2012Metric")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "Footprint") "SCK30:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "SCK30")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Power")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Power.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/Power/")
+				(tstamps "/67055802-2ff6-4342-865e-50b31bb1f290/")
+			)
+			(tstamps "af07bb54-fe57-48b2-9dc0-09f7b6a83b30")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
 			(ref "D401")
 			(value "SS14")
 			(footprint "SCK30:D_SOD-123")
@@ -1015,6 +1069,73 @@
 			)
 		)
 		(comp
+			(ref "Q401")
+			(value "FS8205A")
+			(footprint "SCK30:SOT-23-6")
+			(description "Dual N-MOSFET battery protection")
+			(fields
+				(field
+					(name "Footprint") "SCK30:SOT-23-6")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Dual N-MOSFET battery protection")
+			)
+			(libsource
+				(lib "SCK30")
+				(part "Q_Dual_NMOS_S1G1S2G2D2D1")
+				(description "Dual NMOS transistor, 6 pin package")
+			)
+			(property
+				(name "Sheetname")
+				(value "Power")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Power.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "transistor NMOS N-MOS N-MOSFET")
+			)
+			(sheetpath
+				(names "/Power/")
+				(tstamps "/67055802-2ff6-4342-865e-50b31bb1f290/")
+			)
+			(tstamps "c68b0c56-bf8c-4224-b372-c4e25af11ab0" "ae92e115-52a6-42df-89b1-2679797149b4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+				(unit
+					(name "B")
+					(pins
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
 			(ref "R401")
 			(value "2.4k")
 			(footprint "SCK30:R_0805_2012Metric")
@@ -1393,6 +1514,60 @@
 			)
 		)
 		(comp
+			(ref "R408")
+			(value "2.4k")
+			(footprint "SCK30:R_0805_2012Metric")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "SCK30:R_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "SCK30")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Power")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Power.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Power/")
+				(tstamps "/67055802-2ff6-4342-865e-50b31bb1f290/")
+			)
+			(tstamps "537b2d53-48cd-4007-bcc6-4a3f03072c92")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
 			(ref "U401")
 			(value "TP4056")
 			(footprint "SCK30:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.3mm_ThermalVias")
@@ -1591,47 +1766,66 @@
 			)
 		)
 		(comp
-			(ref "AE501")
-			(value "Johanson 2450AT18B100E")
-			(footprint "SCK30:Johanson_2450AT18x100")
-			(description "BLE antenna placeholder - chip antenna + matching per Nordic ref design, footprint TBD before layout")
+			(ref "U404")
+			(value "DW01A")
+			(footprint "SCK30:SOT-23-6")
+			(description "1-cell Li-ion protection IC")
 			(fields
 				(field
-					(name "Footprint") "SCK30:Johanson_2450AT18x100")
+					(name "Footprint") "SCK30:SOT-23-6")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "BLE antenna placeholder - chip antenna + matching per Nordic ref design, footprint TBD before layout")
+					(name "Description") "1-cell Li-ion protection IC")
 			)
 			(libsource
 				(lib "SCK30")
-				(part "Antenna")
-				(description "Antenna")
+				(part "DW01A")
+				(description "Overcharge, overcurrent and overdischarge protection IC for single cell lithium-ion/polymer battery")
 			)
 			(property
 				(name "Sheetname")
-				(value "RadioCore")
+				(value "Power")
 			)
 			(property
 				(name "Sheetfile")
-				(value "RadioCore.kicad_sch")
+				(value "Power.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
-				(value "antenna")
+				(value "battery protection li-ion lipo overcurrent overdischarge overcharge")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "SOT?23*")
 			)
 			(sheetpath
-				(names "/RadioCore/")
-				(tstamps "/fbef7c57-89ce-4dbb-b594-6b708ad26f9d/")
+				(names "/Power/")
+				(tstamps "/67055802-2ff6-4342-865e-50b31bb1f290/")
 			)
-			(tstamps "dd01c11a-686f-4e47-8834-0feb8fc648ac")
+			(tstamps "070f442c-ce57-4a8c-9ee2-269e0b4aee22")
 			(units
 				(unit
 					(name "A")
 					(pins
 						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
 							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "2")
 						)
 					)
 				)
@@ -1669,600 +1863,6 @@
 				(tstamps "/fbef7c57-89ce-4dbb-b594-6b708ad26f9d/")
 			)
 			(tstamps "83f76f15-be58-427d-843c-99165d679e71")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "C511")
-			(value "100nF*")
-			(footprint "SCK30:C_0805_2012Metric")
-			(description "Decoupling capacitor")
-			(fields
-				(field
-					(name "Footprint") "SCK30:C_0805_2012Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Decoupling capacitor")
-			)
-			(libsource
-				(lib "SCK30")
-				(part "C")
-				(description "Unpolarized capacitor")
-			)
-			(property
-				(name "Sheetname")
-				(value "RadioCore")
-			)
-			(property
-				(name "Sheetfile")
-				(value "RadioCore.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "cap capacitor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "C_*")
-			)
-			(sheetpath
-				(names "/RadioCore/")
-				(tstamps "/fbef7c57-89ce-4dbb-b594-6b708ad26f9d/")
-			)
-			(tstamps "abe49266-6814-4dff-89e5-a1205c224e09")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "C512")
-			(value "100nF*")
-			(footprint "SCK30:C_0805_2012Metric")
-			(description "Decoupling capacitor")
-			(fields
-				(field
-					(name "Footprint") "SCK30:C_0805_2012Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Decoupling capacitor")
-			)
-			(libsource
-				(lib "SCK30")
-				(part "C")
-				(description "Unpolarized capacitor")
-			)
-			(property
-				(name "Sheetname")
-				(value "RadioCore")
-			)
-			(property
-				(name "Sheetfile")
-				(value "RadioCore.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "cap capacitor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "C_*")
-			)
-			(sheetpath
-				(names "/RadioCore/")
-				(tstamps "/fbef7c57-89ce-4dbb-b594-6b708ad26f9d/")
-			)
-			(tstamps "8697a982-cd7e-4f8e-b7a5-5e4376b6c7e7")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "C513")
-			(value "100nF*")
-			(footprint "SCK30:C_0805_2012Metric")
-			(description "Decoupling capacitor")
-			(fields
-				(field
-					(name "Footprint") "SCK30:C_0805_2012Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Decoupling capacitor")
-			)
-			(libsource
-				(lib "SCK30")
-				(part "C")
-				(description "Unpolarized capacitor")
-			)
-			(property
-				(name "Sheetname")
-				(value "RadioCore")
-			)
-			(property
-				(name "Sheetfile")
-				(value "RadioCore.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "cap capacitor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "C_*")
-			)
-			(sheetpath
-				(names "/RadioCore/")
-				(tstamps "/fbef7c57-89ce-4dbb-b594-6b708ad26f9d/")
-			)
-			(tstamps "3c2fcf5b-279d-4f67-bb39-e7f0eee6ccd3")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "C514")
-			(value "100nF*")
-			(footprint "SCK30:C_0805_2012Metric")
-			(description "Decoupling capacitor")
-			(fields
-				(field
-					(name "Footprint") "SCK30:C_0805_2012Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Decoupling capacitor")
-			)
-			(libsource
-				(lib "SCK30")
-				(part "C")
-				(description "Unpolarized capacitor")
-			)
-			(property
-				(name "Sheetname")
-				(value "RadioCore")
-			)
-			(property
-				(name "Sheetfile")
-				(value "RadioCore.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "cap capacitor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "C_*")
-			)
-			(sheetpath
-				(names "/RadioCore/")
-				(tstamps "/fbef7c57-89ce-4dbb-b594-6b708ad26f9d/")
-			)
-			(tstamps "9e26d582-ebd9-4333-9a1d-739692fadf40")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "C515")
-			(value "100nF*")
-			(footprint "SCK30:C_0805_2012Metric")
-			(description "Decoupling capacitor")
-			(fields
-				(field
-					(name "Footprint") "SCK30:C_0805_2012Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Decoupling capacitor")
-			)
-			(libsource
-				(lib "SCK30")
-				(part "C")
-				(description "Unpolarized capacitor")
-			)
-			(property
-				(name "Sheetname")
-				(value "RadioCore")
-			)
-			(property
-				(name "Sheetfile")
-				(value "RadioCore.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "cap capacitor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "C_*")
-			)
-			(sheetpath
-				(names "/RadioCore/")
-				(tstamps "/fbef7c57-89ce-4dbb-b594-6b708ad26f9d/")
-			)
-			(tstamps "a4ec0c0a-0274-47be-9810-c2ea29653179")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "C516")
-			(value "100nF*")
-			(footprint "SCK30:C_0805_2012Metric")
-			(description "Decoupling capacitor")
-			(fields
-				(field
-					(name "Footprint") "SCK30:C_0805_2012Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Decoupling capacitor")
-			)
-			(libsource
-				(lib "SCK30")
-				(part "C")
-				(description "Unpolarized capacitor")
-			)
-			(property
-				(name "Sheetname")
-				(value "RadioCore")
-			)
-			(property
-				(name "Sheetfile")
-				(value "RadioCore.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "cap capacitor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "C_*")
-			)
-			(sheetpath
-				(names "/RadioCore/")
-				(tstamps "/fbef7c57-89ce-4dbb-b594-6b708ad26f9d/")
-			)
-			(tstamps "1cf76609-5343-4937-9f4f-660c18ed96f7")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "C517")
-			(value "100nF*")
-			(footprint "SCK30:C_0805_2012Metric")
-			(description "Decoupling capacitor")
-			(fields
-				(field
-					(name "Footprint") "SCK30:C_0805_2012Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Decoupling capacitor")
-			)
-			(libsource
-				(lib "SCK30")
-				(part "C")
-				(description "Unpolarized capacitor")
-			)
-			(property
-				(name "Sheetname")
-				(value "RadioCore")
-			)
-			(property
-				(name "Sheetfile")
-				(value "RadioCore.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "cap capacitor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "C_*")
-			)
-			(sheetpath
-				(names "/RadioCore/")
-				(tstamps "/fbef7c57-89ce-4dbb-b594-6b708ad26f9d/")
-			)
-			(tstamps "62a4da27-e0ec-4b05-8fd7-e4f476f33457")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "C518")
-			(value "100nF*")
-			(footprint "SCK30:C_0805_2012Metric")
-			(description "Decoupling capacitor")
-			(fields
-				(field
-					(name "Footprint") "SCK30:C_0805_2012Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Decoupling capacitor")
-			)
-			(libsource
-				(lib "SCK30")
-				(part "C")
-				(description "Unpolarized capacitor")
-			)
-			(property
-				(name "Sheetname")
-				(value "RadioCore")
-			)
-			(property
-				(name "Sheetfile")
-				(value "RadioCore.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "cap capacitor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "C_*")
-			)
-			(sheetpath
-				(names "/RadioCore/")
-				(tstamps "/fbef7c57-89ce-4dbb-b594-6b708ad26f9d/")
-			)
-			(tstamps "182c70a7-c5f2-4689-ba24-7ae1db2ce46c")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "C519")
-			(value "100nF*")
-			(footprint "SCK30:C_0805_2012Metric")
-			(description "Decoupling capacitor")
-			(fields
-				(field
-					(name "Footprint") "SCK30:C_0805_2012Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Decoupling capacitor")
-			)
-			(libsource
-				(lib "SCK30")
-				(part "C")
-				(description "Unpolarized capacitor")
-			)
-			(property
-				(name "Sheetname")
-				(value "RadioCore")
-			)
-			(property
-				(name "Sheetfile")
-				(value "RadioCore.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "cap capacitor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "C_*")
-			)
-			(sheetpath
-				(names "/RadioCore/")
-				(tstamps "/fbef7c57-89ce-4dbb-b594-6b708ad26f9d/")
-			)
-			(tstamps "db8125d2-fadf-4691-a5eb-65807108be2a")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "C520")
-			(value "15pF*")
-			(footprint "SCK30:C_0805_2012Metric")
-			(description "Decoupling capacitor")
-			(fields
-				(field
-					(name "Footprint") "SCK30:C_0805_2012Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Decoupling capacitor")
-			)
-			(libsource
-				(lib "SCK30")
-				(part "C")
-				(description "Unpolarized capacitor")
-			)
-			(property
-				(name "Sheetname")
-				(value "RadioCore")
-			)
-			(property
-				(name "Sheetfile")
-				(value "RadioCore.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "cap capacitor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "C_*")
-			)
-			(sheetpath
-				(names "/RadioCore/")
-				(tstamps "/fbef7c57-89ce-4dbb-b594-6b708ad26f9d/")
-			)
-			(tstamps "52578573-d272-4a18-bff7-b8353c88d9a8")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "C521")
-			(value "15pF*")
-			(footprint "SCK30:C_0805_2012Metric")
-			(description "Decoupling capacitor")
-			(fields
-				(field
-					(name "Footprint") "SCK30:C_0805_2012Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Decoupling capacitor")
-			)
-			(libsource
-				(lib "SCK30")
-				(part "C")
-				(description "Unpolarized capacitor")
-			)
-			(property
-				(name "Sheetname")
-				(value "RadioCore")
-			)
-			(property
-				(name "Sheetfile")
-				(value "RadioCore.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "cap capacitor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "C_*")
-			)
-			(sheetpath
-				(names "/RadioCore/")
-				(tstamps "/fbef7c57-89ce-4dbb-b594-6b708ad26f9d/")
-			)
-			(tstamps "338b2afe-2227-4a52-9a04-96ab482859b8")
 			(units
 				(unit
 					(name "A")
@@ -2425,6 +2025,222 @@
 				(tstamps "/fbef7c57-89ce-4dbb-b594-6b708ad26f9d/")
 			)
 			(tstamps "60b4bf53-97b1-44eb-abb1-7d27ead1bb5b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C525")
+			(value "100nF")
+			(footprint "SCK30:C_0402_1005Metric")
+			(description "MCU VDD decoupling")
+			(fields
+				(field
+					(name "Footprint") "SCK30:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "MCU VDD decoupling")
+			)
+			(libsource
+				(lib "SCK30")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "RadioCore")
+			)
+			(property
+				(name "Sheetfile")
+				(value "RadioCore.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/RadioCore/")
+				(tstamps "/fbef7c57-89ce-4dbb-b594-6b708ad26f9d/")
+			)
+			(tstamps "e8c68be8-8e2d-4b8b-a0f2-2ca70dc05d1b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C526")
+			(value "100nF")
+			(footprint "SCK30:C_0402_1005Metric")
+			(description "Decoupling capacitor")
+			(fields
+				(field
+					(name "Footprint") "SCK30:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Decoupling capacitor")
+			)
+			(libsource
+				(lib "SCK30")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "RadioCore")
+			)
+			(property
+				(name "Sheetfile")
+				(value "RadioCore.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/RadioCore/")
+				(tstamps "/fbef7c57-89ce-4dbb-b594-6b708ad26f9d/")
+			)
+			(tstamps "418be896-1437-49b2-8d68-c527586c1865")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C527")
+			(value "100nF")
+			(footprint "SCK30:C_0402_1005Metric")
+			(description "Decoupling capacitor")
+			(fields
+				(field
+					(name "Footprint") "SCK30:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Decoupling capacitor")
+			)
+			(libsource
+				(lib "SCK30")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "RadioCore")
+			)
+			(property
+				(name "Sheetfile")
+				(value "RadioCore.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/RadioCore/")
+				(tstamps "/fbef7c57-89ce-4dbb-b594-6b708ad26f9d/")
+			)
+			(tstamps "54b51428-75c0-4800-b376-8a8c84d98a9e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C528")
+			(value "1uF")
+			(footprint "SCK30:C_0402_1005Metric")
+			(description "Decoupling capacitor")
+			(fields
+				(field
+					(name "Footprint") "SCK30:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Decoupling capacitor")
+			)
+			(libsource
+				(lib "SCK30")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "RadioCore")
+			)
+			(property
+				(name "Sheetfile")
+				(value "RadioCore.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/RadioCore/")
+				(tstamps "/fbef7c57-89ce-4dbb-b594-6b708ad26f9d/")
+			)
+			(tstamps "fa731b4b-5c5f-449f-b2c2-d325dc6496c7")
 			(units
 				(unit
 					(name "A")
@@ -4372,22 +4188,22 @@
 		)
 		(comp
 			(ref "U501")
-			(value "nRF52840-QIAA-R")
-			(footprint "SCK30:Nordic_AQFN-73-1EP_7x7mm_P0.5mm")
-			(description "Nordic nRF52840 BLE/802.15.4 SoC - official KiCad symbol, Nordic-verified pinout")
+			(value "MDBT50Q-1MV2")
+			(footprint "SCK30:Raytac_MDBT50Q")
+			(datasheet "https://www.raytac.com/download/index.php?index_id=43")
+			(description "nRF52840 BLE module, Raytac MDBT50Q-1MV2, chip antenna, 1MB flash / 256KB RAM")
 			(fields
 				(field
-					(name "Footprint") "SCK30:Nordic_AQFN-73-1EP_7x7mm_P0.5mm")
+					(name "Footprint") "SCK30:Raytac_MDBT50Q")
 				(field
-					(name "Datasheet")
-				)
+					(name "Datasheet") "https://www.raytac.com/download/index.php?index_id=43")
 				(field
-					(name "Description") "Nordic nRF52840 BLE/802.15.4 SoC - official KiCad symbol, Nordic-verified pinout")
+					(name "Description") "nRF52840 BLE module, Raytac MDBT50Q-1MV2, chip antenna, 1MB flash / 256KB RAM")
 			)
 			(libsource
 				(lib "SCK30")
-				(part "nRF52840")
-				(description "Multiprotocol BLE/ANT/2.4 GHz/802.15.4 Cortex-M4F SoC, AQFN-73")
+				(part "MDBT50Q-1MV2")
+				(description "Multiprotocol BLE/ANT/2.4 GHz/802.15.4 Cortex-M4F SoC, nRF52840 module")
 			)
 			(property
 				(name "Sheetname")
@@ -4399,242 +4215,203 @@
 			)
 			(property
 				(name "ki_keywords")
-				(value "MCU ARM BLE ANT 2.4GHz 802.15.4")
+				(value "BLE ANT ZigBee Thread 802.15.4 nRF52840 nordic MDBT50Q")
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "Nordic*AQFN*1EP*7x7mm*P0.5mm*")
+				(value "Raytac?MDBT50Q*")
 			)
 			(sheetpath
 				(names "/RadioCore/")
 				(tstamps "/fbef7c57-89ce-4dbb-b594-6b708ad26f9d/")
 			)
-			(tstamps "a82c438a-e421-444b-b4f4-0080e284d93d")
+			(tstamps "04272409-51fb-4650-bc57-518e55b46bcc")
 			(units
 				(unit
 					(name "A")
 					(pins
 						(pin
-							(num "H23")
+							(num "51")
 						)
 						(pin
-							(num "B24")
+							(num "53")
 						)
 						(pin
-							(num "A23")
+							(num "11")
 						)
 						(pin
-							(num "AC13")
+							(num "9")
 						)
 						(pin
-							(num "AA24")
+							(num "20")
 						)
 						(pin
-							(num "AC24")
+							(num "21")
 						)
 						(pin
-							(num "C1")
+							(num "13")
 						)
 						(pin
-							(num "A18")
+							(num "10")
 						)
 						(pin
-							(num "D23")
+							(num "14")
 						)
 						(pin
-							(num "B5")
+							(num "12")
 						)
 						(pin
-							(num "N24")
+							(num "52")
 						)
 						(pin
-							(num "E24")
+							(num "54")
 						)
 						(pin
-							(num "AC5")
+							(num "34")
 						)
 						(pin
-							(num "AD23")
+							(num "35")
 						)
 						(pin
-							(num "B1")
+							(num "61")
 						)
 						(pin
-							(num "AD14")
+							(num "50")
 						)
 						(pin
-							(num "A22")
+							(num "60")
 						)
 						(pin
-							(num "W1")
+							(num "56")
 						)
 						(pin
-							(num "EP")
+							(num "59")
 						)
 						(pin
-							(num "B7")
+							(num "57")
 						)
 						(pin
-							(num "Y2")
+							(num "58")
 						)
 						(pin
-							(num "F23")
+							(num "25")
 						)
 						(pin
-							(num "AD2")
+							(num "3")
 						)
 						(pin
-							(num "B3")
+							(num "4")
 						)
 						(pin
-							(num "AB2")
+							(num "5")
 						)
 						(pin
-							(num "D2")
+							(num "6")
 						)
 						(pin
-							(num "F2")
+							(num "7")
 						)
 						(pin
-							(num "A12")
+							(num "8")
 						)
 						(pin
-							(num "B13")
+							(num "28")
 						)
 						(pin
-							(num "J1")
+							(num "30")
 						)
 						(pin
-							(num "K2")
+							(num "55")
 						)
 						(pin
-							(num "L1")
+							(num "2")
 						)
 						(pin
-							(num "M2")
+							(num "33")
 						)
 						(pin
-							(num "N1")
+							(num "1")
 						)
 						(pin
-							(num "L24")
+							(num "15")
 						)
 						(pin
-							(num "J24")
+							(num "32")
 						)
 						(pin
-							(num "T2")
+							(num "31")
 						)
 						(pin
-							(num "U1")
+							(num "17")
 						)
 						(pin
-							(num "AD8")
+							(num "18")
 						)
 						(pin
-							(num "AC9")
+							(num "22")
 						)
 						(pin
-							(num "AD10")
+							(num "24")
 						)
 						(pin
-							(num "AC11")
+							(num "37")
 						)
 						(pin
-							(num "AD12")
+							(num "36")
 						)
 						(pin
-							(num "AC15")
+							(num "39")
 						)
 						(pin
-							(num "AD16")
+							(num "38")
 						)
 						(pin
-							(num "AC17")
+							(num "41")
 						)
 						(pin
-							(num "AD18")
+							(num "40")
 						)
 						(pin
-							(num "AC19")
+							(num "42")
 						)
 						(pin
-							(num "AD20")
+							(num "44")
 						)
 						(pin
-							(num "AC21")
+							(num "43")
 						)
 						(pin
-							(num "G1")
+							(num "46")
 						)
 						(pin
-							(num "H2")
+							(num "45")
 						)
 						(pin
-							(num "B11")
+							(num "48")
 						)
 						(pin
-							(num "A10")
+							(num "49")
 						)
 						(pin
-							(num "B9")
+							(num "19")
 						)
 						(pin
-							(num "A8")
+							(num "16")
 						)
 						(pin
-							(num "AD22")
+							(num "47")
 						)
 						(pin
-							(num "Y23")
+							(num "29")
 						)
 						(pin
-							(num "W24")
+							(num "27")
 						)
 						(pin
-							(num "V23")
+							(num "26")
 						)
 						(pin
-							(num "U24")
-						)
-						(pin
-							(num "T23")
-						)
-						(pin
-							(num "R24")
-						)
-						(pin
-							(num "P23")
-						)
-						(pin
-							(num "P2")
-						)
-						(pin
-							(num "R1")
-						)
-						(pin
-							(num "A20")
-						)
-						(pin
-							(num "B19")
-						)
-						(pin
-							(num "B17")
-						)
-						(pin
-							(num "A16")
-						)
-						(pin
-							(num "B15")
-						)
-						(pin
-							(num "A14")
-						)
-						(pin
-							(num "AD4")
-						)
-						(pin
-							(num "AD6")
+							(num "23")
 						)
 					)
 				)
@@ -4855,60 +4632,6 @@
 						)
 						(pin
 							(num "3")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "Y501")
-			(value "32MHz")
-			(footprint "SCK30:Crystal_SMD_3225-4Pin_3.2x2.5mm")
-			(description "Crystal")
-			(fields
-				(field
-					(name "Footprint") "SCK30:Crystal_SMD_3225-4Pin_3.2x2.5mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Crystal")
-			)
-			(libsource
-				(lib "SCK30")
-				(part "Crystal")
-				(description "Two pin crystal")
-			)
-			(property
-				(name "Sheetname")
-				(value "RadioCore")
-			)
-			(property
-				(name "Sheetfile")
-				(value "RadioCore.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "quartz ceramic resonator oscillator")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Crystal*")
-			)
-			(sheetpath
-				(names "/RadioCore/")
-				(tstamps "/fbef7c57-89ce-4dbb-b594-6b708ad26f9d/")
-			)
-			(tstamps "d23eaeac-4c7a-4ee2-8cf6-5059eb12298a")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
 						)
 					)
 				)
@@ -6831,32 +6554,6 @@
 	(libparts
 		(libpart
 			(lib "SCK30")
-			(part "Antenna")
-			(description "Antenna")
-			(fields
-				(field
-					(name "Reference") "AE")
-				(field
-					(name "Value") "Antenna")
-				(field
-					(name "Footprint")
-				)
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Antenna")
-			)
-			(pins
-				(pin
-					(num "1")
-					(name "A")
-					(type "input")
-				)
-			)
-		)
-		(libpart
-			(lib "SCK30")
 			(part "Battery_2pin")
 			(description "18650/21700 Li-ion cell, 2-pin JST PH")
 			(fields
@@ -7451,6 +7148,59 @@
 		)
 		(libpart
 			(lib "SCK30")
+			(part "DW01A")
+			(description "Overcharge, overcurrent and overdischarge protection IC for single cell lithium-ion/polymer battery")
+			(docs "https://hmsemi.com/downfile/DW01A.PDF")
+			(footprints
+				(fp "SOT?23*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "DW01A")
+				(field
+					(name "Footprint") "SCK30:SOT-23-6")
+				(field
+					(name "Datasheet") "https://hmsemi.com/downfile/DW01A.PDF")
+				(field
+					(name "Description") "Overcharge, overcurrent and overdischarge protection IC for single cell lithium-ion/polymer battery")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "OD")
+					(type "output")
+				)
+				(pin
+					(num "2")
+					(name "CS")
+					(type "input")
+				)
+				(pin
+					(num "3")
+					(name "OC")
+					(type "output")
+				)
+				(pin
+					(num "4")
+					(name "TD")
+					(type "no_connect")
+				)
+				(pin
+					(num "5")
+					(name "VCC")
+					(type "power_in")
+				)
+				(pin
+					(num "6")
+					(name "GND")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "SCK30")
 			(part "D_Schottky")
 			(description "Schottky diode")
 			(footprints
@@ -7828,6 +7578,334 @@
 		)
 		(libpart
 			(lib "SCK30")
+			(part "MDBT50Q-1MV2")
+			(description "Multiprotocol BLE/ANT/2.4 GHz/802.15.4 Cortex-M4F SoC, nRF52840 module")
+			(docs "https://www.raytac.com/download/index.php?index_id=43")
+			(footprints
+				(fp "Raytac?MDBT50Q*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "MDBT50Q-1MV2")
+				(field
+					(name "Footprint") "SCK30:Raytac_MDBT50Q")
+				(field
+					(name "Datasheet") "https://www.raytac.com/download/index.php?index_id=43")
+				(field
+					(name "Description") "Multiprotocol BLE/ANT/2.4 GHz/802.15.4 Cortex-M4F SoC, nRF52840 module")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "P1.10")
+					(type "bidirectional")
+				)
+				(pin
+					(num "4")
+					(name "P1.11")
+					(type "bidirectional")
+				)
+				(pin
+					(num "5")
+					(name "P1.12")
+					(type "bidirectional")
+				)
+				(pin
+					(num "6")
+					(name "P1.13")
+					(type "bidirectional")
+				)
+				(pin
+					(num "7")
+					(name "P1.14")
+					(type "bidirectional")
+				)
+				(pin
+					(num "8")
+					(name "P1.15")
+					(type "bidirectional")
+				)
+				(pin
+					(num "9")
+					(name "P0.03")
+					(type "bidirectional")
+				)
+				(pin
+					(num "10")
+					(name "P0.29")
+					(type "bidirectional")
+				)
+				(pin
+					(num "11")
+					(name "P0.02")
+					(type "bidirectional")
+				)
+				(pin
+					(num "12")
+					(name "P0.31")
+					(type "bidirectional")
+				)
+				(pin
+					(num "13")
+					(name "P0.28")
+					(type "bidirectional")
+				)
+				(pin
+					(num "14")
+					(name "P0.30")
+					(type "bidirectional")
+				)
+				(pin
+					(num "15")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "16")
+					(name "P0.27")
+					(type "bidirectional")
+				)
+				(pin
+					(num "17")
+					(name "P0.00")
+					(type "bidirectional")
+				)
+				(pin
+					(num "18")
+					(name "P0.01")
+					(type "bidirectional")
+				)
+				(pin
+					(num "19")
+					(name "P0.26")
+					(type "bidirectional")
+				)
+				(pin
+					(num "20")
+					(name "P0.04")
+					(type "bidirectional")
+				)
+				(pin
+					(num "21")
+					(name "P0.05")
+					(type "bidirectional")
+				)
+				(pin
+					(num "22")
+					(name "P0.06")
+					(type "bidirectional")
+				)
+				(pin
+					(num "23")
+					(name "P0.07")
+					(type "bidirectional")
+				)
+				(pin
+					(num "24")
+					(name "P0.08")
+					(type "bidirectional")
+				)
+				(pin
+					(num "25")
+					(name "P1.08")
+					(type "bidirectional")
+				)
+				(pin
+					(num "26")
+					(name "P1.09")
+					(type "bidirectional")
+				)
+				(pin
+					(num "27")
+					(name "P0.11")
+					(type "bidirectional")
+				)
+				(pin
+					(num "28")
+					(name "VDD")
+					(type "power_in")
+				)
+				(pin
+					(num "29")
+					(name "P0.12")
+					(type "bidirectional")
+				)
+				(pin
+					(num "30")
+					(name "VDDH")
+					(type "power_in")
+				)
+				(pin
+					(num "31")
+					(name "DCCH")
+					(type "power_out")
+				)
+				(pin
+					(num "32")
+					(name "VBUS")
+					(type "power_in")
+				)
+				(pin
+					(num "33")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "34")
+					(name "D-")
+					(type "bidirectional")
+				)
+				(pin
+					(num "35")
+					(name "D+")
+					(type "bidirectional")
+				)
+				(pin
+					(num "36")
+					(name "P0.14")
+					(type "bidirectional")
+				)
+				(pin
+					(num "37")
+					(name "P0.13")
+					(type "bidirectional")
+				)
+				(pin
+					(num "38")
+					(name "P0.16")
+					(type "bidirectional")
+				)
+				(pin
+					(num "39")
+					(name "P0.15")
+					(type "bidirectional")
+				)
+				(pin
+					(num "40")
+					(name "P0.18")
+					(type "bidirectional")
+				)
+				(pin
+					(num "41")
+					(name "P0.17")
+					(type "bidirectional")
+				)
+				(pin
+					(num "42")
+					(name "P0.19")
+					(type "bidirectional")
+				)
+				(pin
+					(num "43")
+					(name "P0.21")
+					(type "bidirectional")
+				)
+				(pin
+					(num "44")
+					(name "P0.20")
+					(type "bidirectional")
+				)
+				(pin
+					(num "45")
+					(name "P0.23")
+					(type "bidirectional")
+				)
+				(pin
+					(num "46")
+					(name "P0.22")
+					(type "bidirectional")
+				)
+				(pin
+					(num "47")
+					(name "P1.00")
+					(type "bidirectional")
+				)
+				(pin
+					(num "48")
+					(name "P0.24")
+					(type "bidirectional")
+				)
+				(pin
+					(num "49")
+					(name "P0.25")
+					(type "bidirectional")
+				)
+				(pin
+					(num "50")
+					(name "P1.02")
+					(type "bidirectional")
+				)
+				(pin
+					(num "51")
+					(name "SWDIO")
+					(type "bidirectional")
+				)
+				(pin
+					(num "52")
+					(name "P0.09")
+					(type "bidirectional")
+				)
+				(pin
+					(num "53")
+					(name "SWDCLK")
+					(type "input")
+				)
+				(pin
+					(num "54")
+					(name "P0.10")
+					(type "bidirectional")
+				)
+				(pin
+					(num "55")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "56")
+					(name "P1.04")
+					(type "bidirectional")
+				)
+				(pin
+					(num "57")
+					(name "P1.06")
+					(type "bidirectional")
+				)
+				(pin
+					(num "58")
+					(name "P1.07")
+					(type "bidirectional")
+				)
+				(pin
+					(num "59")
+					(name "P1.05")
+					(type "bidirectional")
+				)
+				(pin
+					(num "60")
+					(name "P1.03")
+					(type "bidirectional")
+				)
+				(pin
+					(num "61")
+					(name "P1.01")
+					(type "bidirectional")
+				)
+			)
+		)
+		(libpart
+			(lib "SCK30")
 			(part "MT3608")
 			(description "High Efficiency 1.2MHz 2A Step Up Converter, 2-24V Vin, 28V Vout, 4A current limit, 1.2MHz, SOT23-6")
 			(docs "https://www.olimex.com/Products/Breadboarding/BB-PWR-3608/resources/MT3608.pdf")
@@ -7876,6 +7954,57 @@
 					(num "6")
 					(name "NC")
 					(type "no_connect")
+				)
+			)
+		)
+		(libpart
+			(lib "SCK30")
+			(part "Q_Dual_NMOS_S1G1S2G2D2D1")
+			(description "Dual NMOS transistor, 6 pin package")
+			(docs "~")
+			(fields
+				(field
+					(name "Reference") "Q")
+				(field
+					(name "Value") "Q_Dual_NMOS_S1G1S2G2D2D1")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "~")
+				(field
+					(name "Description") "Dual NMOS transistor, 6 pin package")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "S")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "G")
+					(type "input")
+				)
+				(pin
+					(num "3")
+					(name "S")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "G")
+					(type "input")
+				)
+				(pin
+					(num "5")
+					(name "D")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "D")
+					(type "passive")
 				)
 			)
 		)
@@ -8409,399 +8538,6 @@
 				)
 			)
 		)
-		(libpart
-			(lib "SCK30")
-			(part "nRF52840")
-			(description "Multiprotocol BLE/ANT/2.4 GHz/802.15.4 Cortex-M4F SoC, AQFN-73")
-			(docs "http://infocenter.nordicsemi.com/topic/com.nordic.infocenter.nrf52/dita/nrf52/chips/nrf52840.html")
-			(footprints
-				(fp "Nordic*AQFN*1EP*7x7mm*P0.5mm*")
-			)
-			(fields
-				(field
-					(name "Reference") "U")
-				(field
-					(name "Value") "nRF52840")
-				(field
-					(name "Footprint") "Package_DFN_QFN:Nordic_AQFN-73-1EP_7x7mm_P0.5mm")
-				(field
-					(name "Datasheet") "http://infocenter.nordicsemi.com/topic/com.nordic.infocenter.nrf52/dita/nrf52/chips/nrf52840.html")
-				(field
-					(name "Description") "Multiprotocol BLE/ANT/2.4 GHz/802.15.4 Cortex-M4F SoC, AQFN-73")
-			)
-			(pins
-				(pin
-					(num "A8")
-					(name "AIN7/P0.31")
-					(type "bidirectional")
-				)
-				(pin
-					(num "A10")
-					(name "AIN5/P0.29")
-					(type "bidirectional")
-				)
-				(pin
-					(num "A12")
-					(name "AIN0/P0.02")
-					(type "bidirectional")
-				)
-				(pin
-					(num "A14")
-					(name "P1.15")
-					(type "bidirectional")
-				)
-				(pin
-					(num "A16")
-					(name "P1.13")
-					(type "bidirectional")
-				)
-				(pin
-					(num "A18")
-					(name "DEC2")
-					(type "passive")
-				)
-				(pin
-					(num "A20")
-					(name "P1.10")
-					(type "bidirectional")
-				)
-				(pin
-					(num "A22")
-					(name "VDD")
-					(type "passive")
-				)
-				(pin
-					(num "A23")
-					(name "XC2")
-					(type "input")
-				)
-				(pin
-					(num "AA24")
-					(name "SWDCLK")
-					(type "input")
-				)
-				(pin
-					(num "AB2")
-					(name "DCCH")
-					(type "power_out")
-				)
-				(pin
-					(num "AC5")
-					(name "DECUSB")
-					(type "passive")
-				)
-				(pin
-					(num "AC9")
-					(name "P0.14")
-					(type "bidirectional")
-				)
-				(pin
-					(num "AC11")
-					(name "P0.16")
-					(type "bidirectional")
-				)
-				(pin
-					(num "AC13")
-					(name "P0.18/~{RESET}")
-					(type "bidirectional")
-				)
-				(pin
-					(num "AC15")
-					(name "P0.19")
-					(type "bidirectional")
-				)
-				(pin
-					(num "AC17")
-					(name "P0.21")
-					(type "bidirectional")
-				)
-				(pin
-					(num "AC19")
-					(name "P0.23")
-					(type "bidirectional")
-				)
-				(pin
-					(num "AC21")
-					(name "P0.25")
-					(type "bidirectional")
-				)
-				(pin
-					(num "AC24")
-					(name "SWDIO")
-					(type "bidirectional")
-				)
-				(pin
-					(num "AD2")
-					(name "VBUS")
-					(type "power_in")
-				)
-				(pin
-					(num "AD4")
-					(name "D-")
-					(type "bidirectional")
-				)
-				(pin
-					(num "AD6")
-					(name "D+")
-					(type "bidirectional")
-				)
-				(pin
-					(num "AD8")
-					(name "P0.13")
-					(type "bidirectional")
-				)
-				(pin
-					(num "AD10")
-					(name "P0.15")
-					(type "bidirectional")
-				)
-				(pin
-					(num "AD12")
-					(name "P0.17")
-					(type "bidirectional")
-				)
-				(pin
-					(num "AD14")
-					(name "VDD")
-					(type "passive")
-				)
-				(pin
-					(num "AD16")
-					(name "P0.20")
-					(type "bidirectional")
-				)
-				(pin
-					(num "AD18")
-					(name "P0.22")
-					(type "bidirectional")
-				)
-				(pin
-					(num "AD20")
-					(name "P0.24")
-					(type "bidirectional")
-				)
-				(pin
-					(num "AD22")
-					(name "TRACEDATA0/P1.00")
-					(type "bidirectional")
-				)
-				(pin
-					(num "AD23")
-					(name "VDD")
-					(type "passive")
-				)
-				(pin
-					(num "B1")
-					(name "VDD")
-					(type "power_in")
-				)
-				(pin
-					(num "B3")
-					(name "DCC")
-					(type "power_out")
-				)
-				(pin
-					(num "B5")
-					(name "DEC4")
-					(type "passive")
-				)
-				(pin
-					(num "B7")
-					(name "VSS")
-					(type "power_in")
-				)
-				(pin
-					(num "B9")
-					(name "AIN6/P0.30")
-					(type "bidirectional")
-				)
-				(pin
-					(num "B11")
-					(name "AIN4/P0.28")
-					(type "bidirectional")
-				)
-				(pin
-					(num "B13")
-					(name "AIN1/P0.03")
-					(type "bidirectional")
-				)
-				(pin
-					(num "B15")
-					(name "P1.14")
-					(type "bidirectional")
-				)
-				(pin
-					(num "B17")
-					(name "P1.12")
-					(type "bidirectional")
-				)
-				(pin
-					(num "B19")
-					(name "P1.11")
-					(type "bidirectional")
-				)
-				(pin
-					(num "B24")
-					(name "XC1")
-					(type "input")
-				)
-				(pin
-					(num "C1")
-					(name "DEC1")
-					(type "passive")
-				)
-				(pin
-					(num "D2")
-					(name "XL1/P0.00")
-					(type "bidirectional")
-				)
-				(pin
-					(num "D23")
-					(name "DEC3")
-					(type "passive")
-				)
-				(pin
-					(num "E24")
-					(name "DEC6")
-					(type "passive")
-				)
-				(pin
-					(num "EP")
-					(name "VSS")
-					(type "passive")
-				)
-				(pin
-					(num "F2")
-					(name "XL2/P0.01")
-					(type "bidirectional")
-				)
-				(pin
-					(num "F23")
-					(name "VSS_PA")
-					(type "power_in")
-				)
-				(pin
-					(num "G1")
-					(name "P0.26")
-					(type "bidirectional")
-				)
-				(pin
-					(num "H2")
-					(name "P0.27")
-					(type "bidirectional")
-				)
-				(pin
-					(num "H23")
-					(name "ANT")
-					(type "passive")
-				)
-				(pin
-					(num "J1")
-					(name "AIN2/P0.04")
-					(type "bidirectional")
-				)
-				(pin
-					(num "J24")
-					(name "NFC2/P0.10")
-					(type "bidirectional")
-				)
-				(pin
-					(num "K2")
-					(name "AIN3/P0.05")
-					(type "bidirectional")
-				)
-				(pin
-					(num "L1")
-					(name "P0.06")
-					(type "bidirectional")
-				)
-				(pin
-					(num "L24")
-					(name "NFC1/P0.09")
-					(type "bidirectional")
-				)
-				(pin
-					(num "M2")
-					(name "TRACECLK/P0.07")
-					(type "bidirectional")
-				)
-				(pin
-					(num "N1")
-					(name "P0.08")
-					(type "bidirectional")
-				)
-				(pin
-					(num "N24")
-					(name "DEC5")
-					(type "passive")
-				)
-				(pin
-					(num "P2")
-					(name "P1.08")
-					(type "bidirectional")
-				)
-				(pin
-					(num "P23")
-					(name "P1.07")
-					(type "bidirectional")
-				)
-				(pin
-					(num "R1")
-					(name "TRACEDATA3/P1.09")
-					(type "bidirectional")
-				)
-				(pin
-					(num "R24")
-					(name "P1.06")
-					(type "bidirectional")
-				)
-				(pin
-					(num "T2")
-					(name "TRACEDATA2/P0.11")
-					(type "bidirectional")
-				)
-				(pin
-					(num "T23")
-					(name "P1.05")
-					(type "bidirectional")
-				)
-				(pin
-					(num "U1")
-					(name "TRACEDATA1/P0.12")
-					(type "bidirectional")
-				)
-				(pin
-					(num "U24")
-					(name "P1.04")
-					(type "bidirectional")
-				)
-				(pin
-					(num "V23")
-					(name "P1.03")
-					(type "bidirectional")
-				)
-				(pin
-					(num "W1")
-					(name "VDD")
-					(type "passive")
-				)
-				(pin
-					(num "W24")
-					(name "P1.02")
-					(type "bidirectional")
-				)
-				(pin
-					(num "Y2")
-					(name "VDDH")
-					(type "power_in")
-				)
-				(pin
-					(num "Y23")
-					(name "P1.01")
-					(type "bidirectional")
-				)
-			)
-		)
 	)
 	(libraries
 		(library
@@ -8831,6 +8567,16 @@
 			)
 			(node
 				(ref "C524")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C525")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C526")
 				(pin "1")
 				(pintype "passive")
 			)
@@ -8961,38 +8707,14 @@
 			)
 			(node
 				(ref "U501")
-				(pin "A22")
-				(pinfunction "VDD_A22")
-				(pintype "passive")
-			)
-			(node
-				(ref "U501")
-				(pin "AD14")
-				(pinfunction "VDD_AD14")
-				(pintype "passive")
-			)
-			(node
-				(ref "U501")
-				(pin "AD23")
-				(pinfunction "VDD_AD23")
-				(pintype "passive")
-			)
-			(node
-				(ref "U501")
-				(pin "B1")
-				(pinfunction "VDD_B1")
+				(pin "28")
+				(pinfunction "VDD_28")
 				(pintype "power_in")
 			)
 			(node
 				(ref "U501")
-				(pin "W1")
-				(pinfunction "VDD_W1")
-				(pintype "passive")
-			)
-			(node
-				(ref "U501")
-				(pin "Y2")
-				(pinfunction "VDDH_Y2")
+				(pin "30")
+				(pinfunction "VDDH_30")
 				(pintype "power_in")
 			)
 			(node
@@ -9069,8 +8791,8 @@
 			)
 			(node
 				(ref "U501")
-				(pin "B11")
-				(pinfunction "AIN4/P0.28_B11")
+				(pin "11")
+				(pinfunction "P0.02_11")
 				(pintype "bidirectional")
 			)
 		)
@@ -9086,8 +8808,8 @@
 			)
 			(node
 				(ref "U501")
-				(pin "A10")
-				(pinfunction "AIN5/P0.29_A10")
+				(pin "9")
+				(pinfunction "P0.03_9")
 				(pintype "bidirectional")
 			)
 		)
@@ -9103,8 +8825,8 @@
 			)
 			(node
 				(ref "U501")
-				(pin "B9")
-				(pinfunction "AIN6/P0.30_B9")
+				(pin "10")
+				(pinfunction "P0.29_10")
 				(pintype "bidirectional")
 			)
 		)
@@ -9120,8 +8842,8 @@
 			)
 			(node
 				(ref "U501")
-				(pin "A8")
-				(pinfunction "AIN7/P0.31_A8")
+				(pin "12")
+				(pinfunction "P0.31_12")
 				(pintype "bidirectional")
 			)
 		)
@@ -9153,6 +8875,11 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "R408")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
 				(ref "U401")
 				(pin "5")
 				(pinfunction "BAT_5")
@@ -9179,6 +8906,40 @@
 		)
 		(net
 			(code "8")
+			(name "CELL-")
+			(class "Default")
+			(node
+				(ref "C404")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J402")
+				(pin "2")
+				(pinfunction "BAT-_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J403")
+				(pin "2")
+				(pinfunction "BAT-_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q401")
+				(pin "1")
+				(pinfunction "S_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U404")
+				(pin "6")
+				(pinfunction "GND_6")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "9")
 			(name "EINK_BUSY")
 			(class "Default")
 			(node
@@ -9195,13 +8956,13 @@
 			)
 			(node
 				(ref "U501")
-				(pin "M2")
-				(pinfunction "TRACECLK/P0.07_M2")
+				(pin "58")
+				(pinfunction "P1.07_58")
 				(pintype "bidirectional")
 			)
 		)
 		(net
-			(code "9")
+			(code "10")
 			(name "EINK_CS")
 			(class "Default")
 			(node
@@ -9218,13 +8979,13 @@
 			)
 			(node
 				(ref "U501")
-				(pin "B13")
-				(pinfunction "AIN1/P0.03_B13")
+				(pin "49")
+				(pinfunction "P0.25_49")
 				(pintype "bidirectional")
 			)
 		)
 		(net
-			(code "10")
+			(code "11")
 			(name "EINK_DC")
 			(class "Default")
 			(node
@@ -9241,13 +9002,13 @@
 			)
 			(node
 				(ref "U501")
-				(pin "J1")
-				(pinfunction "AIN2/P0.04_J1")
+				(pin "22")
+				(pinfunction "P0.06_22")
 				(pintype "bidirectional")
 			)
 		)
 		(net
-			(code "11")
+			(code "12")
 			(name "EINK_RST")
 			(class "Default")
 			(node
@@ -9264,13 +9025,13 @@
 			)
 			(node
 				(ref "U501")
-				(pin "L1")
-				(pinfunction "P0.06_L1")
+				(pin "57")
+				(pinfunction "P1.06_57")
 				(pintype "bidirectional")
 			)
 		)
 		(net
-			(code "12")
+			(code "13")
 			(name "GND")
 			(class "Default")
 			(node
@@ -9330,61 +9091,6 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "C511")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C512")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C513")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C514")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C515")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C516")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C517")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C518")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C519")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C520")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "C521")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
 				(ref "C522")
 				(pin "2")
 				(pintype "passive")
@@ -9397,6 +9103,26 @@
 			(node
 				(ref "C524")
 				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C525")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C526")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C527")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C528")
+				(pin "1")
 				(pintype "passive")
 			)
 			(node
@@ -9557,18 +9283,6 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "J402")
-				(pin "2")
-				(pinfunction "BAT-_2")
-				(pintype "passive")
-			)
-			(node
-				(ref "J403")
-				(pin "2")
-				(pinfunction "BAT-_2")
-				(pintype "passive")
-			)
-			(node
 				(ref "J503")
 				(pin "A1")
 				(pinfunction "GND_A1")
@@ -9626,6 +9340,12 @@
 				(ref "J601")
 				(pin "2")
 				(pinfunction "Ext_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q401")
+				(pin "3")
+				(pinfunction "S_3")
 				(pintype "passive")
 			)
 			(node
@@ -9706,22 +9426,40 @@
 				(pintype "power_in")
 			)
 			(node
+				(ref "U404")
+				(pin "2")
+				(pinfunction "CS_2")
+				(pintype "input")
+			)
+			(node
 				(ref "U501")
-				(pin "B7")
-				(pinfunction "VSS_B7")
+				(pin "1")
+				(pinfunction "GND_1")
 				(pintype "power_in")
 			)
 			(node
 				(ref "U501")
-				(pin "EP")
-				(pinfunction "VSS_EP")
+				(pin "15")
+				(pinfunction "GND_15")
 				(pintype "passive")
 			)
 			(node
 				(ref "U501")
-				(pin "F23")
-				(pinfunction "VSS_PA_F23")
-				(pintype "power_in")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U501")
+				(pin "33")
+				(pinfunction "GND_33")
+				(pintype "passive")
+			)
+			(node
+				(ref "U501")
+				(pin "55")
+				(pinfunction "GND_55")
+				(pintype "passive")
 			)
 			(node
 				(ref "U502")
@@ -9767,13 +9505,47 @@
 			)
 		)
 		(net
-			(code "13")
+			(code "14")
+			(name "G_OC")
+			(class "Default")
+			(node
+				(ref "Q401")
+				(pin "4")
+				(pinfunction "G_4")
+				(pintype "input")
+			)
+			(node
+				(ref "U404")
+				(pin "3")
+				(pinfunction "OC_3")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "15")
+			(name "G_OD")
+			(class "Default")
+			(node
+				(ref "Q401")
+				(pin "2")
+				(pinfunction "G_2")
+				(pintype "input")
+			)
+			(node
+				(ref "U404")
+				(pin "1")
+				(pinfunction "OD_1")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "16")
 			(name "LoRa_BUSY")
 			(class "Default")
 			(node
 				(ref "U501")
-				(pin "P23")
-				(pinfunction "P1.07_P23")
+				(pin "4")
+				(pinfunction "P1.11_4")
 				(pintype "bidirectional")
 			)
 			(node
@@ -9784,13 +9556,13 @@
 			)
 		)
 		(net
-			(code "14")
+			(code "17")
 			(name "LoRa_CS")
 			(class "Default")
 			(node
 				(ref "U501")
-				(pin "W24")
-				(pinfunction "P1.02_W24")
+				(pin "38")
+				(pinfunction "P0.16_38")
 				(pintype "bidirectional")
 			)
 			(node
@@ -9801,13 +9573,13 @@
 			)
 		)
 		(net
-			(code "15")
+			(code "18")
 			(name "LoRa_DIO1")
 			(class "Default")
 			(node
 				(ref "U501")
-				(pin "P2")
-				(pinfunction "P1.08_P2")
+				(pin "5")
+				(pinfunction "P1.12_5")
 				(pintype "bidirectional")
 			)
 			(node
@@ -9818,7 +9590,7 @@
 			)
 		)
 		(net
-			(code "16")
+			(code "19")
 			(name "LoRa_MISO")
 			(class "Default")
 			(node
@@ -9828,8 +9600,8 @@
 			)
 			(node
 				(ref "U501")
-				(pin "T23")
-				(pinfunction "P1.05_T23")
+				(pin "39")
+				(pinfunction "P0.15_39")
 				(pintype "bidirectional")
 			)
 			(node
@@ -9840,7 +9612,7 @@
 			)
 		)
 		(net
-			(code "17")
+			(code "20")
 			(name "LoRa_MOSI")
 			(class "Default")
 			(node
@@ -9862,8 +9634,8 @@
 			)
 			(node
 				(ref "U501")
-				(pin "U24")
-				(pinfunction "P1.04_U24")
+				(pin "36")
+				(pinfunction "P0.14_36")
 				(pintype "bidirectional")
 			)
 			(node
@@ -9874,13 +9646,13 @@
 			)
 		)
 		(net
-			(code "18")
+			(code "21")
 			(name "LoRa_RST")
 			(class "Default")
 			(node
 				(ref "U501")
-				(pin "R24")
-				(pinfunction "P1.06_R24")
+				(pin "3")
+				(pinfunction "P1.10_3")
 				(pintype "bidirectional")
 			)
 			(node
@@ -9891,7 +9663,7 @@
 			)
 		)
 		(net
-			(code "19")
+			(code "22")
 			(name "LoRa_SCK")
 			(class "Default")
 			(node
@@ -9912,8 +9684,8 @@
 			)
 			(node
 				(ref "U501")
-				(pin "V23")
-				(pinfunction "P1.03_V23")
+				(pin "37")
+				(pinfunction "P0.13_37")
 				(pintype "bidirectional")
 			)
 			(node
@@ -9924,13 +9696,13 @@
 			)
 		)
 		(net
-			(code "20")
+			(code "23")
 			(name "LoRa_SW")
 			(class "Default")
 			(node
 				(ref "U501")
-				(pin "G1")
-				(pinfunction "P0.26_G1")
+				(pin "6")
+				(pinfunction "P1.13_6")
 				(pintype "bidirectional")
 			)
 			(node
@@ -9941,7 +9713,7 @@
 			)
 		)
 		(net
-			(code "21")
+			(code "24")
 			(name "Mesh_LED")
 			(class "Default")
 			(node
@@ -9951,13 +9723,13 @@
 			)
 			(node
 				(ref "U501")
-				(pin "Y23")
-				(pinfunction "P1.01_Y23")
+				(pin "56")
+				(pinfunction "P1.04_56")
 				(pintype "bidirectional")
 			)
 		)
 		(net
-			(code "22")
+			(code "25")
 			(name "Net-(BT501-BAT+)")
 			(class "Default")
 			(node
@@ -9974,7 +9746,7 @@
 			)
 		)
 		(net
-			(code "23")
+			(code "26")
 			(name "Net-(C540-Pad1)")
 			(class "Default")
 			(node
@@ -10005,7 +9777,7 @@
 			)
 		)
 		(net
-			(code "24")
+			(code "27")
 			(name "Net-(D103-K)")
 			(class "Default")
 			(node
@@ -10026,7 +9798,7 @@
 			)
 		)
 		(net
-			(code "25")
+			(code "28")
 			(name "Net-(D401-A)")
 			(class "Default")
 			(node
@@ -10043,7 +9815,7 @@
 			)
 		)
 		(net
-			(code "26")
+			(code "29")
 			(name "Net-(D401-K)")
 			(class "Default")
 			(node
@@ -10081,7 +9853,7 @@
 			)
 		)
 		(net
-			(code "27")
+			(code "30")
 			(name "Net-(D403-A)")
 			(class "Default")
 			(node
@@ -10097,7 +9869,7 @@
 			)
 		)
 		(net
-			(code "28")
+			(code "31")
 			(name "Net-(D403-K)")
 			(class "Default")
 			(node
@@ -10114,7 +9886,7 @@
 			)
 		)
 		(net
-			(code "29")
+			(code "32")
 			(name "Net-(D404-A)")
 			(class "Default")
 			(node
@@ -10130,7 +9902,7 @@
 			)
 		)
 		(net
-			(code "30")
+			(code "33")
 			(name "Net-(D404-K)")
 			(class "Default")
 			(node
@@ -10147,7 +9919,7 @@
 			)
 		)
 		(net
-			(code "31")
+			(code "34")
 			(name "Net-(D405-K)")
 			(class "Default")
 			(node
@@ -10170,7 +9942,7 @@
 			)
 		)
 		(net
-			(code "32")
+			(code "35")
 			(name "Net-(D511-A)")
 			(class "Default")
 			(node
@@ -10198,7 +9970,7 @@
 			)
 		)
 		(net
-			(code "33")
+			(code "36")
 			(name "Net-(D511-K)")
 			(class "Default")
 			(node
@@ -10220,7 +9992,7 @@
 			)
 		)
 		(net
-			(code "34")
+			(code "37")
 			(name "Net-(D512-A)")
 			(class "Default")
 			(node
@@ -10242,7 +10014,7 @@
 			)
 		)
 		(net
-			(code "35")
+			(code "38")
 			(name "Net-(D513-A)")
 			(class "Default")
 			(node
@@ -10264,7 +10036,7 @@
 			)
 		)
 		(net
-			(code "36")
+			(code "39")
 			(name "Net-(J301-CS)")
 			(class "Default")
 			(node
@@ -10285,7 +10057,7 @@
 			)
 		)
 		(net
-			(code "37")
+			(code "40")
 			(name "Net-(J301-MISO)")
 			(class "Default")
 			(node
@@ -10306,7 +10078,7 @@
 			)
 		)
 		(net
-			(code "38")
+			(code "41")
 			(name "Net-(J301-MOSI)")
 			(class "Default")
 			(node
@@ -10322,7 +10094,7 @@
 			)
 		)
 		(net
-			(code "39")
+			(code "42")
 			(name "Net-(J301-SCK)")
 			(class "Default")
 			(node
@@ -10338,7 +10110,7 @@
 			)
 		)
 		(net
-			(code "40")
+			(code "43")
 			(name "Net-(J503-CC1)")
 			(class "Default")
 			(node
@@ -10365,7 +10137,7 @@
 			)
 		)
 		(net
-			(code "41")
+			(code "44")
 			(name "Net-(J508-Pin_1)")
 			(class "Default")
 			(node
@@ -10381,7 +10153,7 @@
 			)
 		)
 		(net
-			(code "42")
+			(code "45")
 			(name "Net-(J508-Pin_3)")
 			(class "Default")
 			(node
@@ -10397,7 +10169,7 @@
 			)
 		)
 		(net
-			(code "43")
+			(code "46")
 			(name "Net-(J508-Pin_5)")
 			(class "Default")
 			(node
@@ -10413,7 +10185,7 @@
 			)
 		)
 		(net
-			(code "44")
+			(code "47")
 			(name "Net-(J508-Pin_6)")
 			(class "Default")
 			(node
@@ -10429,7 +10201,7 @@
 			)
 		)
 		(net
-			(code "45")
+			(code "48")
 			(name "Net-(J508-Pin_7)")
 			(class "Default")
 			(node
@@ -10445,7 +10217,7 @@
 			)
 		)
 		(net
-			(code "46")
+			(code "49")
 			(name "Net-(J508-Pin_10)")
 			(class "Default")
 			(node
@@ -10461,7 +10233,7 @@
 			)
 		)
 		(net
-			(code "47")
+			(code "50")
 			(name "Net-(J508-Pin_12)")
 			(class "Default")
 			(node
@@ -10477,7 +10249,7 @@
 			)
 		)
 		(net
-			(code "48")
+			(code "51")
 			(name "Net-(J508-Pin_18)")
 			(class "Default")
 			(node
@@ -10493,7 +10265,7 @@
 			)
 		)
 		(net
-			(code "49")
+			(code "52")
 			(name "Net-(J508-Pin_20)")
 			(class "Default")
 			(node
@@ -10509,7 +10281,7 @@
 			)
 		)
 		(net
-			(code "50")
+			(code "53")
 			(name "Net-(J508-Pin_21)")
 			(class "Default")
 			(node
@@ -10525,7 +10297,7 @@
 			)
 		)
 		(net
-			(code "51")
+			(code "54")
 			(name "Net-(J508-Pin_22)")
 			(class "Default")
 			(node
@@ -10547,7 +10319,7 @@
 			)
 		)
 		(net
-			(code "52")
+			(code "55")
 			(name "Net-(J508-Pin_23)")
 			(class "Default")
 			(node
@@ -10569,7 +10341,7 @@
 			)
 		)
 		(net
-			(code "53")
+			(code "56")
 			(name "Net-(J601-In)")
 			(class "Default")
 			(node
@@ -10586,7 +10358,7 @@
 			)
 		)
 		(net
-			(code "54")
+			(code "57")
 			(name "Net-(U401-PROG)")
 			(class "Default")
 			(node
@@ -10602,7 +10374,7 @@
 			)
 		)
 		(net
-			(code "55")
+			(code "58")
 			(name "Net-(U401-TEMP)")
 			(class "Default")
 			(node
@@ -10623,7 +10395,7 @@
 			)
 		)
 		(net
-			(code "56")
+			(code "59")
 			(name "Net-(U403-FB)")
 			(class "Default")
 			(node
@@ -10644,151 +10416,23 @@
 			)
 		)
 		(net
-			(code "57")
-			(name "Net-(U501-DCC)")
-			(class "Default")
-			(node
-				(ref "C514")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "U501")
-				(pin "B3")
-				(pinfunction "DCC_B3")
-				(pintype "power_out")
-			)
-		)
-		(net
-			(code "58")
+			(code "60")
 			(name "Net-(U501-DCCH)")
 			(class "Default")
 			(node
-				(ref "C512")
+				(ref "C528")
 				(pin "2")
 				(pintype "passive")
 			)
 			(node
 				(ref "U501")
-				(pin "AB2")
-				(pinfunction "DCCH_AB2")
+				(pin "31")
+				(pinfunction "DCCH_31")
 				(pintype "power_out")
-			)
-		)
-		(net
-			(code "59")
-			(name "Net-(U501-DEC1)")
-			(class "Default")
-			(node
-				(ref "C516")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "U501")
-				(pin "C1")
-				(pinfunction "DEC1_C1")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "60")
-			(name "Net-(U501-DEC2)")
-			(class "Default")
-			(node
-				(ref "C511")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "U501")
-				(pin "A18")
-				(pinfunction "DEC2_A18")
-				(pintype "passive")
 			)
 		)
 		(net
 			(code "61")
-			(name "Net-(U501-DEC3)")
-			(class "Default")
-			(node
-				(ref "C517")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "U501")
-				(pin "D23")
-				(pinfunction "DEC3_D23")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "62")
-			(name "Net-(U501-DEC4)")
-			(class "Default")
-			(node
-				(ref "C515")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "U501")
-				(pin "B5")
-				(pinfunction "DEC4_B5")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "63")
-			(name "Net-(U501-DEC5)")
-			(class "Default")
-			(node
-				(ref "C519")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "U501")
-				(pin "N24")
-				(pinfunction "DEC5_N24")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "64")
-			(name "Net-(U501-DEC6)")
-			(class "Default")
-			(node
-				(ref "C518")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "U501")
-				(pin "E24")
-				(pinfunction "DEC6_E24")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "65")
-			(name "Net-(U501-DECUSB)")
-			(class "Default")
-			(node
-				(ref "C513")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "U501")
-				(pin "AC5")
-				(pinfunction "DECUSB_AC5")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "66")
 			(name "Net-(U601-RESET_N)")
 			(class "Default")
 			(node
@@ -10804,13 +10448,30 @@
 			)
 		)
 		(net
-			(code "67")
+			(code "62")
+			(name "PROT_MID")
+			(class "Default")
+			(node
+				(ref "Q401")
+				(pin "5")
+				(pinfunction "D_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q401")
+				(pin "6")
+				(pinfunction "D_6")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "63")
 			(name "QSPI_CSN")
 			(class "Default")
 			(node
 				(ref "U501")
-				(pin "AD22")
-				(pinfunction "TRACEDATA0/P1.00_AD22")
+				(pin "41")
+				(pinfunction "P0.17_41")
 				(pintype "bidirectional")
 			)
 			(node
@@ -10821,13 +10482,13 @@
 			)
 		)
 		(net
-			(code "68")
+			(code "64")
 			(name "QSPI_IO0")
 			(class "Default")
 			(node
 				(ref "U501")
-				(pin "A12")
-				(pinfunction "AIN0/P0.02_A12")
+				(pin "44")
+				(pinfunction "P0.20_44")
 				(pintype "bidirectional")
 			)
 			(node
@@ -10838,13 +10499,13 @@
 			)
 		)
 		(net
-			(code "69")
+			(code "65")
 			(name "QSPI_IO1")
 			(class "Default")
 			(node
 				(ref "U501")
-				(pin "AD12")
-				(pinfunction "P0.17_AD12")
+				(pin "43")
+				(pinfunction "P0.21_43")
 				(pintype "bidirectional")
 			)
 			(node
@@ -10855,13 +10516,13 @@
 			)
 		)
 		(net
-			(code "70")
+			(code "66")
 			(name "QSPI_IO2")
 			(class "Default")
 			(node
 				(ref "U501")
-				(pin "AD18")
-				(pinfunction "P0.22_AD18")
+				(pin "46")
+				(pinfunction "P0.22_46")
 				(pintype "bidirectional")
 			)
 			(node
@@ -10872,13 +10533,13 @@
 			)
 		)
 		(net
-			(code "71")
+			(code "67")
 			(name "QSPI_IO3")
 			(class "Default")
 			(node
 				(ref "U501")
-				(pin "AC19")
-				(pinfunction "P0.23_AC19")
+				(pin "45")
+				(pinfunction "P0.23_45")
 				(pintype "bidirectional")
 			)
 			(node
@@ -10889,13 +10550,13 @@
 			)
 		)
 		(net
-			(code "72")
+			(code "68")
 			(name "QSPI_SCK")
 			(class "Default")
 			(node
 				(ref "U501")
-				(pin "AD16")
-				(pinfunction "P0.20_AD16")
+				(pin "42")
+				(pinfunction "P0.19_42")
 				(pintype "bidirectional")
 			)
 			(node
@@ -10906,13 +10567,13 @@
 			)
 		)
 		(net
-			(code "73")
+			(code "69")
 			(name "RTC_INT")
 			(class "Default")
 			(node
 				(ref "U501")
-				(pin "A14")
-				(pinfunction "P1.15_A14")
+				(pin "8")
+				(pinfunction "P1.15_8")
 				(pintype "bidirectional")
 			)
 			(node
@@ -10923,7 +10584,7 @@
 			)
 		)
 		(net
-			(code "74")
+			(code "70")
 			(name "SCL")
 			(class "Default")
 			(node
@@ -10957,8 +10618,8 @@
 			)
 			(node
 				(ref "U501")
-				(pin "B19")
-				(pinfunction "P1.11_B19")
+				(pin "16")
+				(pinfunction "P0.27_16")
 				(pintype "bidirectional")
 			)
 			(node
@@ -10969,7 +10630,7 @@
 			)
 		)
 		(net
-			(code "75")
+			(code "71")
 			(name "SDA")
 			(class "Default")
 			(node
@@ -11003,8 +10664,8 @@
 			)
 			(node
 				(ref "U501")
-				(pin "B17")
-				(pinfunction "P1.12_B17")
+				(pin "19")
+				(pinfunction "P0.26_19")
 				(pintype "bidirectional")
 			)
 			(node
@@ -11015,7 +10676,7 @@
 			)
 		)
 		(net
-			(code "76")
+			(code "72")
 			(name "SD_CS")
 			(class "Default")
 			(node
@@ -11025,13 +10686,13 @@
 			)
 			(node
 				(ref "U501")
-				(pin "R1")
-				(pinfunction "TRACEDATA3/P1.09_R1")
+				(pin "48")
+				(pinfunction "P0.24_48")
 				(pintype "bidirectional")
 			)
 		)
 		(net
-			(code "77")
+			(code "73")
 			(name "SWDCLK")
 			(class "Default")
 			(node
@@ -11042,13 +10703,13 @@
 			)
 			(node
 				(ref "U501")
-				(pin "AA24")
-				(pinfunction "SWDCLK_AA24")
+				(pin "53")
+				(pinfunction "SWDCLK_53")
 				(pintype "input")
 			)
 		)
 		(net
-			(code "78")
+			(code "74")
 			(name "SWDIO")
 			(class "Default")
 			(node
@@ -11059,19 +10720,19 @@
 			)
 			(node
 				(ref "U501")
-				(pin "AC24")
-				(pinfunction "SWDIO_AC24")
+				(pin "51")
+				(pinfunction "SWDIO_51")
 				(pintype "bidirectional")
 			)
 		)
 		(net
-			(code "79")
+			(code "75")
 			(name "UART_GPS_RX")
 			(class "Default")
 			(node
 				(ref "U501")
-				(pin "B15")
-				(pinfunction "P1.14_B15")
+				(pin "23")
+				(pinfunction "P0.07_23")
 				(pintype "bidirectional")
 			)
 			(node
@@ -11082,13 +10743,13 @@
 			)
 		)
 		(net
-			(code "80")
+			(code "76")
 			(name "UART_GPS_TX")
 			(class "Default")
 			(node
 				(ref "U501")
-				(pin "A16")
-				(pinfunction "P1.13_A16")
+				(pin "24")
+				(pinfunction "P0.08_24")
 				(pintype "bidirectional")
 			)
 			(node
@@ -11099,7 +10760,7 @@
 			)
 		)
 		(net
-			(code "81")
+			(code "77")
 			(name "USB_D+")
 			(class "Default")
 			(node
@@ -11116,13 +10777,13 @@
 			)
 			(node
 				(ref "U501")
-				(pin "AD6")
-				(pinfunction "D+_AD6")
+				(pin "35")
+				(pinfunction "D+_35")
 				(pintype "bidirectional")
 			)
 		)
 		(net
-			(code "82")
+			(code "78")
 			(name "USB_D-")
 			(class "Default")
 			(node
@@ -11139,13 +10800,13 @@
 			)
 			(node
 				(ref "U501")
-				(pin "AD4")
-				(pinfunction "D-_AD4")
+				(pin "34")
+				(pinfunction "D-_34")
 				(pintype "bidirectional")
 			)
 		)
 		(net
-			(code "83")
+			(code "79")
 			(name "USER_BTN")
 			(class "Default")
 			(node
@@ -11172,15 +10833,20 @@
 			)
 			(node
 				(ref "U501")
-				(pin "A20")
-				(pinfunction "P1.10_A20")
+				(pin "7")
+				(pinfunction "P1.14_7")
 				(pintype "bidirectional")
 			)
 		)
 		(net
-			(code "84")
+			(code "80")
 			(name "VBUS_IN")
 			(class "Default")
+			(node
+				(ref "C527")
+				(pin "1")
+				(pintype "passive")
+			)
 			(node
 				(ref "D402")
 				(pin "2")
@@ -11213,13 +10879,34 @@
 			)
 			(node
 				(ref "U501")
-				(pin "AD2")
-				(pinfunction "VBUS_AD2")
+				(pin "32")
+				(pinfunction "VBUS_32")
 				(pintype "power_in")
 			)
 		)
 		(net
-			(code "85")
+			(code "81")
+			(name "V_PROT")
+			(class "Default")
+			(node
+				(ref "C404")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R408")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U404")
+				(pin "5")
+				(pinfunction "VCC_5")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "82")
 			(name "XTAL_32K_1")
 			(class "Default")
 			(node
@@ -11229,8 +10916,8 @@
 			)
 			(node
 				(ref "U501")
-				(pin "D2")
-				(pinfunction "XL1/P0.00_D2")
+				(pin "17")
+				(pinfunction "P0.00_17")
 				(pintype "bidirectional")
 			)
 			(node
@@ -11241,7 +10928,7 @@
 			)
 		)
 		(net
-			(code "86")
+			(code "83")
 			(name "XTAL_32K_2")
 			(class "Default")
 			(node
@@ -11251,8 +10938,8 @@
 			)
 			(node
 				(ref "U501")
-				(pin "F2")
-				(pinfunction "XL2/P0.01_F2")
+				(pin "18")
+				(pinfunction "P0.01_18")
 				(pintype "bidirectional")
 			)
 			(node
@@ -11263,68 +10950,7 @@
 			)
 		)
 		(net
-			(code "87")
-			(name "XTAL_32M_1")
-			(class "Default")
-			(node
-				(ref "C520")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "U501")
-				(pin "B24")
-				(pinfunction "XC1_B24")
-				(pintype "input")
-			)
-			(node
-				(ref "Y501")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "88")
-			(name "XTAL_32M_2")
-			(class "Default")
-			(node
-				(ref "C521")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "U501")
-				(pin "A23")
-				(pinfunction "XC2_A23")
-				(pintype "input")
-			)
-			(node
-				(ref "Y501")
-				(pin "2")
-				(pinfunction "2_2")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "89")
-			(name "nRF_ANT")
-			(class "Default")
-			(node
-				(ref "AE501")
-				(pin "1")
-				(pinfunction "A_1")
-				(pintype "input")
-			)
-			(node
-				(ref "U501")
-				(pin "H23")
-				(pinfunction "ANT_H23")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "90")
+			(code "84")
 			(name "nRF_RESET")
 			(class "Default")
 			(node
@@ -11357,13 +10983,13 @@
 			)
 			(node
 				(ref "U501")
-				(pin "AC13")
-				(pinfunction "P0.18/~{RESET}_AC13")
+				(pin "40")
+				(pinfunction "P0.18_40")
 				(pintype "bidirectional")
 			)
 		)
 		(net
-			(code "91")
+			(code "85")
 			(name "unconnected-(J201-NC-Pad6)")
 			(class "Default")
 			(node
@@ -11374,7 +11000,7 @@
 			)
 		)
 		(net
-			(code "92")
+			(code "86")
 			(name "unconnected-(J301-DAT1-Pad8)")
 			(class "Default")
 			(node
@@ -11385,7 +11011,7 @@
 			)
 		)
 		(net
-			(code "93")
+			(code "87")
 			(name "unconnected-(J301-DAT2-Pad1)")
 			(class "Default")
 			(node
@@ -11396,7 +11022,7 @@
 			)
 		)
 		(net
-			(code "94")
+			(code "88")
 			(name "unconnected-(J503-SBU1-PadA8)")
 			(class "Default")
 			(node
@@ -11407,7 +11033,7 @@
 			)
 		)
 		(net
-			(code "95")
+			(code "89")
 			(name "unconnected-(J503-SBU2-PadB8)")
 			(class "Default")
 			(node
@@ -11418,7 +11044,7 @@
 			)
 		)
 		(net
-			(code "96")
+			(code "90")
 			(name "unconnected-(J508-Pin_19-Pad19)")
 			(class "Default")
 			(node
@@ -11429,7 +11055,7 @@
 			)
 		)
 		(net
-			(code "97")
+			(code "91")
 			(name "unconnected-(J508-Pin_24-Pad24)")
 			(class "Default")
 			(node
@@ -11440,7 +11066,7 @@
 			)
 		)
 		(net
-			(code "98")
+			(code "92")
 			(name "unconnected-(U403-NC-Pad6)")
 			(class "Default")
 			(node
@@ -11451,172 +11077,183 @@
 			)
 		)
 		(net
-			(code "99")
-			(name "unconnected-(U501-AIN3{slash}P0.05-PadK2)")
+			(code "93")
+			(name "unconnected-(U404-TD-Pad4)")
+			(class "Default")
+			(node
+				(ref "U404")
+				(pin "4")
+				(pinfunction "TD_4")
+				(pintype "no_connect")
+			)
+		)
+		(net
+			(code "94")
+			(name "unconnected-(U501-P0.04-Pad20)")
 			(class "Default")
 			(node
 				(ref "U501")
-				(pin "K2")
-				(pinfunction "AIN3/P0.05_K2")
+				(pin "20")
+				(pinfunction "P0.04_20")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "95")
+			(name "unconnected-(U501-P0.05-Pad21)")
+			(class "Default")
+			(node
+				(ref "U501")
+				(pin "21")
+				(pinfunction "P0.05_21")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "96")
+			(name "unconnected-(U501-P0.09-Pad52)")
+			(class "Default")
+			(node
+				(ref "U501")
+				(pin "52")
+				(pinfunction "P0.09_52")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "97")
+			(name "unconnected-(U501-P0.10-Pad54)")
+			(class "Default")
+			(node
+				(ref "U501")
+				(pin "54")
+				(pinfunction "P0.10_54")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "98")
+			(name "unconnected-(U501-P0.11-Pad27)")
+			(class "Default")
+			(node
+				(ref "U501")
+				(pin "27")
+				(pinfunction "P0.11_27")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "99")
+			(name "unconnected-(U501-P0.12-Pad29)")
+			(class "Default")
+			(node
+				(ref "U501")
+				(pin "29")
+				(pinfunction "P0.12_29")
 				(pintype "bidirectional+no_connect")
 			)
 		)
 		(net
 			(code "100")
-			(name "unconnected-(U501-NFC1{slash}P0.09-PadL24)")
+			(name "unconnected-(U501-P0.28-Pad13)")
 			(class "Default")
 			(node
 				(ref "U501")
-				(pin "L24")
-				(pinfunction "NFC1/P0.09_L24")
+				(pin "13")
+				(pinfunction "P0.28_13")
 				(pintype "bidirectional+no_connect")
 			)
 		)
 		(net
 			(code "101")
-			(name "unconnected-(U501-NFC2{slash}P0.10-PadJ24)")
+			(name "unconnected-(U501-P0.30-Pad14)")
 			(class "Default")
 			(node
 				(ref "U501")
-				(pin "J24")
-				(pinfunction "NFC2/P0.10_J24")
+				(pin "14")
+				(pinfunction "P0.30_14")
 				(pintype "bidirectional+no_connect")
 			)
 		)
 		(net
 			(code "102")
-			(name "unconnected-(U501-P0.08-PadN1)")
+			(name "unconnected-(U501-P1.00-Pad47)")
 			(class "Default")
 			(node
 				(ref "U501")
-				(pin "N1")
-				(pinfunction "P0.08_N1")
+				(pin "47")
+				(pinfunction "P1.00_47")
 				(pintype "bidirectional+no_connect")
 			)
 		)
 		(net
 			(code "103")
-			(name "unconnected-(U501-P0.13-PadAD8)")
+			(name "unconnected-(U501-P1.01-Pad61)")
 			(class "Default")
 			(node
 				(ref "U501")
-				(pin "AD8")
-				(pinfunction "P0.13_AD8")
+				(pin "61")
+				(pinfunction "P1.01_61")
 				(pintype "bidirectional+no_connect")
 			)
 		)
 		(net
 			(code "104")
-			(name "unconnected-(U501-P0.14-PadAC9)")
+			(name "unconnected-(U501-P1.02-Pad50)")
 			(class "Default")
 			(node
 				(ref "U501")
-				(pin "AC9")
-				(pinfunction "P0.14_AC9")
+				(pin "50")
+				(pinfunction "P1.02_50")
 				(pintype "bidirectional+no_connect")
 			)
 		)
 		(net
 			(code "105")
-			(name "unconnected-(U501-P0.15-PadAD10)")
+			(name "unconnected-(U501-P1.03-Pad60)")
 			(class "Default")
 			(node
 				(ref "U501")
-				(pin "AD10")
-				(pinfunction "P0.15_AD10")
+				(pin "60")
+				(pinfunction "P1.03_60")
 				(pintype "bidirectional+no_connect")
 			)
 		)
 		(net
 			(code "106")
-			(name "unconnected-(U501-P0.16-PadAC11)")
+			(name "unconnected-(U501-P1.05-Pad59)")
 			(class "Default")
 			(node
 				(ref "U501")
-				(pin "AC11")
-				(pinfunction "P0.16_AC11")
+				(pin "59")
+				(pinfunction "P1.05_59")
 				(pintype "bidirectional+no_connect")
 			)
 		)
 		(net
 			(code "107")
-			(name "unconnected-(U501-P0.19-PadAC15)")
+			(name "unconnected-(U501-P1.08-Pad25)")
 			(class "Default")
 			(node
 				(ref "U501")
-				(pin "AC15")
-				(pinfunction "P0.19_AC15")
+				(pin "25")
+				(pinfunction "P1.08_25")
 				(pintype "bidirectional+no_connect")
 			)
 		)
 		(net
 			(code "108")
-			(name "unconnected-(U501-P0.21-PadAC17)")
+			(name "unconnected-(U501-P1.09-Pad26)")
 			(class "Default")
 			(node
 				(ref "U501")
-				(pin "AC17")
-				(pinfunction "P0.21_AC17")
+				(pin "26")
+				(pinfunction "P1.09_26")
 				(pintype "bidirectional+no_connect")
 			)
 		)
 		(net
 			(code "109")
-			(name "unconnected-(U501-P0.24-PadAD20)")
-			(class "Default")
-			(node
-				(ref "U501")
-				(pin "AD20")
-				(pinfunction "P0.24_AD20")
-				(pintype "bidirectional+no_connect")
-			)
-		)
-		(net
-			(code "110")
-			(name "unconnected-(U501-P0.25-PadAC21)")
-			(class "Default")
-			(node
-				(ref "U501")
-				(pin "AC21")
-				(pinfunction "P0.25_AC21")
-				(pintype "bidirectional+no_connect")
-			)
-		)
-		(net
-			(code "111")
-			(name "unconnected-(U501-P0.27-PadH2)")
-			(class "Default")
-			(node
-				(ref "U501")
-				(pin "H2")
-				(pinfunction "P0.27_H2")
-				(pintype "bidirectional+no_connect")
-			)
-		)
-		(net
-			(code "112")
-			(name "unconnected-(U501-TRACEDATA1{slash}P0.12-PadU1)")
-			(class "Default")
-			(node
-				(ref "U501")
-				(pin "U1")
-				(pinfunction "TRACEDATA1/P0.12_U1")
-				(pintype "bidirectional+no_connect")
-			)
-		)
-		(net
-			(code "113")
-			(name "unconnected-(U501-TRACEDATA2{slash}P0.11-PadT2)")
-			(class "Default")
-			(node
-				(ref "U501")
-				(pin "T2")
-				(pinfunction "TRACEDATA2/P0.11_T2")
-				(pintype "bidirectional+no_connect")
-			)
-		)
-		(net
-			(code "114")
 			(name "unconnected-(U502-ANT-Pad9)")
 			(class "Default")
 			(node
@@ -11627,7 +11264,7 @@
 			)
 		)
 		(net
-			(code "115")
+			(code "110")
 			(name "unconnected-(U505-32KHZ-Pad1)")
 			(class "Default")
 			(node
@@ -11638,7 +11275,7 @@
 			)
 		)
 		(net
-			(code "116")
+			(code "111")
 			(name "unconnected-(U505-~{RST}-Pad4)")
 			(class "Default")
 			(node
@@ -11649,7 +11286,7 @@
 			)
 		)
 		(net
-			(code "117")
+			(code "112")
 			(name "unconnected-(U601-1PPS-Pad4)")
 			(class "Default")
 			(node
@@ -11660,7 +11297,7 @@
 			)
 		)
 		(net
-			(code "118")
+			(code "113")
 			(name "unconnected-(U601-ANTON-Pad13)")
 			(class "Default")
 			(node
@@ -11671,7 +11308,7 @@
 			)
 		)
 		(net
-			(code "119")
+			(code "114")
 			(name "unconnected-(U601-RSV1-Pad7)")
 			(class "Default")
 			(node
@@ -11682,7 +11319,7 @@
 			)
 		)
 		(net
-			(code "120")
+			(code "115")
 			(name "unconnected-(U601-RSV2-Pad15)")
 			(class "Default")
 			(node
@@ -11693,7 +11330,7 @@
 			)
 		)
 		(net
-			(code "121")
+			(code "116")
 			(name "unconnected-(U601-RSV3-Pad16)")
 			(class "Default")
 			(node
@@ -11704,7 +11341,7 @@
 			)
 		)
 		(net
-			(code "122")
+			(code "117")
 			(name "unconnected-(U601-RSV4-Pad17)")
 			(class "Default")
 			(node
@@ -11715,7 +11352,7 @@
 			)
 		)
 		(net
-			(code "123")
+			(code "118")
 			(name "unconnected-(U601-SET-Pad18)")
 			(class "Default")
 			(node
@@ -11726,7 +11363,7 @@
 			)
 		)
 		(net
-			(code "124")
+			(code "119")
 			(name "unconnected-(U601-VCC_RF-Pad14)")
 			(class "Default")
 			(node
@@ -11737,7 +11374,7 @@
 			)
 		)
 		(net
-			(code "125")
+			(code "120")
 			(name "unconnected-(U601-V_BCKP-Pad6)")
 			(class "Default")
 			(node
@@ -11748,7 +11385,7 @@
 			)
 		)
 		(net
-			(code "126")
+			(code "121")
 			(name "unconnected-(U601-WAKE_UP-Pad5)")
 			(class "Default")
 			(node
