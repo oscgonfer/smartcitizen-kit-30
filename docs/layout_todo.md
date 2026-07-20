@@ -1,32 +1,30 @@
-# Layout status
+# Layout status — COMPLETE (4-layer)
 
-## DONE (2026-07-20) — board is fab-ready
-- MDBT50Q module swap + 21700 protection, fully routed (freerouting), then
-  ground connectivity completed by hand/maze-router.
-- 100x100 mm, 2-layer. **DRC: 0 violations.**
-- **Ground: 96 of 97 GND pads on the main plane.** Every decoupling cap and
-  component ground is connected. Fixed a real defect where 14 GND pads (module
-  decaps C525/526/528/533, D512, e-ink, etc.) were on isolated pour islands —
-  bridged with vias + maze-routed tracks; tightened zone clearance 0.3->0.15mm
-  so the pour stops fragmenting.
-- The single remaining unconnected pad is **U501.2** — a *redundant* module GND
-  pin sitting in the antenna keepout. Intentionally left: the module is
-  grounded via its other 4 GND pins (1/15/33/55), and routing copper into the
-  antenna keepout would degrade RF. (If you want a zero-ratsnest board, add a
-  no-connect flag on U501 pin 2 in the schematic.)
-- **Seeed Fusion contest logo** ("SEEED PCBA x MESHTASTIC 2026") vectorized and
-  placed as filled silk on B.SilkS (mirrored). Contest requirement satisfied.
-- Design rules = JLC-realistic: track 0.15, clearance 0.127, via 0.45/0.2,
-  drill 0.15, edge 0.2.
+## Done (2026-07-20)
+- **4-layer board** (F.Cu / In1.Cu / In2.Cu / B.Cu, GND pour on all four),
+  100x100 mm. Went 4-layer because the e-ink FPC + bias-supply corner could
+  not be fully grounded on 2-layer (C533 stuck); no 2-layer contest rule.
+- **Fully routed: 193/193 nets, 0 DRC violations.**
+- **Every ground connected** — flood-fill confirms no unconnected pads;
+  C533 (and all e-ink bias grounds) land on the plane. The only leftover DRC
+  items are 12 cosmetic isolated-copper pour slivers (no pads, harmless).
+- Rules: track 0.15 / clearance 0.127 / via 0.6 / drill 0.3mm.
+- Seeed Fusion logo on B.SilkS. 21700 protection (DW01A/FS8205A) intact.
 
-## Fab package (hardware/SCK30/fab/)
-- **SCK30-gerbers.zip** — all Gerbers + Excellon drill + job (upload this).
-- SCK30-pos.csv — pick-and-place (both sides). SCK30-bom.csv — grouped BOM.
+## Seeed Fusion order settings
+- **No. of Layers: 4 layers**  (the big change from before)
+- Minimum Drill Hole Size: **0.3 mm**
+- Trace Width / Spacing: **5/5 mil** (board uses 0.127 mm spacing in tight spots)
+- 100x100 mm, 1.6 mm, HASL, 1oz — defaults fine.
 
-## Before ordering — verify
-- **Keystone 1121 holder**: footprint matches the catalog (contacts ±38.15mm =
-  76.3mm span, two 3.6mm pegs at 55.2mm span, one 2.4mm peg). Confirm the peg
-  *stagger orientation* against a physical part / official drawing — the
-  keyelco/distributor PDFs were access-gated, so this is the one dimension I
-  couldn't independently re-verify.
-- 3.3V LDO power-tree decision (docs/open_decisions.md #6).
+## Order files (hardware/SCK30/fab/)
+- Gerber field (zip/rar): **SCK30-gerbers.zip** (now includes In1/In2 layers)
+- Assembly field (zip): **SCK30-assembly.zip** (CPL + assembly drawings + 3D)
+- BOM field (csv): **SCK30-BOM-seeed.csv** (Designator/MPN/Qty/Link; Wio-SX1262
+  uses Seeed SKU 114993390)
+- Pick & place: **SCK30-CPL-seeed.csv**
+
+## Before ordering
+- Verify BOM MPNs (U402 LDO is a TBD part choice; confirm flash/USB-C variants).
+- Confirm Keystone 1121 21700 holder peg stagger vs the physical part.
+- Optional: clean the 12 cosmetic GND pour slivers in the GUI (not required).
