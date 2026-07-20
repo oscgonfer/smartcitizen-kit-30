@@ -43,7 +43,14 @@ FET2 → system GND; DW01A senses full cell voltage + current across the FETs.
   KiCad's assumed SOT-23-6 pinout (pin1=OD, 2=CS, 3=OC, 5=VDD, 6=GND). DW01A
   clones from different vendors vary; pick one that matches or adjust the symbol.
 
-## 6. 3.3V LDO power-tree — NEEDS DECISION (flagged 2026-07-20)
+## 6. 3.3V LDO power-tree — DECIDED 2026-07-20 (option a)
+**RESOLVED:** chose option (a) — feed U402 (AMS1117) from the MT3608 5V boost
+rail instead of raw BAT+. Cheapest fix (no new parts, reuses the existing boost
++ LDO), keeps 3.3V regulating as the cell sags. Implemented in Power.kicad_sch
+(U402 VIN + C401 relabeled BAT+->5V, PWR_FLAG added on 5V) and rerouted on the
+4-layer PCB (DRC clean). Original options kept below for history.
+
+
 U402 (3.3V LDO) currently takes **BAT+ (raw cell, 3.0–4.2V) directly** as its
 input. Any LDO dropping to 3.3V stops regulating once the cell sags near/below
 ~3.5–3.6V — throwing away a big chunk of usable Li-ion capacity (and an
