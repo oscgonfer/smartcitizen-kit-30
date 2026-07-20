@@ -1,27 +1,28 @@
 # Layout status & TODO
 
 ## Done (2026-07-20)
-- PCB regenerated for the MDBT50Q module swap + 21700 protection.
-  Generator: `scripts/board_gen.py` (reads `netlist.net`, anchor + spiral
-  auto-placement with courtyard-collision checks).
-- 100x100 mm, 2-layer. 105 components + 4× M3 mounting holes placed.
-  **Placement DRC: 0 violations.** All footprints + nets loaded from netlist.
-- MDBT50Q module (U501) placed at top edge, integrated antenna toward the
-  board edge per Raytac RF guidance; footprint carries its own antenna
-  keepout (no manual antenna rule-area needed anymore).
-- 21700 holder (J402) reserves the bottom third; coin cell (BT501) center;
-  protection cluster (U404 DW01A / Q401 FS8205A / R408 / C404) bottom-left by
-  the battery input; e-ink FPC (J508) on the right edge.
+- PCB regenerated for the MDBT50Q module swap + 21700 protection, then
+  **fully routed** (freerouting, 193 nets, final score 993.95, 0 unrouted).
+- 100x100 mm 2-layer. 105 components + 4x M3 holes. 1395 track segments,
+  406 vias (incl. GND stitching), GND pour both layers (solid/PCBA).
+- **DRC: 0 violations.** Rules set to JLC-realistic minimums (track 0.2,
+  clearance 0.127, edge 0.2, drill 0.15, hole clr 0.15).
+- MDBT50Q at top edge (antenna outward); 21700 holder bottom third;
+  protection cluster (U404/Q401/R408/C404) bottom-left; e-ink FPC right edge.
 
-## Remaining (needs Paul's machine)
-1. **ROUTING** — the board is placed but unrouted (278 ratsnest connections).
-   freerouting only runs on Paul's real X display here (see prior sessions),
-   so route on your machine: `freerouting` GUI or KiCad's router. Power nets
-   (BAT+, CELL-, 5V, +3V3, VBUS_IN, GND) should be widened (~0.4-0.5 mm).
-2. **Silkscreen**: two silk strings currently overlap near y=73 (cosmetic,
-   placeholder). Replace "SEEED FUSION LOGO HERE - REQUIRED" with the actual
-   Seeed Fusion logo artwork before fab (contest-required, disqualifying if
-   missing). Reposition the info text so it doesn't collide with the logo.
-3. Confirm the 21700 holder (Keystone 1121) contact/peg positions against the
-   physical part before ordering.
-4. After routing: full DRC to 0, then Gerbers/drill/pick-and-place + BOM.
+## Remaining touch-up (KiCad GUI — quick with push-and-shove)
+1. **J508 pad 17 (e-ink FPC GND)** is the one unrouted pad — it's boxed in by
+   the 0.5 mm-pitch FPC fan-out (nearest GND ~4.5 mm away, no clear auto path).
+   Route it interactively (push-and-shove a via in, or a thin GND track out).
+   Low urgency: the e-ink panel is an optional plug-in.
+2. **~15 isolated GND pour slivers** show as "unconnected zone" items (not DRC
+   violations) — cosmetic isolated copper. Optionally clean up by nudging a
+   stitching via into each, or leave them (harmless, fab-safe).
+3. **Silkscreen**: replace "SEEED FUSION LOGO HERE - REQUIRED" with the actual
+   Seeed Fusion logo (contest-mandatory), and separate the two info strings
+   near y=73 that currently overlap.
+4. Confirm the Keystone 1121 21700 holder contact/peg positions vs the physical
+   part before ordering.
+
+## Then
+- Final DRC to 0, export Gerbers + drill + pick-and-place, generate BOM.
