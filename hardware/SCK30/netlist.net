@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "/home/paul/workspace/smartcitizen-kit-30/hardware/SCK30/SCK30.kicad_sch")
-		(date "2026-07-20T08:13:42")
+		(date "2026-07-20T08:20:44")
 		(tool "Eeschema 10.0.4")
 		(sheet
 			(number "1")
@@ -1515,7 +1515,7 @@
 		)
 		(comp
 			(ref "R408")
-			(value "2.4k")
+			(value "330")
 			(footprint "SCK30:R_0805_2012Metric")
 			(description "Resistor")
 			(fields

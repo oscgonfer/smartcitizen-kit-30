@@ -40,56 +40,54 @@ FPLIB = os.path.abspath("libraries/SCK30.pretty")
 
 # ---------- anchors: ref -> (x, y, rot). Placed by courtyard CENTER. ----------
 ANCH = {
- "U502": (16, 12, 0),      # LoRa module, NW
- "AE501": (38, 2.5, 0),    # BLE antenna top edge
- "U501": (50, 17, 0),      # nRF
- "Y501": (63, 9, 0), "Y502": (63, 25, 0),
- "U504": (72, 25, 0),      # QSPI flash
- "U601": (80.5, 10, 0),      # GPS
- "J601": (90.5, 10.5, 0),     # GPS U.FL corner
- "J301": (92, 27, 270),    # microSD right edge
- "SW101": (66, 34, 0), "SW102": (78, 34, 0),
- "U505": (56, 32, 0),      # RTC
- "BT501": (70, 60, 0),     # coin cell
- "J503": (5, 28, 90),      # USB-C left edge
- "U401": (16, 39, 0), "U402": (16, 48, 0), "U403": (28, 48, 0),
- "J401": (4.5, 43, 90), "J403": (4.5, 55, 90),
- "FB501": (28, 22, 0), "L501": (28, 27, 0), "Q501": (34, 24, 0),
- "J508": (95, 45, 90),     # e-ink FPC right edge
- "J3": (46, 38, 0),
- "J1": (42, 55, 0), "J2": (50, 55, 0),
- "J201": (46, 64.5, 0),
- "J504": (28, 56, 90), "J506": (28, 60.5, 90), "J507": (28, 65, 90),
- "J402": (50, 86, 0),      # 21700 holder
+ "J402": (49, 85.5, 0),     # 21700 holder (reserved first)
+ "U502": (16, 13, 0),      # LoRa module, NW
+ "U501": (45, 10, 0),      # MDBT50Q BLE module (integrated antenna toward top edge)
+ "Y502": (66, 10, 0),      # 32.768kHz crystal
+ "U504": (72, 27, 0),      # QSPI flash
+ "U601": (82, 12, 0),      # GPS
+ "J601": (92, 11, 0),      # GPS U.FL corner
+ "J301": (92, 30, 270),    # microSD right edge
+ "SW101": (66, 36, 0), "SW102": (78, 36, 0),
+ "BT501": (72, 60, 0),     # coin cell
+ "J503": (5, 30, 90),      # USB-C left edge
+ "U401": (16, 42, 0), "U402": (16, 50, 0), "U403": (30, 50, 0),
+ "J401": (4.5, 45, 90), "J403": (4.5, 58, 90),
+ "FB501": (30, 24, 0), "L501": (30, 29, 0), "Q501": (36, 26, 0),
+ "J508": (95, 48, 90),     # e-ink FPC right edge
+ "J3": (48, 40, 0),
+ "J1": (44, 56, 0), "J2": (52, 56, 0),
+ "J201": (48, 66, 0),
+ "J504": (30, 58, 90), "J506": (30, 62.5, 90), "J507": (30, 67, 90),
 }
 
 CLUSTER = {}
 def cl(anchor, *refs):
     for r in refs: CLUSTER[r] = anchor
-cl("U501","C511","C512","C513","C514","C515","C516","C517","C518","C519")
-cl("Y501","C520","C521"); cl("Y502","C522","C523")
+cl("U501","C524","C525","C526","C527","C528")
+cl("Y502","C522","C523")
 cl("U502","C544","C545"); cl("J503","R520","R521")
-cl("U601","C601","C602","R601"); cl("U505","C524")
+cl("U601","C601","C602","R601"); cl("U505","C529" if False else "C543")
 cl("SW101","R101","C101","D101"); cl("SW102","R102","C102","D102","R103","C103","D103")
 cl("U401","D401","D402","D403","D404","R404","R405","R401","R402","R403","C401")
 cl("U402","C402"); cl("U403","L401","D405","R406","R407","C403")
-cl("Q501","C540","C541","C542","C543","D511","D512","D513","R530","R531")
+cl("U404","C404","R408")
+cl("Q501","C540","C541","C542","D511","D512","D513","R530","R531")
 cl("J508","C530","C531","C532","C533","C534","C535","C536","C537","C538","C539","R532","R533")
 cl("J301","R301","R302","R303","R304","R305","R306","C301","C302")
 cl("J201","C201","C202"); cl("J1","R1","R2")
+cl("SW102","U505")
+cl("J403","U404","Q401","C404","R408")
 
 placed_boxes = []   # (x1,y1,x2,y2)
 EDGE_OK = {"J503","J301","J508","J601","J401","J403"}   # intentional edge overhang
-KEEPOUT_OK = {"AE501"}
+KEEPOUT_OK = {"U501"}
 def overlaps(b, margin=0.25, ref=None):
     for o in placed_boxes:
         if b[0]-margin < o[2] and b[2]+margin > o[0] and b[1]-margin < o[3] and b[3]+margin > o[1]:
             return True
     if ref not in EDGE_OK:
         if b[0] < 1.0 or b[1] < 1.0 or b[2] > W-1.0 or b[3] > H-1.0: return True
-    if ref not in KEEPOUT_OK:
-        if b[0] < 46 and b[2] > 30 and b[1] < 7:
-            return True
     return False
 
 def load_fp(ref):
@@ -142,7 +140,6 @@ unplaced = []
 for ref in others:
     fp = load_fp(ref)
     anchor = CLUSTER.get(ref)
-    ax, ay = ANCH[anchor][0], ANCH[anchor][1] if anchor in ANCH else (50, 50)
     if anchor in ANCH:
         ax, ay = ANCH[anchor][0], ANCH[anchor][1]
     else:
@@ -185,13 +182,6 @@ for layer in (pcbnew.F_Cu, pcbnew.B_Cu):
     ch.SetClosed(True); z.Outline().AddOutline(ch)
     z.SetLocalClearance(FromMM(0.3)); z.SetMinThickness(FromMM(0.25))
     z.SetPadConnection(pcbnew.ZONE_CONNECTION_THERMAL); board.Add(z)
-ka = pcbnew.ZONE(board); ka.SetIsRuleArea(True)
-ka.SetDoNotAllowZoneFills(True); ka.SetDoNotAllowTracks(True); ka.SetDoNotAllowVias(True)
-ka.SetDoNotAllowPads(False)
-ls = pcbnew.LSET(); ls.AddLayer(pcbnew.F_Cu); ls.AddLayer(pcbnew.B_Cu); ka.SetLayerSet(ls)
-ch = pcbnew.SHAPE_LINE_CHAIN()
-for px,py in [(30,0),(46,0),(46,7),(30,7)]: ch.Append(FromMM(px),FromMM(py))
-ch.SetClosed(True); ka.Outline().AddOutline(ch); board.Add(ka)
 def silk(s,x,y,size=1.5):
     t = pcbnew.PCB_TEXT(board); t.SetText(s)
     t.SetPosition(VECTOR2I(FromMM(x),FromMM(y))); t.SetLayer(pcbnew.F_SilkS)

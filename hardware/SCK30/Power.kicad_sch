@@ -4182,7 +4182,7 @@
 				)
 			)
 		)
-		(property "Value" "2.4k"
+		(property "Value" "330"
 			(at 170.82 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
