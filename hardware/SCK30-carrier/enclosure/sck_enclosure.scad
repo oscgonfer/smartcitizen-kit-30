@@ -1,7 +1,7 @@
-// SCK 3.0 Sensor Carrier - compact DESKTOP WEDGE enclosure concept
-// Front face tilts the Wio Tracker L1 e-ink toward the user; carrier + 21700
-// in the body; SEN5x + Grove sensors in a vented side bay. All cabled (Option A).
-// Units mm. Parametric.  $fn low for fast preview.
+// SCK 3.0 Sensor Carrier - compact DESKTOP WEDGE enclosure concept (v3)
+// Everything CONTAINED inside the shell. Tracker e-ink tilts up on the front
+// face; carrier + 21700 on the floor; SEN5x + Grove sensors on an interior
+// vented shelf above the electronics. All cabled (Option A). Units mm.
 $fn = 32;
 show_labels = true;
 
@@ -9,73 +9,71 @@ show_labels = true;
 carrier   = [95, 75, 1.6];
 cell_d    = 21.5; cell_l = 70;
 tracker   = [48, 34, 11];
-eink      = [50, 24, 1.5];   // 2.13" active window
+eink      = [50, 24, 1.5];
 sen5x     = [41, 41, 13];
 grove_mod = [20, 20, 10];
-wall = 2.5;
 
-// ---- enclosure envelope ----
-W = 101;              // width (X)
-D = 85;               // depth (Y), y=0 is the FRONT
-Hb = 30;              // body height (holds carrier + cell)
-Hf = 58;              // front peak height (display panel top)
-tilt = 18;            // display tilt from vertical
+// ---- envelope sized to CONTAIN the carrier (95) + clearance ----
+wall = 2.5; clr = 2;
+W = carrier.x + 2*wall + 2*clr;     // ~104 (carrier 95mm along X)
+D = carrier.y + 2*wall + 2*clr;     // ~84  (carrier 75mm along Y)
+shelf_z = 17;                       // interior shelf height for sensors
+Hb = shelf_z + max(sen5x.z, grove_mod.z) + 4;   // body just clears the shelf sensors
+Hf = Hb + 26;                       // front display peak
+tilt = 18;
 
-module lbl(s,x,y,z,sz=3) if(show_labels) color("black")
-    translate([x,y,z]) rotate([90,0,0]) linear_extrude(0.4)
-        text(s,size=sz,halign="center",valign="center",font="Liberation Sans:style=Bold");
 module lblflat(s,x,y,z,sz=3) if(show_labels) color("black")
     translate([x,y,z]) linear_extrude(0.4) text(s,size=sz,halign="center",valign="center",font="Liberation Sans:style=Bold");
 module blk(d,c,a=1) color(c,a) cube(d);
 
-// ================= INTERNALS =================
-module internals() {
-    // carrier PCB flat on floor, Grove edge toward the LEFT side
-    translate([wall+1, wall+3, wall]) { blk([carrier.y,carrier.x,carrier.z],"SeaGreen");
-        lblflat("CARRIER PCB", carrier.y/2, carrier.x/2, carrier.z+0.2, 4); }
-    // 21700 along the BACK, lying in X
-    translate([W/2, D-wall-cell_d/2-1, wall+1.6+cell_d/2])
-        rotate([0,90,0]) color("Silver") cylinder(h=cell_l,d=cell_d,center=true);
-    lbl("21700", W/2, D-cell_d/2-3, wall+cell_d, 4);
+ox = wall+clr; oy = wall+clr;   // interior origin
 
-    // SEN5x in vented bay, RIGHT side, standing
-    translate([W-wall-sen5x.z-2, wall+6, wall+2]) rotate([0,90,0]) blk([sen5x.y,sen5x.x,sen5x.z],"DarkSlateGray");
-    lbl("SEN5x", W-14, wall+sen5x.x/2, wall+22, 3.2);
-    // small Grove sensors in the same vented zone
-    for(i=[0:2]) translate([W-wall-14, wall+8+i*22, wall+1]) blk(grove_mod,"Teal");
+// ================= INTERNALS (all within the envelope) =================
+module internals() {
+    // carrier PCB on the floor
+    translate([ox, oy, wall]) { blk(carrier,"SeaGreen"); lblflat("CARRIER PCB",carrier.x/2,carrier.y/2,carrier.z+0.2,4); }
+    // 21700 along the BACK strip
+    translate([ox+carrier.x/2, oy+carrier.y-cell_d/2-1, wall+carrier.z+cell_d/2])
+        rotate([0,90,0]) color("Silver") cylinder(h=cell_l,d=cell_d,center=true);
+    lblflat("21700 CELL", ox+carrier.x/2, oy+carrier.y-cell_d/2-1, wall+carrier.z+cell_d+0.5, 3.5);
 }
+
+// (label helper for shelf parts, placed in world)
+module world_lbl(s,x,y,z,sz=3) lblflat(s,x,y,z,sz);
 
 // ================= WEDGE SHELL =================
-// side profile (Y-Z): box body + tilted front panel
-module wedge_solid() {
-    hull() {
-        translate([0,0,0]) cube([W, D, Hb]);            // body block
-        // front-top edge raised (tilted panel top)
-        translate([0, -tan(tilt)*(Hf-Hb), Hb]) cube([W, 0.1, Hf-Hb]);
-    }
+module wedge_solid(w,d,hb,hf) hull() {
+    cube([w, d, hb]);
+    translate([0, -tan(tilt)*(hf-hb), hb]) cube([w, 0.1, hf-hb]);
 }
-module shell() color("LightSteelBlue",0.13) difference() {
-    wedge_solid();
-    translate([wall,wall,wall]) resize([W-2*wall, D-2*wall, Hf]) wedge_solid();
-    // e-ink window on the tilted front face
-    translate([W/2, 3, Hb+8]) rotate([90-tilt,0,0]) translate([-eink.x/2,-eink.y/2,-2])
-        cube([eink.x, eink.y, wall*3]);
-    // vent grilles on the RIGHT side (over the sensor bay)
-    for(z=[6:4:26]) translate([W-1,wall+4,wall+z]) cube([wall+2, sen5x.x-4, 2]);
-    // USB-C slot on the LEFT side
-    translate([-1, D/2, wall+6]) cube([wall+2, 10, 4]);
+module shell() color("LightSteelBlue",0.12) difference() {
+    wedge_solid(W,D,Hb,Hf);
+    translate([wall,wall,wall]) wedge_solid(W-2*wall, D-2*wall, Hb-wall, Hf-wall);
+    // e-ink window on tilted front face
+    translate([W/2, 2, Hb+6]) rotate([90-tilt,0,0]) translate([-eink.x/2,-eink.y/2,-2]) cube([eink.x,eink.y,wall*3]);
+    // vent grilles: front-bottom (sensor intake) + right side (exhaust)
+    for(x=[12:6:W-12]) translate([x, -1, wall+3]) cube([3, wall+2, 8]);
+    for(z=[shelf_z-6:4:shelf_z+8]) translate([W-1, oy+4, z]) cube([wall+2, sen5x.x, 2]);
+    // USB-C left side
+    translate([-1, D/2, wall+5]) cube([wall+2, 10, 4]);
 }
 
-// ================= TRACKER on the tilted front face =================
-module tracker_front() {
-    translate([W/2, wall+2, Hb+8]) rotate([90-tilt,0,0]) {
+// ================= sensors on shelf (world coords) + Tracker front =================
+module shelf_and_tracker() {
+    // SEN5x
+    translate([ox+3, oy+3, shelf_z]) blk(sen5x,"DarkSlateGray");
+    world_lbl("SEN5x PM", ox+3+sen5x.x/2, oy+3+sen5x.y/2, shelf_z+sen5x.z+0.3, 3);
+    // Grove sensors
+    for(i=[0:2]) translate([ox+52, oy+3+i*23, shelf_z]) blk(grove_mod,"Teal");
+    world_lbl("Grove sensors x3", ox+62, oy+3+grove_mod.y/2, shelf_z+grove_mod.z+0.3, 2.6);
+    // Tracker on tilted front face
+    translate([W/2, wall+2, Hb+6]) rotate([90-tilt,0,0]) {
         translate([-tracker.x/2,-tracker.y/2,-tracker.z]) blk(tracker,"RoyalBlue");
         translate([-eink.x/2,-eink.y/2,0.2]) blk([eink.x,eink.y,eink.z],"WhiteSmoke");
-        lblflat("WIO TRACKER L1 (e-ink)", 0, 0, eink.z+0.3, 2.8);
+        lblflat("WIO TRACKER L1 e-ink", 0,0, eink.z+0.3, 2.6);
     }
 }
 
 internals();
-tracker_front();
+shelf_and_tracker();
 shell();
-lbl("VENTED BAY ->", W-8, wall+2, wall+34, 2.6);
