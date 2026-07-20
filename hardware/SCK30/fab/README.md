@@ -35,3 +35,20 @@ put any special notes (e.g. "modules plug in, not assembled") in the order remar
   confirming against the parts you actually buy.
 - `SCK30-bom.csv` / `SCK30-pos.csv` (the old KiCad-native files) are kept for
   reference but are NOT the Seeed-format ones.
+
+
+## Form settings (2026-07-20) — set these to match the design
+- **Minimum Drill Hole Size: 0.3mm** (board reworked to 0.3mm min; the 0.2mm
+  vias were enlarged so you avoid the ~5x drill upcharge).
+- **Trace Width/Spacing: 5/5 mil** (board uses 0.127mm spacing in ~17 tight
+  spots; 6/6mil would need reworking those, so 5/5mil is the setting).
+- Layers 2, size 100x100mm, 1.6mm, HASL, 1oz — form defaults are fine.
+
+## Known ground ratsnests (cost of the 0.3mm-drill rework)
+Two GND pads couldn't keep a via in their pocket once vias grew to 0.6mm:
+- **C533.1** — an e-ink *bias-supply* decap. E-ink is an optional plug-in, so
+  this only affects e-ink noise, not the core board. Fix options: accept, or
+  move C533 to a roomier spot and re-route (ask).
+- **U501.2** — redundant module GND pin in the antenna keepout; module is
+  grounded via 4 other pins (intentional, RF-correct).
+All other 95 GND pads are solidly on the plane.
