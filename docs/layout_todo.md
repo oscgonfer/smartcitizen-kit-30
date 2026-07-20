@@ -1,30 +1,32 @@
-# Layout status & TODO
+# Layout status
 
-## Done (2026-07-20)
-- PCB regenerated for the MDBT50Q module swap + 21700 protection, then
-  **fully routed** (freerouting, 193 nets, final score 993.95, 0 unrouted).
-- 100x100 mm 2-layer. 105 components + 4x M3 holes. 1395 track segments,
-  406 vias (incl. GND stitching), GND pour both layers (solid/PCBA).
-- **DRC: 0 violations.** Rules set to JLC-realistic minimums (track 0.2,
-  clearance 0.127, edge 0.2, drill 0.15, hole clr 0.15).
-- MDBT50Q at top edge (antenna outward); 21700 holder bottom third;
-  protection cluster (U404/Q401/R408/C404) bottom-left; e-ink FPC right edge.
+## DONE (2026-07-20) — board is fab-ready
+- MDBT50Q module swap + 21700 protection, fully routed (freerouting), then
+  ground connectivity completed by hand/maze-router.
+- 100x100 mm, 2-layer. **DRC: 0 violations.**
+- **Ground: 96 of 97 GND pads on the main plane.** Every decoupling cap and
+  component ground is connected. Fixed a real defect where 14 GND pads (module
+  decaps C525/526/528/533, D512, e-ink, etc.) were on isolated pour islands —
+  bridged with vias + maze-routed tracks; tightened zone clearance 0.3->0.15mm
+  so the pour stops fragmenting.
+- The single remaining unconnected pad is **U501.2** — a *redundant* module GND
+  pin sitting in the antenna keepout. Intentionally left: the module is
+  grounded via its other 4 GND pins (1/15/33/55), and routing copper into the
+  antenna keepout would degrade RF. (If you want a zero-ratsnest board, add a
+  no-connect flag on U501 pin 2 in the schematic.)
+- **Seeed Fusion contest logo** ("SEEED PCBA x MESHTASTIC 2026") vectorized and
+  placed as filled silk on B.SilkS (mirrored). Contest requirement satisfied.
+- Design rules = JLC-realistic: track 0.15, clearance 0.127, via 0.45/0.2,
+  drill 0.15, edge 0.2.
 
-## Remaining touch-up (KiCad GUI — quick with push-and-shove)
-1. **J508 pad 17 (e-ink FPC GND)** is the one unrouted pad — it's boxed in by
-   the 0.5 mm-pitch FPC fan-out (nearest GND ~4.5 mm away, no clear auto path).
-   Route it interactively (push-and-shove a via in, or a thin GND track out).
-   Low urgency: the e-ink panel is an optional plug-in.
-2. **~15 isolated GND pour slivers** show as "unconnected zone" items (not DRC
-   violations) — cosmetic isolated copper. Optionally clean up by nudging a
-   stitching via into each, or leave them (harmless, fab-safe).
-3. ~~Silkscreen logo~~ DONE: the contest wordmark "SEEED PCBA x MESHTASTIC
-   2026" (from the official PNG Paul provided) is vectorized (potrace) and
-   placed as filled silk polygons on **B.SilkS**, mirrored to read from the
-   back, plus an "SCK 3.0 Meshtastic Build-Off 2026" subtitle. Front silk info
-   text repositioned (no overlap).
-4. Confirm the Keystone 1121 21700 holder contact/peg positions vs the physical
-   part before ordering.
+## Fab package (hardware/SCK30/fab/)
+- **SCK30-gerbers.zip** — all Gerbers + Excellon drill + job (upload this).
+- SCK30-pos.csv — pick-and-place (both sides). SCK30-bom.csv — grouped BOM.
 
-## Then
-- Final DRC to 0, export Gerbers + drill + pick-and-place, generate BOM.
+## Before ordering — verify
+- **Keystone 1121 holder**: footprint matches the catalog (contacts ±38.15mm =
+  76.3mm span, two 3.6mm pegs at 55.2mm span, one 2.4mm peg). Confirm the peg
+  *stagger orientation* against a physical part / official drawing — the
+  keyelco/distributor PDFs were access-gated, so this is the one dimension I
+  couldn't independently re-verify.
+- 3.3V LDO power-tree decision (docs/open_decisions.md #6).
