@@ -18,9 +18,11 @@
 2. **~15 isolated GND pour slivers** show as "unconnected zone" items (not DRC
    violations) — cosmetic isolated copper. Optionally clean up by nudging a
    stitching via into each, or leave them (harmless, fab-safe).
-3. **Silkscreen**: replace "SEEED FUSION LOGO HERE - REQUIRED" with the actual
-   Seeed Fusion logo (contest-mandatory), and separate the two info strings
-   near y=73 that currently overlap.
+3. ~~Silkscreen logo~~ DONE: the contest wordmark "SEEED PCBA x MESHTASTIC
+   2026" (from the official PNG Paul provided) is vectorized (potrace) and
+   placed as filled silk polygons on **B.SilkS**, mirrored to read from the
+   back, plus an "SCK 3.0 Meshtastic Build-Off 2026" subtitle. Front silk info
+   text repositioned (no overlap).
 4. Confirm the Keystone 1121 21700 holder contact/peg positions vs the physical
    part before ordering.
 
