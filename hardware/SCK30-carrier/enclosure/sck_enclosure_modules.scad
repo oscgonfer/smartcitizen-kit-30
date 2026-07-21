@@ -8,7 +8,7 @@ $fn = 48;
 // ---------- module dimensions (edit to your actual parts) ----------
 tracker   = [48, 34, 12];      // Wio Tracker L1 board+parts
 eink_win  = [50, 25];
-holder    = [78, 25, 23];      // 21700 holder + cell (L x W x H)
+holder    = [70, 38, 19];      // Adafruit 4400mAh 2x18650 pack (PID 354) + tol
 boost     = [26, 18, 8];       // 5V boost module
 hub       = [42, 24, 10];      // Grove I2C hub (6-port)
 
@@ -35,7 +35,7 @@ module base() {
             difference() { cube([EX,EY,base_h]); translate([wall,wall,wall]) cube([IX,IY,base_h]); }
             // 21700 holder cradle: end stops + a low back rail
             for (x=[wall+ (IX-holder[0])/2, wall+(IX-holder[0])/2+holder[0]-3])
-                translate([x, cell_y, wall]) cube([3, holder[1], holder[2]*0.5]);
+                translate([x, cell_y, wall]) cube([3, holder[1], holder[2]]);  // full-height retaining walls for the flat pack
             translate([wall+(IX-holder[0])/2, cell_y+holder[1]-3, wall]) cube([holder[0], 3, 8]); // back rail
             // Tracker front support (2 side ribs + bottom shelf)
             translate([EX/2-tracker.x/2-1, wall, wall]) cube([2, front_gap, base_h-2]);
@@ -77,7 +77,7 @@ module lid() {
 
 // ghosts
 module g_tracker() color("RoyalBlue",0.8) translate([EX/2-tracker.x/2, wall+1, base_h-4-tracker.y]) rotate([90,0,0]) translate([0,0,-tracker.z]) cube([tracker.x,tracker.y,tracker.z]);
-module g_cell() color("Silver",0.7) translate([wall+IX/2, cell_y+holder[1]/2, wall+holder[2]/2]) rotate([0,90,0]) cylinder(h=holder[0]-4,d=holder[2]-2,center=true);
+module g_cell() color("Silver",0.7) translate([wall+(IX-holder[0])/2, cell_y, wall]) cube(holder);
 module g_boost() color("DarkGreen",0.8) translate([wall+8, mod_y, wall]) cube(boost);
 module g_hub()  color("Teal",0.8) translate([EX-wall-6-hub[0], mod_y, wall]) cube(hub);
 
