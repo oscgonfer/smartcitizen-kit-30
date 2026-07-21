@@ -6,7 +6,7 @@ $fn = 32;
 show_labels = true;
 
 // ---- parts ----
-carrier   = [95, 75, 1.6];
+carrier   = [92, 62, 1.6];
 cell_d    = 21.5; cell_l = 70;
 tracker   = [48, 34, 11];
 eink      = [50, 24, 1.5];
@@ -31,6 +31,9 @@ ox = wall+clr; oy = wall+clr;   // interior origin
 module internals() {
     // carrier PCB on the floor
     translate([ox, oy, wall]) { blk(carrier,"SeaGreen"); lblflat("CARRIER PCB",carrier.x/2,carrier.y/2,carrier.z+0.2,4); }
+    // 4 mounting posts at the carrier's hole positions
+    for (p=[[6,6],[89,18],[6,56],[86,56]])
+        translate([ox+p[0], oy+p[1], 0]) color("Gray") difference(){ cylinder(h=wall+1,d=6); translate([0,0,-1]) cylinder(h=wall+3,d=2.7); }
     // 21700 along the BACK strip
     translate([ox+carrier.x/2, oy+carrier.y-cell_d/2-1, wall+carrier.z+cell_d/2])
         rotate([0,90,0]) color("Silver") cylinder(h=cell_l,d=cell_d,center=true);
