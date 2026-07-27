@@ -1,0 +1,1718 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "f813fecc-c63a-42fa-b8ca-ab9853ed2ccc")
+	(paper "A4")
+	(title_block
+		(title "SCK 3.0 - Wio Tracker L1 microSD module (SPI, plugs onto 2x4 PTH)")
+		(date "2026-07-27")
+		(rev "v0.1")
+		(company "Smart Citizen / Seeed Meshtastic Build-Off 2026")
+	)
+	(lib_symbols
+		(symbol "SCK30:Conn_02x04"
+				(pin_names
+					(offset 1.016)
+					(hide yes)
+				)
+				(exclude_from_sim no)
+				(in_bom yes)
+				(on_board yes)
+				(property "Reference" "J"
+					(at 1.27 5.08 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Value" "Conn_02x04_Odd_Even"
+					(at 1.27 -7.62 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Footprint" ""
+					(at 0 0 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+						(hide yes)
+					)
+				)
+				(property "Datasheet" "~"
+					(at 0 0 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+						(hide yes)
+					)
+				)
+				(property "Description" "Generic connector, double row, 02x04, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+					(at 0 0 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+						(hide yes)
+					)
+				)
+				(property "ki_keywords" "connector"
+					(at 0 0 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+						(hide yes)
+					)
+				)
+				(property "ki_fp_filters" "Connector*:*_2x??_*"
+					(at 0 0 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+						(hide yes)
+					)
+				)
+				(symbol "Conn_02x04_1_1"
+					(rectangle
+						(start -1.27 3.81)
+						(end 3.81 -6.35)
+						(stroke
+							(width 0.254)
+							(type default)
+						)
+						(fill
+							(type background)
+						)
+					)
+					(rectangle
+						(start -1.27 2.667)
+						(end 0 2.413)
+						(stroke
+							(width 0.1524)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(rectangle
+						(start -1.27 0.127)
+						(end 0 -0.127)
+						(stroke
+							(width 0.1524)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(rectangle
+						(start -1.27 -2.413)
+						(end 0 -2.667)
+						(stroke
+							(width 0.1524)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(rectangle
+						(start -1.27 -4.953)
+						(end 0 -5.207)
+						(stroke
+							(width 0.1524)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(rectangle
+						(start 3.81 2.667)
+						(end 2.54 2.413)
+						(stroke
+							(width 0.1524)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(rectangle
+						(start 3.81 0.127)
+						(end 2.54 -0.127)
+						(stroke
+							(width 0.1524)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(rectangle
+						(start 3.81 -2.413)
+						(end 2.54 -2.667)
+						(stroke
+							(width 0.1524)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(rectangle
+						(start 3.81 -4.953)
+						(end 2.54 -5.207)
+						(stroke
+							(width 0.1524)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(pin passive line
+						(at -5.08 2.54 0)
+						(length 3.81)
+						(name "Pin_1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin passive line
+						(at -5.08 0 0)
+						(length 3.81)
+						(name "Pin_3"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "3"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin passive line
+						(at -5.08 -2.54 0)
+						(length 3.81)
+						(name "Pin_5"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "5"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin passive line
+						(at -5.08 -5.08 0)
+						(length 3.81)
+						(name "Pin_7"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "7"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin passive line
+						(at 7.62 2.54 180)
+						(length 3.81)
+						(name "Pin_2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin passive line
+						(at 7.62 0 180)
+						(length 3.81)
+						(name "Pin_4"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "4"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin passive line
+						(at 7.62 -2.54 180)
+						(length 3.81)
+						(name "Pin_6"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "6"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin passive line
+						(at 7.62 -5.08 180)
+						(length 3.81)
+						(name "Pin_8"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "8"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(embedded_fonts no)
+			)
+		(symbol "SCK30:Micro_SD_Card"
+				(pin_names
+					(offset 1.016)
+				)
+				(exclude_from_sim no)
+				(in_bom yes)
+				(on_board yes)
+				(property "Reference" "J"
+					(at -16.51 15.24 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Value" "Micro_SD_Card"
+					(at 16.51 15.24 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+						(justify right)
+					)
+				)
+				(property "Footprint" ""
+					(at 29.21 7.62 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+						(hide yes)
+					)
+				)
+				(property "Datasheet" "https://www.we-online.com/components/products/datasheet/693072010801.pdf"
+					(at 0 0 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+						(hide yes)
+					)
+				)
+				(property "Description" "Micro SD Card Socket"
+					(at 0 0 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+						(hide yes)
+					)
+				)
+				(property "ki_keywords" "connector SD microsd"
+					(at 0 0 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+						(hide yes)
+					)
+				)
+				(property "ki_fp_filters" "microSD*"
+					(at 0 0 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+						(hide yes)
+					)
+				)
+				(symbol "Micro_SD_Card_0_1"
+					(polyline
+						(pts
+							(xy -8.89 -11.43) (xy -8.89 8.89) (xy -1.27 8.89) (xy 2.54 12.7) (xy 3.81 12.7) (xy 3.81 11.43)
+							(xy 6.35 11.43) (xy 7.62 12.7) (xy 20.32 12.7) (xy 20.32 -11.43) (xy -8.89 -11.43)
+						)
+						(stroke
+							(width 0.254)
+							(type default)
+						)
+						(fill
+							(type background)
+						)
+					)
+					(rectangle
+						(start -7.62 8.255)
+						(end -5.08 6.985)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type outline)
+						)
+					)
+					(rectangle
+						(start -7.62 5.715)
+						(end -5.08 4.445)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type outline)
+						)
+					)
+					(rectangle
+						(start -7.62 3.175)
+						(end -5.08 1.905)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type outline)
+						)
+					)
+					(rectangle
+						(start -7.62 0.635)
+						(end -5.08 -0.635)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type outline)
+						)
+					)
+					(rectangle
+						(start -7.62 -1.905)
+						(end -5.08 -3.175)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type outline)
+						)
+					)
+					(rectangle
+						(start -7.62 -4.445)
+						(end -5.08 -5.715)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type outline)
+						)
+					)
+					(rectangle
+						(start -7.62 -6.985)
+						(end -5.08 -8.255)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type outline)
+						)
+					)
+					(rectangle
+						(start -7.62 -9.525)
+						(end -5.08 -10.795)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type outline)
+						)
+					)
+					(polyline
+						(pts
+							(xy 16.51 12.7) (xy 16.51 13.97) (xy -19.05 13.97) (xy -19.05 -16.51) (xy 16.51 -16.51) (xy 16.51 -11.43)
+						)
+						(stroke
+							(width 0.254)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+				)
+				(symbol "Micro_SD_Card_1_1"
+					(pin bidirectional line
+						(at -22.86 7.62 0)
+						(length 3.81)
+						(name "DAT2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin bidirectional line
+						(at -22.86 5.08 0)
+						(length 3.81)
+						(name "DAT3/CD"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin input line
+						(at -22.86 2.54 0)
+						(length 3.81)
+						(name "CMD"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "3"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin power_in line
+						(at -22.86 0 0)
+						(length 3.81)
+						(name "VDD"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "4"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin input line
+						(at -22.86 -2.54 0)
+						(length 3.81)
+						(name "CLK"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "5"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin power_in line
+						(at -22.86 -5.08 0)
+						(length 3.81)
+						(name "VSS"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "6"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin bidirectional line
+						(at -22.86 -7.62 0)
+						(length 3.81)
+						(name "DAT0"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "7"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin bidirectional line
+						(at -22.86 -10.16 0)
+						(length 3.81)
+						(name "DAT1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "8"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin passive line
+						(at 20.32 -15.24 180)
+						(length 3.81)
+						(name "SHIELD"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "9"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(embedded_fonts no)
+			)
+		(symbol "SCK30:R"
+				(pin_numbers
+					(hide yes)
+				)
+				(pin_names
+					(offset 0)
+				)
+				(exclude_from_sim no)
+				(in_bom yes)
+				(on_board yes)
+				(in_pos_files yes)
+				(duplicate_pin_numbers_are_jumpers no)
+				(property "Reference" "R"
+					(at 2.032 0 90)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Value" "R"
+					(at 0 0 90)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Footprint" ""
+					(at -1.778 0 90)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Datasheet" ""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Description" "Resistor"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_keywords" "R res resistor"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_fp_filters" "R_*"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(symbol "R_0_1"
+					(rectangle
+						(start -1.016 -2.54)
+						(end 1.016 2.54)
+						(stroke
+							(width 0.254)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+				)
+				(symbol "R_1_1"
+					(pin passive line
+						(at 0 3.81 270)
+						(length 1.27)
+						(name ""
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin passive line
+						(at 0 -3.81 90)
+						(length 1.27)
+						(name ""
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(embedded_fonts no)
+			)
+		(symbol "SCK30:C"
+				(pin_numbers
+					(hide yes)
+				)
+				(pin_names
+					(offset 0.254)
+				)
+				(exclude_from_sim no)
+				(in_bom yes)
+				(on_board yes)
+				(in_pos_files yes)
+				(duplicate_pin_numbers_are_jumpers no)
+				(property "Reference" "C"
+					(at 0.635 2.54 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+						(justify left)
+					)
+				)
+				(property "Value" "C"
+					(at 0.635 -2.54 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+						(justify left)
+					)
+				)
+				(property "Footprint" ""
+					(at 0.9652 -3.81 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Datasheet" ""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Description" "Unpolarized capacitor"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_keywords" "cap capacitor"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_fp_filters" "C_*"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(symbol "C_0_1"
+					(polyline
+						(pts
+							(xy -2.032 0.762) (xy 2.032 0.762)
+						)
+						(stroke
+							(width 0.508)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(polyline
+						(pts
+							(xy -2.032 -0.762) (xy 2.032 -0.762)
+						)
+						(stroke
+							(width 0.508)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+				)
+				(symbol "C_1_1"
+					(pin passive line
+						(at 0 3.81 270)
+						(length 2.794)
+						(name ""
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin passive line
+						(at 0 -3.81 90)
+						(length 2.794)
+						(name ""
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(embedded_fonts no)
+			)
+		(symbol "SCK30:GND"
+				(power global)
+				(pin_numbers
+					(hide yes)
+				)
+				(pin_names
+					(offset 0)
+					(hide yes)
+				)
+				(exclude_from_sim no)
+				(in_bom yes)
+				(on_board yes)
+				(in_pos_files yes)
+				(duplicate_pin_numbers_are_jumpers no)
+				(property "Reference" "#PWR"
+					(at 0 -6.35 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Value" "GND"
+					(at 0 -3.81 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Footprint" ""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Datasheet" ""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_keywords" "global power"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(symbol "GND_0_1"
+					(polyline
+						(pts
+							(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+						)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+				)
+				(symbol "GND_1_1"
+					(pin power_in line
+						(at 0 0 270)
+						(length 0)
+						(name ""
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(embedded_fonts no)
+			)
+		(symbol "SCK30:+3V3"
+				(power global)
+				(pin_numbers
+					(hide yes)
+				)
+				(pin_names
+					(offset 0)
+					(hide yes)
+				)
+				(exclude_from_sim no)
+				(in_bom yes)
+				(on_board yes)
+				(in_pos_files yes)
+				(duplicate_pin_numbers_are_jumpers no)
+				(property "Reference" "#PWR"
+					(at 0 -3.81 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Value" "+3V3"
+					(at 0 3.556 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Footprint" ""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Datasheet" ""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Description" "Power symbol creates a global label with name \"+3V3\""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_keywords" "global power"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(symbol "+3V3_0_1"
+					(polyline
+						(pts
+							(xy -0.762 1.27) (xy 0 2.54)
+						)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(polyline
+						(pts
+							(xy 0 2.54) (xy 0.762 1.27)
+						)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(polyline
+						(pts
+							(xy 0 0) (xy 0 2.54)
+						)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+				)
+				(symbol "+3V3_1_1"
+					(pin power_in line
+						(at 0 0 90)
+						(length 0)
+						(name ""
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(embedded_fonts no)
+			)
+		(symbol "SCK30:PWR_FLAG"
+				(power global)
+				(pin_numbers
+					(hide yes)
+				)
+				(pin_names
+					(offset 0)
+					(hide yes)
+				)
+				(exclude_from_sim no)
+				(in_bom yes)
+				(on_board yes)
+				(in_pos_files yes)
+				(duplicate_pin_numbers_are_jumpers no)
+				(property "Reference" "#FLG"
+					(at 0 1.905 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Value" "PWR_FLAG"
+					(at 0 3.81 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Footprint" ""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Datasheet" ""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Description" "Special symbol for telling ERC where power comes from"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_keywords" "flag power"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(symbol "PWR_FLAG_0_0"
+					(pin power_out line
+						(at 0 0 90)
+						(length 0)
+						(name ""
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(symbol "PWR_FLAG_0_1"
+					(polyline
+						(pts
+							(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+						)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+				)
+				(embedded_fonts no)
+			)
+	)
+	(symbol
+		(lib_id "SCK30:Conn_02x04")
+		(at 59.69 59.69 0)
+		(unit 1)
+		(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)
+		(property "Reference" "J1"
+			(at 65.69 58.419999999999995 0)
+			(effects (font (size 1.27 1.27))))
+		(property "Value" "Tracker PTH 2x4"
+			(at 65.69 59.69 0)
+			(effects (font (size 1.27 1.27))))
+		(property "Footprint" "SCK30:PinSocket_2x04_P2.54mm_Vertical"
+			(at 65.69 60.959999999999994 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27))))
+		(property "Datasheet" ""
+			(at 65.69 62.23 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27))))
+		(property "Description" ""
+			(at 65.69 63.49999999999999 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "395df17b-2421-46ce-9df6-fb7b9a88cf4e"))
+		(pin "2" (uuid "35f8284a-e6dd-48a5-bf6e-d95de18148cd"))
+		(pin "3" (uuid "59c04a24-efbf-4c52-a7ae-1de5681951ec"))
+		(pin "4" (uuid "69078ffe-63d3-4f84-85fa-b8ffc13e3de1"))
+		(pin "5" (uuid "48f81c55-3231-4879-bdc8-30cff4426464"))
+		(pin "6" (uuid "6ad4738d-44ae-4e7a-a7ab-ae576181e514"))
+		(pin "7" (uuid "5a047587-0396-4141-b67b-aa7ea712d056"))
+		(pin "8" (uuid "9e93069d-7488-434d-bb4b-282186dc385b"))
+		(instances (project "SCK30-sd-module" (path "/e9ef8104-0337-47dd-94ef-3ca8b79f71dc" (reference "J1") (unit 1))))
+	)
+	(symbol
+		(lib_id "SCK30:Micro_SD_Card")
+		(at 149.86 66.04 0)
+		(unit 1)
+		(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)
+		(property "Reference" "U1"
+			(at 155.86 64.77000000000001 0)
+			(effects (font (size 1.27 1.27))))
+		(property "Value" "microSD"
+			(at 155.86 66.04 0)
+			(effects (font (size 1.27 1.27))))
+		(property "Footprint" "SCK30:microSD_HC_Hirose_DM3AT-SF-PEJM5"
+			(at 155.86 67.31000000000002 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27))))
+		(property "Datasheet" ""
+			(at 155.86 68.58000000000001 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27))))
+		(property "Description" ""
+			(at 155.86 69.85000000000001 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "e5763b4d-be97-4f25-8329-20cec8899b29"))
+		(pin "2" (uuid "df7ed87c-db68-42cc-898e-1beefe9f747e"))
+		(pin "3" (uuid "62d0e2a9-3aed-499f-8951-28f36d213648"))
+		(pin "4" (uuid "7d3e5602-7ba8-468c-a26e-6644d81c4db0"))
+		(pin "5" (uuid "5eebb23c-af7f-4e7d-8630-82267772bd24"))
+		(pin "6" (uuid "b690bdb8-0566-40ef-91a3-4e2ff3a5a269"))
+		(pin "7" (uuid "74fbb2bc-8d09-48d3-9050-0e253fd0877d"))
+		(pin "8" (uuid "c3e0049c-75c4-439f-835d-0e8cda53d8ba"))
+		(pin "9" (uuid "c1f8bcff-bb49-49c4-aadb-fee404a7768c"))
+		(instances (project "SCK30-sd-module" (path "/e9ef8104-0337-47dd-94ef-3ca8b79f71dc" (reference "U1") (unit 1))))
+	)
+	(symbol
+		(lib_id "SCK30:R")
+		(at 95.25 44.45 0)
+		(unit 1)
+		(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)
+		(property "Reference" "R1"
+			(at 101.25 43.18 0)
+			(effects (font (size 1.27 1.27))))
+		(property "Value" "10k"
+			(at 101.25 44.45 0)
+			(effects (font (size 1.27 1.27))))
+		(property "Footprint" "SCK30:R_0805_2012Metric"
+			(at 101.25 45.72 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27))))
+		(property "Datasheet" ""
+			(at 101.25 46.99 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27))))
+		(property "Description" ""
+			(at 101.25 48.26 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "0e08ddaa-e1ca-4c2b-a144-9d93b891d65d"))
+		(pin "2" (uuid "4e74b7fd-ba4e-4a6e-a971-766501dd76a8"))
+		(instances (project "SCK30-sd-module" (path "/e9ef8104-0337-47dd-94ef-3ca8b79f71dc" (reference "R1") (unit 1))))
+	)
+	(symbol
+		(lib_id "SCK30:R")
+		(at 105.41 44.45 0)
+		(unit 1)
+		(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)
+		(property "Reference" "R2"
+			(at 111.41 43.18 0)
+			(effects (font (size 1.27 1.27))))
+		(property "Value" "10k"
+			(at 111.41 44.45 0)
+			(effects (font (size 1.27 1.27))))
+		(property "Footprint" "SCK30:R_0805_2012Metric"
+			(at 111.41 45.72 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27))))
+		(property "Datasheet" ""
+			(at 111.41 46.99 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27))))
+		(property "Description" ""
+			(at 111.41 48.26 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "141ddcab-be5f-4105-92fd-fe23ef786d18"))
+		(pin "2" (uuid "c83a731d-8878-4efc-9963-f9bf7284a16c"))
+		(instances (project "SCK30-sd-module" (path "/e9ef8104-0337-47dd-94ef-3ca8b79f71dc" (reference "R2") (unit 1))))
+	)
+	(symbol
+		(lib_id "SCK30:R")
+		(at 115.57 44.45 0)
+		(unit 1)
+		(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)
+		(property "Reference" "R3"
+			(at 121.57 43.18 0)
+			(effects (font (size 1.27 1.27))))
+		(property "Value" "10k"
+			(at 121.57 44.45 0)
+			(effects (font (size 1.27 1.27))))
+		(property "Footprint" "SCK30:R_0805_2012Metric"
+			(at 121.57 45.72 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27))))
+		(property "Datasheet" ""
+			(at 121.57 46.99 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27))))
+		(property "Description" ""
+			(at 121.57 48.26 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "b2bb67fd-eea3-47fc-bd20-a8adfed45f32"))
+		(pin "2" (uuid "712d3172-716f-4f6d-9279-22cfe18f2219"))
+		(instances (project "SCK30-sd-module" (path "/e9ef8104-0337-47dd-94ef-3ca8b79f71dc" (reference "R3") (unit 1))))
+	)
+	(symbol
+		(lib_id "SCK30:R")
+		(at 124.46 44.45 0)
+		(unit 1)
+		(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)
+		(property "Reference" "R4"
+			(at 130.45999999999998 43.18 0)
+			(effects (font (size 1.27 1.27))))
+		(property "Value" "10k"
+			(at 130.45999999999998 44.45 0)
+			(effects (font (size 1.27 1.27))))
+		(property "Footprint" "SCK30:R_0805_2012Metric"
+			(at 130.45999999999998 45.72 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27))))
+		(property "Datasheet" ""
+			(at 130.45999999999998 46.99 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27))))
+		(property "Description" ""
+			(at 130.45999999999998 48.26 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "f2249e32-a090-4288-b74c-46a9a5dbbf6e"))
+		(pin "2" (uuid "34ed5856-0b60-4e63-8c89-2f3dfc551de2"))
+		(instances (project "SCK30-sd-module" (path "/e9ef8104-0337-47dd-94ef-3ca8b79f71dc" (reference "R4") (unit 1))))
+	)
+	(symbol
+		(lib_id "SCK30:C")
+		(at 77.47 86.36 0)
+		(unit 1)
+		(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)
+		(property "Reference" "C1"
+			(at 83.47 85.09 0)
+			(effects (font (size 1.27 1.27))))
+		(property "Value" "10uF"
+			(at 83.47 86.36 0)
+			(effects (font (size 1.27 1.27))))
+		(property "Footprint" "SCK30:C_0805_2012Metric"
+			(at 83.47 87.63000000000001 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27))))
+		(property "Datasheet" ""
+			(at 83.47 88.9 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27))))
+		(property "Description" ""
+			(at 83.47 90.17 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "a16056be-25e4-4b01-bee9-1948e016efa4"))
+		(pin "2" (uuid "e9be3798-a7f3-40e1-a9ab-3ff26881271f"))
+		(instances (project "SCK30-sd-module" (path "/e9ef8104-0337-47dd-94ef-3ca8b79f71dc" (reference "C1") (unit 1))))
+	)
+	(symbol
+		(lib_id "SCK30:C")
+		(at 90.17 86.36 0)
+		(unit 1)
+		(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)
+		(property "Reference" "C2"
+			(at 96.17 85.09 0)
+			(effects (font (size 1.27 1.27))))
+		(property "Value" "100nF"
+			(at 96.17 86.36 0)
+			(effects (font (size 1.27 1.27))))
+		(property "Footprint" "SCK30:C_0805_2012Metric"
+			(at 96.17 87.63000000000001 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27))))
+		(property "Datasheet" ""
+			(at 96.17 88.9 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27))))
+		(property "Description" ""
+			(at 96.17 90.17 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "d5abf808-2005-4af6-b4b5-e257cf0e5dca"))
+		(pin "2" (uuid "ffa60442-4b9e-4072-ad02-53e72d4d29df"))
+		(instances (project "SCK30-sd-module" (path "/e9ef8104-0337-47dd-94ef-3ca8b79f71dc" (reference "C2") (unit 1))))
+	)
+	(global_label "MISO" (shape input) (at 54.61 57.15 0)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "8e51e00a-8dc0-4e3e-a780-9ab200218440"))
+	(global_label "SCK" (shape input) (at 67.31 57.15 0)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "0e524a4e-3b62-4f49-9a1a-0d7db3ea7f1b"))
+	(global_label "CS" (shape input) (at 54.61 59.69 0)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "4cb3b7cd-9be9-4202-a6ee-220fffa52fff"))
+	(global_label "MOSI" (shape input) (at 67.31 59.69 0)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "3b5edf5b-7eb5-4561-92e8-5e1c3d97b82f"))
+	(symbol (lib_id "SCK30:GND") (at 54.61 62.23 0) (unit 1)
+		(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)
+		(property "Reference" "#PWR?" (at 54.61 64.22999999999999 0) (hide yes)(effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 54.61 64.22999999999999 0)(effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "76241894-7383-41f1-b481-3a1ba91b9c17"))
+		(instances (project "SCK30-sd-module" (path "/e9ef8104-0337-47dd-94ef-3ca8b79f71dc" (reference "#PWR?") (unit 1)))))
+	(symbol (lib_id "SCK30:GND") (at 67.31 62.23 0) (unit 1)
+		(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)
+		(property "Reference" "#PWR?" (at 67.31 64.22999999999999 0) (hide yes)(effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 67.31 64.22999999999999 0)(effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "d11b5dfd-c700-491e-a1f3-c53bdbbbb1c6"))
+		(instances (project "SCK30-sd-module" (path "/e9ef8104-0337-47dd-94ef-3ca8b79f71dc" (reference "#PWR?") (unit 1)))))
+	(symbol (lib_id "SCK30:+3V3") (at 54.61 64.77 0) (unit 1)
+		(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)
+		(property "Reference" "#PWR?" (at 54.61 66.77 0) (hide yes)(effects (font (size 1.27 1.27))))
+		(property "Value" "+3V3" (at 54.61 66.77 0)(effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "0edc232a-ed08-4c8b-8eb2-74b1383e76b1"))
+		(instances (project "SCK30-sd-module" (path "/e9ef8104-0337-47dd-94ef-3ca8b79f71dc" (reference "#PWR?") (unit 1)))))
+	(symbol (lib_id "SCK30:+3V3") (at 67.31 64.77 0) (unit 1)
+		(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)
+		(property "Reference" "#PWR?" (at 67.31 66.77 0) (hide yes)(effects (font (size 1.27 1.27))))
+		(property "Value" "+3V3" (at 67.31 66.77 0)(effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "d723d0b0-b633-49fe-a66d-864a3c849ccb"))
+		(instances (project "SCK30-sd-module" (path "/e9ef8104-0337-47dd-94ef-3ca8b79f71dc" (reference "#PWR?") (unit 1)))))
+	(global_label "DAT2" (shape input) (at 127.0 58.42 0)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "44b937bb-54e7-4ba4-b82d-3455741c3cb2"))
+	(global_label "CS" (shape input) (at 127.0 60.96 0)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "6d3b5d7b-d2b1-4bbe-b258-4e1013cfa731"))
+	(global_label "MOSI" (shape input) (at 127.0 63.5 0)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "637d85cc-b7d0-4478-b8ca-639af1ba6a02"))
+	(symbol (lib_id "SCK30:+3V3") (at 127.0 66.04 0) (unit 1)
+		(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)
+		(property "Reference" "#PWR?" (at 127.0 68.04 0) (hide yes)(effects (font (size 1.27 1.27))))
+		(property "Value" "+3V3" (at 127.0 68.04 0)(effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "55e2dff7-2ab7-46fb-9942-9d4590dffe66"))
+		(instances (project "SCK30-sd-module" (path "/e9ef8104-0337-47dd-94ef-3ca8b79f71dc" (reference "#PWR?") (unit 1)))))
+	(global_label "SCK" (shape input) (at 127.0 68.58 0)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "7a4c540a-b0bf-4be4-a5c0-0b2097fa9c4d"))
+	(symbol (lib_id "SCK30:GND") (at 127.0 71.12 0) (unit 1)
+		(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)
+		(property "Reference" "#PWR?" (at 127.0 73.12 0) (hide yes)(effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 127.0 73.12 0)(effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "3a47d6ca-8eac-4ad7-8631-36a601d3afb7"))
+		(instances (project "SCK30-sd-module" (path "/e9ef8104-0337-47dd-94ef-3ca8b79f71dc" (reference "#PWR?") (unit 1)))))
+	(global_label "MISO" (shape input) (at 127.0 73.66 0)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "47a25d09-9487-43cf-923f-bd33897381f9"))
+	(global_label "DAT1" (shape input) (at 127.0 76.2 0)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "02476d6d-2701-4b17-9395-33c5e22ae6f2"))
+	(symbol (lib_id "SCK30:GND") (at 170.18 81.28 0) (unit 1)
+		(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)
+		(property "Reference" "#PWR?" (at 170.18 83.28 0) (hide yes)(effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 170.18 83.28 0)(effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "0d5e45ad-bd40-4018-93c8-29e6961942f9"))
+		(instances (project "SCK30-sd-module" (path "/e9ef8104-0337-47dd-94ef-3ca8b79f71dc" (reference "#PWR?") (unit 1)))))
+	(symbol (lib_id "SCK30:+3V3") (at 95.25 40.64 0) (unit 1)
+		(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)
+		(property "Reference" "#PWR?" (at 95.25 42.64 0) (hide yes)(effects (font (size 1.27 1.27))))
+		(property "Value" "+3V3" (at 95.25 42.64 0)(effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "7562792f-4749-4527-8e77-d3f61c96724b"))
+		(instances (project "SCK30-sd-module" (path "/e9ef8104-0337-47dd-94ef-3ca8b79f71dc" (reference "#PWR?") (unit 1)))))
+	(global_label "CS" (shape input) (at 95.25 48.26 0)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "c0072357-9d75-48cc-bcec-9b86e55071b1"))
+	(symbol (lib_id "SCK30:+3V3") (at 105.41 40.64 0) (unit 1)
+		(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)
+		(property "Reference" "#PWR?" (at 105.41 42.64 0) (hide yes)(effects (font (size 1.27 1.27))))
+		(property "Value" "+3V3" (at 105.41 42.64 0)(effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "0276067b-eb96-4a9e-94a3-102396013f6a"))
+		(instances (project "SCK30-sd-module" (path "/e9ef8104-0337-47dd-94ef-3ca8b79f71dc" (reference "#PWR?") (unit 1)))))
+	(global_label "MISO" (shape input) (at 105.41 48.26 0)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "aa28832b-8d77-4cc8-9ae0-a15127310986"))
+	(symbol (lib_id "SCK30:+3V3") (at 115.57 40.64 0) (unit 1)
+		(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)
+		(property "Reference" "#PWR?" (at 115.57 42.64 0) (hide yes)(effects (font (size 1.27 1.27))))
+		(property "Value" "+3V3" (at 115.57 42.64 0)(effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "fa2e3620-020c-4e93-9570-c047c173211b"))
+		(instances (project "SCK30-sd-module" (path "/e9ef8104-0337-47dd-94ef-3ca8b79f71dc" (reference "#PWR?") (unit 1)))))
+	(global_label "DAT1" (shape input) (at 115.57 48.26 0)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "9f6f8880-864d-4eee-b3bd-73113cbf65f8"))
+	(symbol (lib_id "SCK30:+3V3") (at 124.46 40.64 0) (unit 1)
+		(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)
+		(property "Reference" "#PWR?" (at 124.46 42.64 0) (hide yes)(effects (font (size 1.27 1.27))))
+		(property "Value" "+3V3" (at 124.46 42.64 0)(effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "35b9440a-a438-4e14-b3da-b4b28f22ccc9"))
+		(instances (project "SCK30-sd-module" (path "/e9ef8104-0337-47dd-94ef-3ca8b79f71dc" (reference "#PWR?") (unit 1)))))
+	(global_label "DAT2" (shape input) (at 124.46 48.26 0)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "8cece7e6-aff8-4aa7-b85d-9c7d713b2aca"))
+	(symbol (lib_id "SCK30:+3V3") (at 77.47 82.55 0) (unit 1)
+		(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)
+		(property "Reference" "#PWR?" (at 77.47 84.55 0) (hide yes)(effects (font (size 1.27 1.27))))
+		(property "Value" "+3V3" (at 77.47 84.55 0)(effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "b12d9269-4823-4c72-ac8b-11a08242b4ef"))
+		(instances (project "SCK30-sd-module" (path "/e9ef8104-0337-47dd-94ef-3ca8b79f71dc" (reference "#PWR?") (unit 1)))))
+	(symbol (lib_id "SCK30:GND") (at 77.47 90.17 0) (unit 1)
+		(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)
+		(property "Reference" "#PWR?" (at 77.47 92.17 0) (hide yes)(effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 77.47 92.17 0)(effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "c489a765-5d56-429b-9b0d-3b45dbffc7e4"))
+		(instances (project "SCK30-sd-module" (path "/e9ef8104-0337-47dd-94ef-3ca8b79f71dc" (reference "#PWR?") (unit 1)))))
+	(symbol (lib_id "SCK30:+3V3") (at 90.17 82.55 0) (unit 1)
+		(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)
+		(property "Reference" "#PWR?" (at 90.17 84.55 0) (hide yes)(effects (font (size 1.27 1.27))))
+		(property "Value" "+3V3" (at 90.17 84.55 0)(effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "4e494d84-d95c-4ddf-9744-b613922fc241"))
+		(instances (project "SCK30-sd-module" (path "/e9ef8104-0337-47dd-94ef-3ca8b79f71dc" (reference "#PWR?") (unit 1)))))
+	(symbol (lib_id "SCK30:GND") (at 90.17 90.17 0) (unit 1)
+		(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)
+		(property "Reference" "#PWR?" (at 90.17 92.17 0) (hide yes)(effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 90.17 92.17 0)(effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "24a56f95-932c-4bc8-a571-81556b2f2aa3"))
+		(instances (project "SCK30-sd-module" (path "/e9ef8104-0337-47dd-94ef-3ca8b79f71dc" (reference "#PWR?") (unit 1)))))
+	(symbol (lib_id "SCK30:PWR_FLAG") (at 54.61 64.77 0) (unit 1)
+		(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)
+		(property "Reference" "#FLG?" (at 54.61 62.769999999999996 0)(hide yes)(effects (font (size 1.27 1.27))))
+		(property "Value" "PWR_FLAG" (at 54.61 62.769999999999996 0)(effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "293886a1-abf4-4908-8b45-c067e02e7d3d"))
+		(instances (project "SCK30-sd-module" (path "/e9ef8104-0337-47dd-94ef-3ca8b79f71dc" (reference "#FLG?") (unit 1)))))
+	(symbol (lib_id "SCK30:PWR_FLAG") (at 54.61 62.23 0) (unit 1)
+		(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)
+		(property "Reference" "#FLG?" (at 54.61 60.23 0)(hide yes)(effects (font (size 1.27 1.27))))
+		(property "Value" "PWR_FLAG" (at 54.61 60.23 0)(effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "697e25f4-1856-4628-8472-394ee6a3507b"))
+		(instances (project "SCK30-sd-module" (path "/e9ef8104-0337-47dd-94ef-3ca8b79f71dc" (reference "#FLG?") (unit 1)))))
+)
